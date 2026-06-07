@@ -1,0 +1,5655 @@
+{
+  "schemaVersion": "localdone-poi-taxonomy-v1",
+  "generatedAt": "2026-06-02T12:33:43.711099Z",
+  "description": "完整八大类 POI mock 模板：每个小类至少 2 个 POI，用于交给 Codex 集成到 generateSandbox / seed 模板。",
+  "integrationNotes": [
+    "优先把这些 POI 模板合入 seed 或 scripts/generateSandbox.ts，不建议只手改 data/generated/mock_pois.json。",
+    "districtId 为示例 ID，请让 Codex 映射到项目真实 district id。",
+    "service_support 必须保持 isSupportService=true、isMainActivity=false，不能作为主玩法。",
+    "剧本杀/密室需 duration guard：用户空档不足 3 小时不推荐。",
+    "sports_active 需 equipment guard；family_kids 需 ageRange；outdoor_nature 需 weather guard。"
+  ],
+  "countsByCategory": {
+    "social_entertainment": 14,
+    "culture_entertainment": 14,
+    "relax_healing": 12,
+    "sports_active": 12,
+    "family_kids": 16,
+    "outdoor_nature": 14,
+    "mall_safe_choice": 16,
+    "service_support": 18
+  },
+  "countsBySubCategory": {
+    "social_entertainment::KTV": 2,
+    "social_entertainment::网吧电竞": 2,
+    "social_entertainment::剧本杀": 2,
+    "social_entertainment::密室沉浸": 2,
+    "social_entertainment::桌游": 2,
+    "social_entertainment::小酒馆/夜生活": 2,
+    "social_entertainment::商场娱乐项目": 2,
+    "culture_entertainment::电影院": 2,
+    "culture_entertainment::演出赛事": 2,
+    "culture_entertainment::文化艺术": 2,
+    "culture_entertainment::展览": 2,
+    "culture_entertainment::书店活动": 2,
+    "culture_entertainment::小型剧场": 2,
+    "culture_entertainment::艺术快闪": 2,
+    "relax_healing::按摩足疗": 2,
+    "relax_healing::洗浴汗蒸": 2,
+    "relax_healing::茶馆": 2,
+    "relax_healing::萌宠互动": 2,
+    "relax_healing::咖啡/甜品低强度休息": 2,
+    "relax_healing::商场轻逛": 2,
+    "sports_active::健身中心": 2,
+    "sports_active::羽毛球馆": 2,
+    "sports_active::体育场馆": 2,
+    "sports_active::球类运动": 2,
+    "sports_active::攀岩/飞盘/轻运动": 2,
+    "sports_active::户外运动": 2,
+    "family_kids::儿童乐园": 2,
+    "family_kids::萌宠互动": 2,
+    "family_kids::亲子科学馆": 2,
+    "family_kids::亲子剧场": 2,
+    "family_kids::露营采摘": 2,
+    "family_kids::商场亲子活动": 2,
+    "family_kids::文化艺术/DIY": 2,
+    "family_kids::动物/自然观察": 2,
+    "outdoor_nature::露营采摘": 2,
+    "outdoor_nature::公园": 2,
+    "outdoor_nature::生态活动": 2,
+    "outdoor_nature::自然观察": 2,
+    "outdoor_nature::户外萌宠": 2,
+    "outdoor_nature::轻徒步/散步路线": 2,
+    "outdoor_nature::户外体育项目": 2,
+    "mall_safe_choice::商场": 2,
+    "mall_safe_choice::电影院": 2,
+    "mall_safe_choice::商场餐饮": 2,
+    "mall_safe_choice::甜品咖啡": 2,
+    "mall_safe_choice::亲子活动": 2,
+    "mall_safe_choice::轻购物": 2,
+    "mall_safe_choice::室内展览/快闪": 2,
+    "mall_safe_choice::商场按摩足疗": 2,
+    "service_support::酒店/钟点房/休息点": 2,
+    "service_support::停车场": 2,
+    "service_support::寄存点": 2,
+    "service_support::打车上车点": 2,
+    "service_support::蛋糕店": 2,
+    "service_support::花店": 2,
+    "service_support::便利店/雨具点": 2,
+    "service_support::亲子摄影": 2,
+    "service_support::充电/储物服务": 2
+  },
+  "poiTemplates": [
+    {
+      "id": "soc_ktv_1",
+      "name": "霓巷回声K歌房",
+      "category": "social_entertainment",
+      "subCategory": "KTV",
+      "playGroups": [
+        "social_entertainment"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 98,
+      "durationMins": 120,
+      "suitableFor": [
+        "年轻朋友",
+        "生日聚会",
+        "多人互动",
+        "不想冷场"
+      ],
+      "riskTags": [
+        "环境较吵",
+        "需要预约",
+        "周末可能满场",
+        "价格套餐需确认"
+      ],
+      "environmentTags": [
+        "室内",
+        "互动强"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "high",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 3,
+        "max": 8
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "soc_ktv_2",
+      "name": "环屿星幕K歌间",
+      "category": "social_entertainment",
+      "subCategory": "KTV",
+      "playGroups": [
+        "social_entertainment"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 106,
+      "durationMins": 120,
+      "suitableFor": [
+        "年轻朋友",
+        "生日聚会",
+        "多人互动",
+        "不想冷场"
+      ],
+      "riskTags": [
+        "环境较吵",
+        "需要预约",
+        "周末可能满场",
+        "价格套餐需确认"
+      ],
+      "environmentTags": [
+        "室内",
+        "互动强"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "high",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 3,
+        "max": 8
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "soc_网吧电竞_1",
+      "name": "像素风暴电竞馆",
+      "category": "social_entertainment",
+      "subCategory": "网吧电竞",
+      "playGroups": [
+        "social_entertainment"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 98,
+      "durationMins": 90,
+      "suitableFor": [
+        "年轻朋友",
+        "生日聚会",
+        "多人互动",
+        "不想冷场"
+      ],
+      "riskTags": [
+        "环境较吵",
+        "需要预约",
+        "周末可能满场",
+        "价格套餐需确认"
+      ],
+      "environmentTags": [
+        "室内",
+        "互动强"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "high",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 3,
+        "max": 8
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "soc_网吧电竞_2",
+      "name": "北环开黑基地",
+      "category": "social_entertainment",
+      "subCategory": "网吧电竞",
+      "playGroups": [
+        "social_entertainment"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 106,
+      "durationMins": 90,
+      "suitableFor": [
+        "年轻朋友",
+        "生日聚会",
+        "多人互动",
+        "不想冷场"
+      ],
+      "riskTags": [
+        "环境较吵",
+        "需要预约",
+        "周末可能满场",
+        "价格套餐需确认"
+      ],
+      "environmentTags": [
+        "室内",
+        "互动强"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "high",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 3,
+        "max": 8
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "soc_剧本杀_1",
+      "name": "雾门剧本社",
+      "category": "social_entertainment",
+      "subCategory": "剧本杀",
+      "playGroups": [
+        "social_entertainment"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 98,
+      "durationMins": 210,
+      "suitableFor": [
+        "年轻朋友",
+        "生日聚会",
+        "多人互动",
+        "不想冷场"
+      ],
+      "riskTags": [
+        "环境较吵",
+        "需要预约",
+        "周末可能满场",
+        "价格套餐需确认"
+      ],
+      "environmentTags": [
+        "室内",
+        "互动强"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "high",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 3,
+        "max": 8
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "duration_guard_min_180"
+      ]
+    },
+    {
+      "id": "soc_剧本杀_2",
+      "name": "旧厂房叙事局",
+      "category": "social_entertainment",
+      "subCategory": "剧本杀",
+      "playGroups": [
+        "social_entertainment"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 106,
+      "durationMins": 210,
+      "suitableFor": [
+        "年轻朋友",
+        "生日聚会",
+        "多人互动",
+        "不想冷场"
+      ],
+      "riskTags": [
+        "环境较吵",
+        "需要预约",
+        "周末可能满场",
+        "价格套餐需确认"
+      ],
+      "environmentTags": [
+        "室内",
+        "互动强"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "high",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 3,
+        "max": 8
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "duration_guard_min_180"
+      ]
+    },
+    {
+      "id": "soc_密室沉浸_1",
+      "name": "暗格密室研究所",
+      "category": "social_entertainment",
+      "subCategory": "密室沉浸",
+      "playGroups": [
+        "social_entertainment"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 98,
+      "durationMins": 180,
+      "suitableFor": [
+        "年轻朋友",
+        "生日聚会",
+        "多人互动",
+        "不想冷场"
+      ],
+      "riskTags": [
+        "环境较吵",
+        "需要预约",
+        "周末可能满场",
+        "价格套餐需确认"
+      ],
+      "environmentTags": [
+        "室内",
+        "互动强"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "high",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 3,
+        "max": 8
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "duration_guard_min_180"
+      ]
+    },
+    {
+      "id": "soc_密室沉浸_2",
+      "name": "红砖沉浸工厂",
+      "category": "social_entertainment",
+      "subCategory": "密室沉浸",
+      "playGroups": [
+        "social_entertainment"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 106,
+      "durationMins": 180,
+      "suitableFor": [
+        "年轻朋友",
+        "生日聚会",
+        "多人互动",
+        "不想冷场"
+      ],
+      "riskTags": [
+        "环境较吵",
+        "需要预约",
+        "周末可能满场",
+        "价格套餐需确认"
+      ],
+      "environmentTags": [
+        "室内",
+        "互动强"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "high",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 3,
+        "max": 8
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "duration_guard_min_180"
+      ]
+    },
+    {
+      "id": "soc_桌游_1",
+      "name": "桌边计划",
+      "category": "social_entertainment",
+      "subCategory": "桌游",
+      "playGroups": [
+        "social_entertainment"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 98,
+      "durationMins": 110,
+      "suitableFor": [
+        "年轻朋友",
+        "生日聚会",
+        "多人互动",
+        "不想冷场"
+      ],
+      "riskTags": [
+        "环境较吵",
+        "需要预约",
+        "周末可能满场",
+        "价格套餐需确认"
+      ],
+      "environmentTags": [
+        "室内",
+        "互动强"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "high",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 3,
+        "max": 8
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "soc_桌游_2",
+      "name": "环屿策略桌游室",
+      "category": "social_entertainment",
+      "subCategory": "桌游",
+      "playGroups": [
+        "social_entertainment"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 106,
+      "durationMins": 110,
+      "suitableFor": [
+        "年轻朋友",
+        "生日聚会",
+        "多人互动",
+        "不想冷场"
+      ],
+      "riskTags": [
+        "环境较吵",
+        "需要预约",
+        "周末可能满场",
+        "价格套餐需确认"
+      ],
+      "environmentTags": [
+        "室内",
+        "互动强"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "high",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 3,
+        "max": 8
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "soc_小酒馆_夜生活_1",
+      "name": "回声仓小酒馆",
+      "category": "social_entertainment",
+      "subCategory": "小酒馆/夜生活",
+      "playGroups": [
+        "social_entertainment"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 98,
+      "durationMins": 90,
+      "suitableFor": [
+        "年轻朋友",
+        "生日聚会",
+        "多人互动",
+        "不想冷场"
+      ],
+      "riskTags": [
+        "环境较吵",
+        "需要预约",
+        "周末可能满场",
+        "价格套餐需确认"
+      ],
+      "environmentTags": [
+        "室内",
+        "互动强"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "high",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 3,
+        "max": 8
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "avoid_minor"
+      ]
+    },
+    {
+      "id": "soc_小酒馆_夜生活_2",
+      "name": "霓巷夜风酒社",
+      "category": "social_entertainment",
+      "subCategory": "小酒馆/夜生活",
+      "playGroups": [
+        "social_entertainment"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 106,
+      "durationMins": 90,
+      "suitableFor": [
+        "年轻朋友",
+        "生日聚会",
+        "多人互动",
+        "不想冷场"
+      ],
+      "riskTags": [
+        "环境较吵",
+        "需要预约",
+        "周末可能满场",
+        "价格套餐需确认"
+      ],
+      "environmentTags": [
+        "室内",
+        "互动强"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "high",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 3,
+        "max": 8
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "avoid_minor"
+      ]
+    },
+    {
+      "id": "soc_商场娱乐项目_1",
+      "name": "环屿电玩厅",
+      "category": "social_entertainment",
+      "subCategory": "商场娱乐项目",
+      "playGroups": [
+        "social_entertainment"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 98,
+      "durationMins": 90,
+      "suitableFor": [
+        "年轻朋友",
+        "生日聚会",
+        "多人互动",
+        "不想冷场"
+      ],
+      "riskTags": [
+        "环境较吵",
+        "需要预约",
+        "周末可能满场",
+        "价格套餐需确认"
+      ],
+      "environmentTags": [
+        "室内",
+        "互动强"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "high",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 3,
+        "max": 8
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "soc_商场娱乐项目_2",
+      "name": "北环娱乐盒子",
+      "category": "social_entertainment",
+      "subCategory": "商场娱乐项目",
+      "playGroups": [
+        "social_entertainment"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 106,
+      "durationMins": 90,
+      "suitableFor": [
+        "年轻朋友",
+        "生日聚会",
+        "多人互动",
+        "不想冷场"
+      ],
+      "riskTags": [
+        "环境较吵",
+        "需要预约",
+        "周末可能满场",
+        "价格套餐需确认"
+      ],
+      "environmentTags": [
+        "室内",
+        "互动强"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "high",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 3,
+        "max": 8
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "cul_电影院_1",
+      "name": "环屿影城",
+      "category": "culture_entertainment",
+      "subCategory": "电影院",
+      "playGroups": [
+        "culture_entertainment",
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 73,
+      "durationMins": 125,
+      "suitableFor": [
+        "情侣",
+        "朋友",
+        "独处",
+        "外地朋友",
+        "雨天",
+        "想有内容但不想太累"
+      ],
+      "riskTags": [
+        "内容质量可能波动",
+        "档期/票务需确认",
+        "散场交通可能集中"
+      ],
+      "environmentTags": [
+        "室内",
+        "有内容",
+        "有记忆点"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "cul_电影院_2",
+      "name": "东门光幕影院",
+      "category": "culture_entertainment",
+      "subCategory": "电影院",
+      "playGroups": [
+        "culture_entertainment",
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 78,
+      "durationMins": 125,
+      "suitableFor": [
+        "情侣",
+        "朋友",
+        "独处",
+        "外地朋友",
+        "雨天",
+        "想有内容但不想太累"
+      ],
+      "riskTags": [
+        "内容质量可能波动",
+        "档期/票务需确认",
+        "散场交通可能集中"
+      ],
+      "environmentTags": [
+        "室内",
+        "有内容",
+        "有记忆点"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "cul_演出赛事_1",
+      "name": "铸光小型现场",
+      "category": "culture_entertainment",
+      "subCategory": "演出赛事",
+      "playGroups": [
+        "culture_entertainment"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 78,
+      "durationMins": 120,
+      "suitableFor": [
+        "情侣",
+        "朋友",
+        "独处",
+        "外地朋友",
+        "雨天",
+        "想有内容但不想太累"
+      ],
+      "riskTags": [
+        "内容质量可能波动",
+        "档期/票务需确认",
+        "散场交通可能集中"
+      ],
+      "environmentTags": [
+        "室内",
+        "有内容",
+        "有记忆点"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "cul_演出赛事_2",
+      "name": "北环轻赛事看台",
+      "category": "culture_entertainment",
+      "subCategory": "演出赛事",
+      "playGroups": [
+        "culture_entertainment"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 86,
+      "durationMins": 120,
+      "suitableFor": [
+        "情侣",
+        "朋友",
+        "独处",
+        "外地朋友",
+        "雨天",
+        "想有内容但不想太累"
+      ],
+      "riskTags": [
+        "内容质量可能波动",
+        "档期/票务需确认",
+        "散场交通可能集中"
+      ],
+      "environmentTags": [
+        "室内",
+        "有内容",
+        "有记忆点"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "cul_文化艺术_1",
+      "name": "静北文化馆",
+      "category": "culture_entertainment",
+      "subCategory": "文化艺术",
+      "playGroups": [
+        "culture_entertainment"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 78,
+      "durationMins": 90,
+      "suitableFor": [
+        "情侣",
+        "朋友",
+        "独处",
+        "外地朋友",
+        "雨天",
+        "想有内容但不想太累"
+      ],
+      "riskTags": [
+        "内容质量可能波动",
+        "档期/票务需确认",
+        "散场交通可能集中"
+      ],
+      "environmentTags": [
+        "室内",
+        "有内容",
+        "有记忆点"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "cul_文化艺术_2",
+      "name": "灰盒影像空间",
+      "category": "culture_entertainment",
+      "subCategory": "文化艺术",
+      "playGroups": [
+        "culture_entertainment"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 86,
+      "durationMins": 90,
+      "suitableFor": [
+        "情侣",
+        "朋友",
+        "独处",
+        "外地朋友",
+        "雨天",
+        "想有内容但不想太累"
+      ],
+      "riskTags": [
+        "内容质量可能波动",
+        "档期/票务需确认",
+        "散场交通可能集中"
+      ],
+      "environmentTags": [
+        "室内",
+        "有内容",
+        "有记忆点"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "cul_展览_1",
+      "name": "环屿室内快展",
+      "category": "culture_entertainment",
+      "subCategory": "展览",
+      "playGroups": [
+        "culture_entertainment",
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 78,
+      "durationMins": 90,
+      "suitableFor": [
+        "情侣",
+        "朋友",
+        "独处",
+        "外地朋友",
+        "雨天",
+        "想有内容但不想太累"
+      ],
+      "riskTags": [
+        "内容质量可能波动",
+        "档期/票务需确认",
+        "散场交通可能集中"
+      ],
+      "environmentTags": [
+        "室内",
+        "有内容",
+        "有记忆点"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "cul_展览_2",
+      "name": "红砖艺术展厅",
+      "category": "culture_entertainment",
+      "subCategory": "展览",
+      "playGroups": [
+        "culture_entertainment"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 86,
+      "durationMins": 90,
+      "suitableFor": [
+        "情侣",
+        "朋友",
+        "独处",
+        "外地朋友",
+        "雨天",
+        "想有内容但不想太累"
+      ],
+      "riskTags": [
+        "内容质量可能波动",
+        "档期/票务需确认",
+        "散场交通可能集中"
+      ],
+      "environmentTags": [
+        "室内",
+        "有内容",
+        "有记忆点"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "cul_书店活动_1",
+      "name": "云檐书店活动室",
+      "category": "culture_entertainment",
+      "subCategory": "书店活动",
+      "playGroups": [
+        "culture_entertainment"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 78,
+      "durationMins": 90,
+      "suitableFor": [
+        "情侣",
+        "朋友",
+        "独处",
+        "外地朋友",
+        "雨天",
+        "想有内容但不想太累"
+      ],
+      "riskTags": [
+        "内容质量可能波动",
+        "档期/票务需确认",
+        "散场交通可能集中"
+      ],
+      "environmentTags": [
+        "室内",
+        "有内容",
+        "有记忆点"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "cul_书店活动_2",
+      "name": "白昼书屋沙龙",
+      "category": "culture_entertainment",
+      "subCategory": "书店活动",
+      "playGroups": [
+        "culture_entertainment"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 86,
+      "durationMins": 90,
+      "suitableFor": [
+        "情侣",
+        "朋友",
+        "独处",
+        "外地朋友",
+        "雨天",
+        "想有内容但不想太累"
+      ],
+      "riskTags": [
+        "内容质量可能波动",
+        "档期/票务需确认",
+        "散场交通可能集中"
+      ],
+      "environmentTags": [
+        "室内",
+        "有内容",
+        "有记忆点"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "cul_小型剧场_1",
+      "name": "静北小剧场",
+      "category": "culture_entertainment",
+      "subCategory": "小型剧场",
+      "playGroups": [
+        "culture_entertainment"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 78,
+      "durationMins": 100,
+      "suitableFor": [
+        "情侣",
+        "朋友",
+        "独处",
+        "外地朋友",
+        "雨天",
+        "想有内容但不想太累"
+      ],
+      "riskTags": [
+        "内容质量可能波动",
+        "档期/票务需确认",
+        "散场交通可能集中"
+      ],
+      "environmentTags": [
+        "室内",
+        "有内容",
+        "有记忆点"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "cul_小型剧场_2",
+      "name": "铸光黑匣子剧场",
+      "category": "culture_entertainment",
+      "subCategory": "小型剧场",
+      "playGroups": [
+        "culture_entertainment"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 86,
+      "durationMins": 100,
+      "suitableFor": [
+        "情侣",
+        "朋友",
+        "独处",
+        "外地朋友",
+        "雨天",
+        "想有内容但不想太累"
+      ],
+      "riskTags": [
+        "内容质量可能波动",
+        "档期/票务需确认",
+        "散场交通可能集中"
+      ],
+      "environmentTags": [
+        "室内",
+        "有内容",
+        "有记忆点"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "cul_艺术快闪_1",
+      "name": "环屿快闪艺术角",
+      "category": "culture_entertainment",
+      "subCategory": "艺术快闪",
+      "playGroups": [
+        "culture_entertainment",
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 78,
+      "durationMins": 90,
+      "suitableFor": [
+        "情侣",
+        "朋友",
+        "独处",
+        "外地朋友",
+        "雨天",
+        "想有内容但不想太累"
+      ],
+      "riskTags": [
+        "内容质量可能波动",
+        "档期/票务需确认",
+        "散场交通可能集中"
+      ],
+      "environmentTags": [
+        "室内",
+        "有内容",
+        "有记忆点"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "cul_艺术快闪_2",
+      "name": "霓巷夜光快闪",
+      "category": "culture_entertainment",
+      "subCategory": "艺术快闪",
+      "playGroups": [
+        "culture_entertainment"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 86,
+      "durationMins": 90,
+      "suitableFor": [
+        "情侣",
+        "朋友",
+        "独处",
+        "外地朋友",
+        "雨天",
+        "想有内容但不想太累"
+      ],
+      "riskTags": [
+        "内容质量可能波动",
+        "档期/票务需确认",
+        "散场交通可能集中"
+      ],
+      "environmentTags": [
+        "室内",
+        "有内容",
+        "有记忆点"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "rel_按摩足疗_1",
+      "name": "安坐足疗社",
+      "category": "relax_healing",
+      "subCategory": "按摩足疗",
+      "playGroups": [
+        "relax_healing"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 158,
+      "durationMins": 90,
+      "suitableFor": [
+        "低能量",
+        "下班后",
+        "雨天",
+        "长辈",
+        "情侣轻松",
+        "朋友松弛"
+      ],
+      "riskTags": [
+        "服务质量波动",
+        "价格需确认",
+        "环境差异大"
+      ],
+      "environmentTags": [
+        "低强度",
+        "休息",
+        "室内"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "quiet",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 4
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "avoid_minor"
+      ]
+    },
+    {
+      "id": "rel_按摩足疗_2",
+      "name": "环屿轻氧足疗",
+      "category": "relax_healing",
+      "subCategory": "按摩足疗",
+      "playGroups": [
+        "relax_healing"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 166,
+      "durationMins": 90,
+      "suitableFor": [
+        "低能量",
+        "下班后",
+        "雨天",
+        "长辈",
+        "情侣轻松",
+        "朋友松弛"
+      ],
+      "riskTags": [
+        "服务质量波动",
+        "价格需确认",
+        "环境差异大"
+      ],
+      "environmentTags": [
+        "低强度",
+        "休息",
+        "室内"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "quiet",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 4
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "avoid_minor"
+      ]
+    },
+    {
+      "id": "rel_洗浴汗蒸_1",
+      "name": "北环温汤汗蒸",
+      "category": "relax_healing",
+      "subCategory": "洗浴汗蒸",
+      "playGroups": [
+        "relax_healing"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 158,
+      "durationMins": 150,
+      "suitableFor": [
+        "低能量",
+        "下班后",
+        "雨天",
+        "长辈",
+        "情侣轻松",
+        "朋友松弛"
+      ],
+      "riskTags": [
+        "服务质量波动",
+        "价格需确认",
+        "环境差异大"
+      ],
+      "environmentTags": [
+        "低强度",
+        "休息",
+        "室内"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "quiet",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 4
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "avoid_minor"
+      ]
+    },
+    {
+      "id": "rel_洗浴汗蒸_2",
+      "name": "环屿云汤休息馆",
+      "category": "relax_healing",
+      "subCategory": "洗浴汗蒸",
+      "playGroups": [
+        "relax_healing"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 166,
+      "durationMins": 150,
+      "suitableFor": [
+        "低能量",
+        "下班后",
+        "雨天",
+        "长辈",
+        "情侣轻松",
+        "朋友松弛"
+      ],
+      "riskTags": [
+        "服务质量波动",
+        "价格需确认",
+        "环境差异大"
+      ],
+      "environmentTags": [
+        "低强度",
+        "休息",
+        "室内"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "quiet",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 4
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "avoid_minor"
+      ]
+    },
+    {
+      "id": "rel_茶馆_1",
+      "name": "云檐茶事",
+      "category": "relax_healing",
+      "subCategory": "茶馆",
+      "playGroups": [
+        "relax_healing"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 88,
+      "durationMins": 90,
+      "suitableFor": [
+        "低能量",
+        "下班后",
+        "雨天",
+        "长辈",
+        "情侣轻松",
+        "朋友松弛"
+      ],
+      "riskTags": [
+        "服务质量波动",
+        "价格需确认",
+        "环境差异大"
+      ],
+      "environmentTags": [
+        "低强度",
+        "休息",
+        "室内"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "quiet",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 4
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "rel_茶馆_2",
+      "name": "松声茶铺",
+      "category": "relax_healing",
+      "subCategory": "茶馆",
+      "playGroups": [
+        "relax_healing"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 96,
+      "durationMins": 90,
+      "suitableFor": [
+        "低能量",
+        "下班后",
+        "雨天",
+        "长辈",
+        "情侣轻松",
+        "朋友松弛"
+      ],
+      "riskTags": [
+        "服务质量波动",
+        "价格需确认",
+        "环境差异大"
+      ],
+      "environmentTags": [
+        "低强度",
+        "休息",
+        "室内"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "quiet",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 4
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "rel_萌宠互动_1",
+      "name": "木阶萌宠屋",
+      "category": "relax_healing",
+      "subCategory": "萌宠互动",
+      "playGroups": [
+        "relax_healing"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 88,
+      "durationMins": 90,
+      "suitableFor": [
+        "低能量",
+        "下班后",
+        "雨天",
+        "长辈",
+        "情侣轻松",
+        "朋友松弛"
+      ],
+      "riskTags": [
+        "服务质量波动",
+        "价格需确认",
+        "环境差异大"
+      ],
+      "environmentTags": [
+        "低强度",
+        "休息",
+        "室内"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "quiet",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 4
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "rel_萌宠互动_2",
+      "name": "绿港小动物会客厅",
+      "category": "relax_healing",
+      "subCategory": "萌宠互动",
+      "playGroups": [
+        "relax_healing"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 96,
+      "durationMins": 90,
+      "suitableFor": [
+        "低能量",
+        "下班后",
+        "雨天",
+        "长辈",
+        "情侣轻松",
+        "朋友松弛"
+      ],
+      "riskTags": [
+        "服务质量波动",
+        "价格需确认",
+        "环境差异大"
+      ],
+      "environmentTags": [
+        "低强度",
+        "休息",
+        "室内"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "quiet",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 4
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "rel_咖啡_甜品低强度休息_1",
+      "name": "白昼甜品廊",
+      "category": "relax_healing",
+      "subCategory": "咖啡/甜品低强度休息",
+      "playGroups": [
+        "relax_healing"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 88,
+      "durationMins": 55,
+      "suitableFor": [
+        "低能量",
+        "下班后",
+        "雨天",
+        "长辈",
+        "情侣轻松",
+        "朋友松弛"
+      ],
+      "riskTags": [
+        "服务质量波动",
+        "价格需确认",
+        "环境差异大"
+      ],
+      "environmentTags": [
+        "低强度",
+        "休息",
+        "室内"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "quiet",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 4
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "rel_咖啡_甜品低强度休息_2",
+      "name": "北门转角咖啡",
+      "category": "relax_healing",
+      "subCategory": "咖啡/甜品低强度休息",
+      "playGroups": [
+        "relax_healing"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 96,
+      "durationMins": 55,
+      "suitableFor": [
+        "低能量",
+        "下班后",
+        "雨天",
+        "长辈",
+        "情侣轻松",
+        "朋友松弛"
+      ],
+      "riskTags": [
+        "服务质量波动",
+        "价格需确认",
+        "环境差异大"
+      ],
+      "environmentTags": [
+        "低强度",
+        "休息",
+        "室内"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "quiet",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 4
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "rel_商场轻逛_1",
+      "name": "环屿轻逛走廊",
+      "category": "relax_healing",
+      "subCategory": "商场轻逛",
+      "playGroups": [
+        "relax_healing"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 88,
+      "durationMins": 90,
+      "suitableFor": [
+        "低能量",
+        "下班后",
+        "雨天",
+        "长辈",
+        "情侣轻松",
+        "朋友松弛"
+      ],
+      "riskTags": [
+        "服务质量波动",
+        "价格需确认",
+        "环境差异大"
+      ],
+      "environmentTags": [
+        "低强度",
+        "休息",
+        "室内"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "quiet",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 4
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "rel_商场轻逛_2",
+      "name": "东门城市客厅轻逛区",
+      "category": "relax_healing",
+      "subCategory": "商场轻逛",
+      "playGroups": [
+        "relax_healing"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 96,
+      "durationMins": 90,
+      "suitableFor": [
+        "低能量",
+        "下班后",
+        "雨天",
+        "长辈",
+        "情侣轻松",
+        "朋友松弛"
+      ],
+      "riskTags": [
+        "服务质量波动",
+        "价格需确认",
+        "环境差异大"
+      ],
+      "environmentTags": [
+        "低强度",
+        "休息",
+        "室内"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "quiet",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 4
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "spo_健身中心_1",
+      "name": "创研能量健身舱",
+      "category": "sports_active",
+      "subCategory": "健身中心",
+      "playGroups": [
+        "sports_active"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 63,
+      "durationMins": 90,
+      "suitableFor": [
+        "朋友组队",
+        "情侣互动",
+        "年轻人",
+        "想释放压力",
+        "健康生活"
+      ],
+      "riskTags": [
+        "需要装备/换衣",
+        "可能出汗",
+        "需要预约场地",
+        "有体力门槛"
+      ],
+      "environmentTags": [
+        "运动",
+        "体力消耗",
+        "互动"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "medium",
+      "noiseLevel": "medium",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "equipmentRequired": true,
+      "equipmentNotes": "建议运动鞋、轻便衣物；球类可能需要自带或租借装备。",
+      "timeWindowFit": "any",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "equipment_guard_required",
+        "avoid_low_energy_unless_requested"
+      ]
+    },
+    {
+      "id": "spo_健身中心_2",
+      "name": "北环力量工作室",
+      "category": "sports_active",
+      "subCategory": "健身中心",
+      "playGroups": [
+        "sports_active"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 71,
+      "durationMins": 90,
+      "suitableFor": [
+        "朋友组队",
+        "情侣互动",
+        "年轻人",
+        "想释放压力",
+        "健康生活"
+      ],
+      "riskTags": [
+        "需要装备/换衣",
+        "可能出汗",
+        "需要预约场地",
+        "有体力门槛"
+      ],
+      "environmentTags": [
+        "运动",
+        "体力消耗",
+        "互动"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "medium",
+      "noiseLevel": "medium",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "equipmentRequired": true,
+      "equipmentNotes": "建议运动鞋、轻便衣物；球类可能需要自带或租借装备。",
+      "timeWindowFit": "any",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "equipment_guard_required",
+        "avoid_low_energy_unless_requested"
+      ]
+    },
+    {
+      "id": "spo_羽毛球馆_1",
+      "name": "北环羽毛球社",
+      "category": "sports_active",
+      "subCategory": "羽毛球馆",
+      "playGroups": [
+        "sports_active"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 63,
+      "durationMins": 90,
+      "suitableFor": [
+        "朋友组队",
+        "情侣互动",
+        "年轻人",
+        "想释放压力",
+        "健康生活"
+      ],
+      "riskTags": [
+        "需要装备/换衣",
+        "可能出汗",
+        "需要预约场地",
+        "有体力门槛"
+      ],
+      "environmentTags": [
+        "运动",
+        "体力消耗",
+        "互动"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "medium",
+      "noiseLevel": "medium",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "equipmentRequired": true,
+      "equipmentNotes": "建议运动鞋、轻便衣物；球类可能需要自带或租借装备。",
+      "timeWindowFit": "any",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "equipment_guard_required",
+        "avoid_low_energy_unless_requested"
+      ]
+    },
+    {
+      "id": "spo_羽毛球馆_2",
+      "name": "创研羽球馆",
+      "category": "sports_active",
+      "subCategory": "羽毛球馆",
+      "playGroups": [
+        "sports_active"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 71,
+      "durationMins": 90,
+      "suitableFor": [
+        "朋友组队",
+        "情侣互动",
+        "年轻人",
+        "想释放压力",
+        "健康生活"
+      ],
+      "riskTags": [
+        "需要装备/换衣",
+        "可能出汗",
+        "需要预约场地",
+        "有体力门槛"
+      ],
+      "environmentTags": [
+        "运动",
+        "体力消耗",
+        "互动"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "medium",
+      "noiseLevel": "medium",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "equipmentRequired": true,
+      "equipmentNotes": "建议运动鞋、轻便衣物；球类可能需要自带或租借装备。",
+      "timeWindowFit": "any",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "equipment_guard_required",
+        "avoid_low_energy_unless_requested"
+      ]
+    },
+    {
+      "id": "spo_体育场馆_1",
+      "name": "蓝池游泳中心",
+      "category": "sports_active",
+      "subCategory": "体育场馆",
+      "playGroups": [
+        "sports_active"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 63,
+      "durationMins": 90,
+      "suitableFor": [
+        "朋友组队",
+        "情侣互动",
+        "年轻人",
+        "想释放压力",
+        "健康生活"
+      ],
+      "riskTags": [
+        "需要装备/换衣",
+        "可能出汗",
+        "需要预约场地",
+        "有体力门槛"
+      ],
+      "environmentTags": [
+        "运动",
+        "体力消耗",
+        "互动"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "medium",
+      "noiseLevel": "medium",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "equipmentRequired": true,
+      "equipmentNotes": "建议运动鞋、轻便衣物；球类可能需要自带或租借装备。",
+      "timeWindowFit": "any",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "equipment_guard_required",
+        "avoid_low_energy_unless_requested"
+      ]
+    },
+    {
+      "id": "spo_体育场馆_2",
+      "name": "环屿室内运动场",
+      "category": "sports_active",
+      "subCategory": "体育场馆",
+      "playGroups": [
+        "sports_active"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 71,
+      "durationMins": 90,
+      "suitableFor": [
+        "朋友组队",
+        "情侣互动",
+        "年轻人",
+        "想释放压力",
+        "健康生活"
+      ],
+      "riskTags": [
+        "需要装备/换衣",
+        "可能出汗",
+        "需要预约场地",
+        "有体力门槛"
+      ],
+      "environmentTags": [
+        "运动",
+        "体力消耗",
+        "互动"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "medium",
+      "noiseLevel": "medium",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "equipmentRequired": true,
+      "equipmentNotes": "建议运动鞋、轻便衣物；球类可能需要自带或租借装备。",
+      "timeWindowFit": "any",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "equipment_guard_required",
+        "avoid_low_energy_unless_requested"
+      ]
+    },
+    {
+      "id": "spo_球类运动_1",
+      "name": "北环半场篮球馆",
+      "category": "sports_active",
+      "subCategory": "球类运动",
+      "playGroups": [
+        "sports_active"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 63,
+      "durationMins": 90,
+      "suitableFor": [
+        "朋友组队",
+        "情侣互动",
+        "年轻人",
+        "想释放压力",
+        "健康生活"
+      ],
+      "riskTags": [
+        "需要装备/换衣",
+        "可能出汗",
+        "需要预约场地",
+        "有体力门槛"
+      ],
+      "environmentTags": [
+        "运动",
+        "体力消耗",
+        "互动"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "medium",
+      "noiseLevel": "medium",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "equipmentRequired": true,
+      "equipmentNotes": "建议运动鞋、轻便衣物；球类可能需要自带或租借装备。",
+      "timeWindowFit": "any",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "equipment_guard_required",
+        "avoid_low_energy_unless_requested"
+      ]
+    },
+    {
+      "id": "spo_球类运动_2",
+      "name": "创研乒乓社",
+      "category": "sports_active",
+      "subCategory": "球类运动",
+      "playGroups": [
+        "sports_active"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 71,
+      "durationMins": 90,
+      "suitableFor": [
+        "朋友组队",
+        "情侣互动",
+        "年轻人",
+        "想释放压力",
+        "健康生活"
+      ],
+      "riskTags": [
+        "需要装备/换衣",
+        "可能出汗",
+        "需要预约场地",
+        "有体力门槛"
+      ],
+      "environmentTags": [
+        "运动",
+        "体力消耗",
+        "互动"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "medium",
+      "noiseLevel": "medium",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "equipmentRequired": true,
+      "equipmentNotes": "建议运动鞋、轻便衣物；球类可能需要自带或租借装备。",
+      "timeWindowFit": "any",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "equipment_guard_required",
+        "avoid_low_energy_unless_requested"
+      ]
+    },
+    {
+      "id": "spo_攀岩_飞盘_轻运动_1",
+      "name": "北环抱石墙",
+      "category": "sports_active",
+      "subCategory": "攀岩/飞盘/轻运动",
+      "playGroups": [
+        "sports_active"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 63,
+      "durationMins": 90,
+      "suitableFor": [
+        "朋友组队",
+        "情侣互动",
+        "年轻人",
+        "想释放压力",
+        "健康生活"
+      ],
+      "riskTags": [
+        "需要装备/换衣",
+        "可能出汗",
+        "需要预约场地",
+        "有体力门槛"
+      ],
+      "environmentTags": [
+        "运动",
+        "体力消耗",
+        "互动"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "medium",
+      "noiseLevel": "medium",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "equipmentRequired": true,
+      "equipmentNotes": "建议运动鞋、轻便衣物；球类可能需要自带或租借装备。",
+      "timeWindowFit": "any",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "equipment_guard_required",
+        "avoid_low_energy_unless_requested"
+      ]
+    },
+    {
+      "id": "spo_攀岩_飞盘_轻运动_2",
+      "name": "绿港飞盘草坪",
+      "category": "sports_active",
+      "subCategory": "攀岩/飞盘/轻运动",
+      "playGroups": [
+        "sports_active"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 71,
+      "durationMins": 90,
+      "suitableFor": [
+        "朋友组队",
+        "情侣互动",
+        "年轻人",
+        "想释放压力",
+        "健康生活"
+      ],
+      "riskTags": [
+        "需要装备/换衣",
+        "可能出汗",
+        "需要预约场地",
+        "有体力门槛"
+      ],
+      "environmentTags": [
+        "运动",
+        "体力消耗",
+        "互动"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "medium",
+      "noiseLevel": "medium",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "equipmentRequired": true,
+      "equipmentNotes": "建议运动鞋、轻便衣物；球类可能需要自带或租借装备。",
+      "timeWindowFit": "any",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "equipment_guard_required",
+        "avoid_low_energy_unless_requested"
+      ]
+    },
+    {
+      "id": "spo_户外运动_1",
+      "name": "绿港骑行驿站",
+      "category": "sports_active",
+      "subCategory": "户外运动",
+      "playGroups": [
+        "sports_active"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 63,
+      "durationMins": 100,
+      "suitableFor": [
+        "朋友组队",
+        "情侣互动",
+        "年轻人",
+        "想释放压力",
+        "健康生活"
+      ],
+      "riskTags": [
+        "需要装备/换衣",
+        "可能出汗",
+        "需要预约场地",
+        "有体力门槛"
+      ],
+      "environmentTags": [
+        "运动",
+        "体力消耗",
+        "互动"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "medium",
+      "noiseLevel": "medium",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "equipmentRequired": true,
+      "equipmentNotes": "建议运动鞋、轻便衣物；球类可能需要自带或租借装备。",
+      "timeWindowFit": "any",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "equipment_guard_required",
+        "avoid_low_energy_unless_requested"
+      ]
+    },
+    {
+      "id": "spo_户外运动_2",
+      "name": "北环夜跑路线",
+      "category": "sports_active",
+      "subCategory": "户外运动",
+      "playGroups": [
+        "sports_active"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 71,
+      "durationMins": 100,
+      "suitableFor": [
+        "朋友组队",
+        "情侣互动",
+        "年轻人",
+        "想释放压力",
+        "健康生活"
+      ],
+      "riskTags": [
+        "需要装备/换衣",
+        "可能出汗",
+        "需要预约场地",
+        "有体力门槛"
+      ],
+      "environmentTags": [
+        "运动",
+        "体力消耗",
+        "互动"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "medium",
+      "noiseLevel": "medium",
+      "energyLevel": "high",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "equipmentRequired": true,
+      "equipmentNotes": "建议运动鞋、轻便衣物；球类可能需要自带或租借装备。",
+      "timeWindowFit": "any",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "equipment_guard_required",
+        "avoid_low_energy_unless_requested"
+      ]
+    },
+    {
+      "id": "fam_儿童乐园_1",
+      "name": "环屿童趣乐园",
+      "category": "family_kids",
+      "subCategory": "儿童乐园",
+      "playGroups": [
+        "family_kids",
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 83,
+      "durationMins": 90,
+      "suitableFor": [
+        "带小孩",
+        "家庭半日",
+        "亲子互动",
+        "外地家庭"
+      ],
+      "riskTags": [
+        "周末人多",
+        "年龄适配需确认",
+        "家长可能会累",
+        "停车/婴儿车便利性需确认"
+      ],
+      "environmentTags": [
+        "亲子友好",
+        "家庭",
+        "儿童参与"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "medium",
+      "groupSizeFit": {
+        "min": 2,
+        "max": 5
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "ageRange": [
+        "3-5",
+        "5-8",
+        "8-12"
+      ],
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "require_child_or_family_context",
+        "age_range_match_required"
+      ]
+    },
+    {
+      "id": "fam_儿童乐园_2",
+      "name": "北环乐场亲子馆",
+      "category": "family_kids",
+      "subCategory": "儿童乐园",
+      "playGroups": [
+        "family_kids"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 91,
+      "durationMins": 90,
+      "suitableFor": [
+        "带小孩",
+        "家庭半日",
+        "亲子互动",
+        "外地家庭"
+      ],
+      "riskTags": [
+        "周末人多",
+        "年龄适配需确认",
+        "家长可能会累",
+        "停车/婴儿车便利性需确认"
+      ],
+      "environmentTags": [
+        "亲子友好",
+        "家庭",
+        "儿童参与"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "medium",
+      "groupSizeFit": {
+        "min": 2,
+        "max": 5
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "ageRange": [
+        "3-5",
+        "5-8",
+        "8-12"
+      ],
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "require_child_or_family_context",
+        "age_range_match_required"
+      ]
+    },
+    {
+      "id": "fam_萌宠互动_1",
+      "name": "静北小动物观察屋",
+      "category": "family_kids",
+      "subCategory": "萌宠互动",
+      "playGroups": [
+        "family_kids"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 83,
+      "durationMins": 90,
+      "suitableFor": [
+        "带小孩",
+        "家庭半日",
+        "亲子互动",
+        "外地家庭"
+      ],
+      "riskTags": [
+        "周末人多",
+        "年龄适配需确认",
+        "家长可能会累",
+        "停车/婴儿车便利性需确认"
+      ],
+      "environmentTags": [
+        "亲子友好",
+        "家庭",
+        "儿童参与"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "medium",
+      "groupSizeFit": {
+        "min": 2,
+        "max": 5
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "ageRange": [
+        "3-5",
+        "5-8",
+        "8-12"
+      ],
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "require_child_or_family_context",
+        "age_range_match_required"
+      ]
+    },
+    {
+      "id": "fam_萌宠互动_2",
+      "name": "绿港亲子萌宠营",
+      "category": "family_kids",
+      "subCategory": "萌宠互动",
+      "playGroups": [
+        "family_kids"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 91,
+      "durationMins": 90,
+      "suitableFor": [
+        "带小孩",
+        "家庭半日",
+        "亲子互动",
+        "外地家庭"
+      ],
+      "riskTags": [
+        "周末人多",
+        "年龄适配需确认",
+        "家长可能会累",
+        "停车/婴儿车便利性需确认"
+      ],
+      "environmentTags": [
+        "亲子友好",
+        "家庭",
+        "儿童参与"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "medium",
+      "groupSizeFit": {
+        "min": 2,
+        "max": 5
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "ageRange": [
+        "3-5",
+        "5-8",
+        "8-12"
+      ],
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "require_child_or_family_context",
+        "age_range_match_required"
+      ]
+    },
+    {
+      "id": "fam_亲子科学馆_1",
+      "name": "静北亲子科学站",
+      "category": "family_kids",
+      "subCategory": "亲子科学馆",
+      "playGroups": [
+        "family_kids"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 83,
+      "durationMins": 90,
+      "suitableFor": [
+        "带小孩",
+        "家庭半日",
+        "亲子互动",
+        "外地家庭"
+      ],
+      "riskTags": [
+        "周末人多",
+        "年龄适配需确认",
+        "家长可能会累",
+        "停车/婴儿车便利性需确认"
+      ],
+      "environmentTags": [
+        "亲子友好",
+        "家庭",
+        "儿童参与"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "medium",
+      "groupSizeFit": {
+        "min": 2,
+        "max": 5
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "ageRange": [
+        "3-5",
+        "5-8",
+        "8-12"
+      ],
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "require_child_or_family_context",
+        "age_range_match_required"
+      ]
+    },
+    {
+      "id": "fam_亲子科学馆_2",
+      "name": "环屿小小实验室",
+      "category": "family_kids",
+      "subCategory": "亲子科学馆",
+      "playGroups": [
+        "family_kids",
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 91,
+      "durationMins": 90,
+      "suitableFor": [
+        "带小孩",
+        "家庭半日",
+        "亲子互动",
+        "外地家庭"
+      ],
+      "riskTags": [
+        "周末人多",
+        "年龄适配需确认",
+        "家长可能会累",
+        "停车/婴儿车便利性需确认"
+      ],
+      "environmentTags": [
+        "亲子友好",
+        "家庭",
+        "儿童参与"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "medium",
+      "groupSizeFit": {
+        "min": 2,
+        "max": 5
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "ageRange": [
+        "3-5",
+        "5-8",
+        "8-12"
+      ],
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "require_child_or_family_context",
+        "age_range_match_required"
+      ]
+    },
+    {
+      "id": "fam_亲子剧场_1",
+      "name": "云檐亲子剧场",
+      "category": "family_kids",
+      "subCategory": "亲子剧场",
+      "playGroups": [
+        "family_kids"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 83,
+      "durationMins": 90,
+      "suitableFor": [
+        "带小孩",
+        "家庭半日",
+        "亲子互动",
+        "外地家庭"
+      ],
+      "riskTags": [
+        "周末人多",
+        "年龄适配需确认",
+        "家长可能会累",
+        "停车/婴儿车便利性需确认"
+      ],
+      "environmentTags": [
+        "亲子友好",
+        "家庭",
+        "儿童参与"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "medium",
+      "groupSizeFit": {
+        "min": 2,
+        "max": 5
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "ageRange": [
+        "3-5",
+        "5-8",
+        "8-12"
+      ],
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "require_child_or_family_context",
+        "age_range_match_required"
+      ]
+    },
+    {
+      "id": "fam_亲子剧场_2",
+      "name": "环屿童话小剧场",
+      "category": "family_kids",
+      "subCategory": "亲子剧场",
+      "playGroups": [
+        "family_kids",
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 91,
+      "durationMins": 90,
+      "suitableFor": [
+        "带小孩",
+        "家庭半日",
+        "亲子互动",
+        "外地家庭"
+      ],
+      "riskTags": [
+        "周末人多",
+        "年龄适配需确认",
+        "家长可能会累",
+        "停车/婴儿车便利性需确认"
+      ],
+      "environmentTags": [
+        "亲子友好",
+        "家庭",
+        "儿童参与"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "medium",
+      "groupSizeFit": {
+        "min": 2,
+        "max": 5
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "ageRange": [
+        "3-5",
+        "5-8",
+        "8-12"
+      ],
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "require_child_or_family_context",
+        "age_range_match_required"
+      ]
+    },
+    {
+      "id": "fam_露营采摘_1",
+      "name": "绿港采摘小田",
+      "category": "family_kids",
+      "subCategory": "露营采摘",
+      "playGroups": [
+        "family_kids"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 83,
+      "durationMins": 150,
+      "suitableFor": [
+        "带小孩",
+        "家庭半日",
+        "亲子互动",
+        "外地家庭"
+      ],
+      "riskTags": [
+        "周末人多",
+        "年龄适配需确认",
+        "家长可能会累",
+        "停车/婴儿车便利性需确认"
+      ],
+      "environmentTags": [
+        "亲子友好",
+        "家庭",
+        "儿童参与"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "medium",
+      "groupSizeFit": {
+        "min": 2,
+        "max": 5
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "ageRange": [
+        "3-5",
+        "5-8",
+        "8-12"
+      ],
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "require_child_or_family_context",
+        "age_range_match_required"
+      ]
+    },
+    {
+      "id": "fam_露营采摘_2",
+      "name": "湖风轻露营地",
+      "category": "family_kids",
+      "subCategory": "露营采摘",
+      "playGroups": [
+        "family_kids"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 91,
+      "durationMins": 150,
+      "suitableFor": [
+        "带小孩",
+        "家庭半日",
+        "亲子互动",
+        "外地家庭"
+      ],
+      "riskTags": [
+        "周末人多",
+        "年龄适配需确认",
+        "家长可能会累",
+        "停车/婴儿车便利性需确认"
+      ],
+      "environmentTags": [
+        "亲子友好",
+        "家庭",
+        "儿童参与"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "medium",
+      "groupSizeFit": {
+        "min": 2,
+        "max": 5
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "ageRange": [
+        "3-5",
+        "5-8",
+        "8-12"
+      ],
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "require_child_or_family_context",
+        "age_range_match_required"
+      ]
+    },
+    {
+      "id": "fam_商场亲子活动_1",
+      "name": "环屿周末亲子工坊",
+      "category": "family_kids",
+      "subCategory": "商场亲子活动",
+      "playGroups": [
+        "family_kids",
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 83,
+      "durationMins": 90,
+      "suitableFor": [
+        "带小孩",
+        "家庭半日",
+        "亲子互动",
+        "外地家庭"
+      ],
+      "riskTags": [
+        "周末人多",
+        "年龄适配需确认",
+        "家长可能会累",
+        "停车/婴儿车便利性需确认"
+      ],
+      "environmentTags": [
+        "亲子友好",
+        "家庭",
+        "儿童参与"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "medium",
+      "groupSizeFit": {
+        "min": 2,
+        "max": 5
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "ageRange": [
+        "3-5",
+        "5-8",
+        "8-12"
+      ],
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "require_child_or_family_context",
+        "age_range_match_required"
+      ]
+    },
+    {
+      "id": "fam_商场亲子活动_2",
+      "name": "东门小旅人活动角",
+      "category": "family_kids",
+      "subCategory": "商场亲子活动",
+      "playGroups": [
+        "family_kids",
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 91,
+      "durationMins": 90,
+      "suitableFor": [
+        "带小孩",
+        "家庭半日",
+        "亲子互动",
+        "外地家庭"
+      ],
+      "riskTags": [
+        "周末人多",
+        "年龄适配需确认",
+        "家长可能会累",
+        "停车/婴儿车便利性需确认"
+      ],
+      "environmentTags": [
+        "亲子友好",
+        "家庭",
+        "儿童参与"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "medium",
+      "groupSizeFit": {
+        "min": 2,
+        "max": 5
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "ageRange": [
+        "3-5",
+        "5-8",
+        "8-12"
+      ],
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "require_child_or_family_context",
+        "age_range_match_required"
+      ]
+    },
+    {
+      "id": "fam_文化艺术_diy_1",
+      "name": "静北亲子手作屋",
+      "category": "family_kids",
+      "subCategory": "文化艺术/DIY",
+      "playGroups": [
+        "family_kids"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 83,
+      "durationMins": 90,
+      "suitableFor": [
+        "带小孩",
+        "家庭半日",
+        "亲子互动",
+        "外地家庭"
+      ],
+      "riskTags": [
+        "周末人多",
+        "年龄适配需确认",
+        "家长可能会累",
+        "停车/婴儿车便利性需确认"
+      ],
+      "environmentTags": [
+        "亲子友好",
+        "家庭",
+        "儿童参与"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "medium",
+      "groupSizeFit": {
+        "min": 2,
+        "max": 5
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "ageRange": [
+        "3-5",
+        "5-8",
+        "8-12"
+      ],
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "require_child_or_family_context",
+        "age_range_match_required"
+      ]
+    },
+    {
+      "id": "fam_文化艺术_diy_2",
+      "name": "铸光儿童陶艺角",
+      "category": "family_kids",
+      "subCategory": "文化艺术/DIY",
+      "playGroups": [
+        "family_kids"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 91,
+      "durationMins": 90,
+      "suitableFor": [
+        "带小孩",
+        "家庭半日",
+        "亲子互动",
+        "外地家庭"
+      ],
+      "riskTags": [
+        "周末人多",
+        "年龄适配需确认",
+        "家长可能会累",
+        "停车/婴儿车便利性需确认"
+      ],
+      "environmentTags": [
+        "亲子友好",
+        "家庭",
+        "儿童参与"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "medium",
+      "groupSizeFit": {
+        "min": 2,
+        "max": 5
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "ageRange": [
+        "3-5",
+        "5-8",
+        "8-12"
+      ],
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "require_child_or_family_context",
+        "age_range_match_required"
+      ]
+    },
+    {
+      "id": "fam_动物_自然观察_1",
+      "name": "北庭动物观察站",
+      "category": "family_kids",
+      "subCategory": "动物/自然观察",
+      "playGroups": [
+        "family_kids"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 83,
+      "durationMins": 90,
+      "suitableFor": [
+        "带小孩",
+        "家庭半日",
+        "亲子互动",
+        "外地家庭"
+      ],
+      "riskTags": [
+        "周末人多",
+        "年龄适配需确认",
+        "家长可能会累",
+        "停车/婴儿车便利性需确认"
+      ],
+      "environmentTags": [
+        "亲子友好",
+        "家庭",
+        "儿童参与"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "medium",
+      "groupSizeFit": {
+        "min": 2,
+        "max": 5
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "ageRange": [
+        "3-5",
+        "5-8",
+        "8-12"
+      ],
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "require_child_or_family_context",
+        "age_range_match_required"
+      ]
+    },
+    {
+      "id": "fam_动物_自然观察_2",
+      "name": "绿港自然观察径",
+      "category": "family_kids",
+      "subCategory": "动物/自然观察",
+      "playGroups": [
+        "family_kids"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 91,
+      "durationMins": 90,
+      "suitableFor": [
+        "带小孩",
+        "家庭半日",
+        "亲子互动",
+        "外地家庭"
+      ],
+      "riskTags": [
+        "周末人多",
+        "年龄适配需确认",
+        "家长可能会累",
+        "停车/婴儿车便利性需确认"
+      ],
+      "environmentTags": [
+        "亲子友好",
+        "家庭",
+        "儿童参与"
+      ],
+      "reservationRequired": true,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "medium",
+      "groupSizeFit": {
+        "min": 2,
+        "max": 5
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "ageRange": [
+        "3-5",
+        "5-8",
+        "8-12"
+      ],
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "require_child_or_family_context",
+        "age_range_match_required"
+      ]
+    },
+    {
+      "id": "out_露营采摘_1",
+      "name": "绿港果园采摘线",
+      "category": "outdoor_nature",
+      "subCategory": "露营采摘",
+      "playGroups": [
+        "outdoor_nature"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 43,
+      "durationMins": 150,
+      "suitableFor": [
+        "亲子",
+        "情侣",
+        "朋友轻户外",
+        "外地朋友",
+        "想晒太阳/散步"
+      ],
+      "riskTags": [
+        "天气影响强",
+        "交通可能较远",
+        "停车压力",
+        "蚊虫",
+        "节假日游客多"
+      ],
+      "environmentTags": [
+        "户外",
+        "自然",
+        "低压"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "high",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "outdoorExposure": "high",
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "notesForAgent": [
+        "weather_guard_required",
+        "rain_downweight",
+        "sunny_boost",
+        "heat_downweight"
+      ]
+    },
+    {
+      "id": "out_露营采摘_2",
+      "name": "风岸轻营地",
+      "category": "outdoor_nature",
+      "subCategory": "露营采摘",
+      "playGroups": [
+        "outdoor_nature"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 51,
+      "durationMins": 150,
+      "suitableFor": [
+        "亲子",
+        "情侣",
+        "朋友轻户外",
+        "外地朋友",
+        "想晒太阳/散步"
+      ],
+      "riskTags": [
+        "天气影响强",
+        "交通可能较远",
+        "停车压力",
+        "蚊虫",
+        "节假日游客多"
+      ],
+      "environmentTags": [
+        "户外",
+        "自然",
+        "低压"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "high",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "outdoorExposure": "high",
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "notesForAgent": [
+        "weather_guard_required",
+        "rain_downweight",
+        "sunny_boost",
+        "heat_downweight"
+      ]
+    },
+    {
+      "id": "out_公园_1",
+      "name": "绿港草坪公园",
+      "category": "outdoor_nature",
+      "subCategory": "公园",
+      "playGroups": [
+        "outdoor_nature"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 43,
+      "durationMins": 90,
+      "suitableFor": [
+        "亲子",
+        "情侣",
+        "朋友轻户外",
+        "外地朋友",
+        "想晒太阳/散步"
+      ],
+      "riskTags": [
+        "天气影响强",
+        "交通可能较远",
+        "停车压力",
+        "蚊虫",
+        "节假日游客多"
+      ],
+      "environmentTags": [
+        "户外",
+        "自然",
+        "低压"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "high",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "outdoorExposure": "high",
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "notesForAgent": [
+        "weather_guard_required",
+        "rain_downweight",
+        "sunny_boost",
+        "heat_downweight"
+      ]
+    },
+    {
+      "id": "out_公园_2",
+      "name": "静北松声公园",
+      "category": "outdoor_nature",
+      "subCategory": "公园",
+      "playGroups": [
+        "outdoor_nature"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 51,
+      "durationMins": 90,
+      "suitableFor": [
+        "亲子",
+        "情侣",
+        "朋友轻户外",
+        "外地朋友",
+        "想晒太阳/散步"
+      ],
+      "riskTags": [
+        "天气影响强",
+        "交通可能较远",
+        "停车压力",
+        "蚊虫",
+        "节假日游客多"
+      ],
+      "environmentTags": [
+        "户外",
+        "自然",
+        "低压"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "high",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "outdoorExposure": "high",
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "notesForAgent": [
+        "weather_guard_required",
+        "rain_downweight",
+        "sunny_boost",
+        "heat_downweight"
+      ]
+    },
+    {
+      "id": "out_生态活动_1",
+      "name": "湖风自然课堂",
+      "category": "outdoor_nature",
+      "subCategory": "生态活动",
+      "playGroups": [
+        "outdoor_nature"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 43,
+      "durationMins": 90,
+      "suitableFor": [
+        "亲子",
+        "情侣",
+        "朋友轻户外",
+        "外地朋友",
+        "想晒太阳/散步"
+      ],
+      "riskTags": [
+        "天气影响强",
+        "交通可能较远",
+        "停车压力",
+        "蚊虫",
+        "节假日游客多"
+      ],
+      "environmentTags": [
+        "户外",
+        "自然",
+        "低压"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "high",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "outdoorExposure": "high",
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "notesForAgent": [
+        "weather_guard_required",
+        "rain_downweight",
+        "sunny_boost",
+        "heat_downweight"
+      ]
+    },
+    {
+      "id": "out_生态活动_2",
+      "name": "绿港湿地观察点",
+      "category": "outdoor_nature",
+      "subCategory": "生态活动",
+      "playGroups": [
+        "outdoor_nature"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 51,
+      "durationMins": 90,
+      "suitableFor": [
+        "亲子",
+        "情侣",
+        "朋友轻户外",
+        "外地朋友",
+        "想晒太阳/散步"
+      ],
+      "riskTags": [
+        "天气影响强",
+        "交通可能较远",
+        "停车压力",
+        "蚊虫",
+        "节假日游客多"
+      ],
+      "environmentTags": [
+        "户外",
+        "自然",
+        "低压"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "high",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "outdoorExposure": "high",
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "notesForAgent": [
+        "weather_guard_required",
+        "rain_downweight",
+        "sunny_boost",
+        "heat_downweight"
+      ]
+    },
+    {
+      "id": "out_自然观察_1",
+      "name": "竹影自然观察站",
+      "category": "outdoor_nature",
+      "subCategory": "自然观察",
+      "playGroups": [
+        "outdoor_nature"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 43,
+      "durationMins": 90,
+      "suitableFor": [
+        "亲子",
+        "情侣",
+        "朋友轻户外",
+        "外地朋友",
+        "想晒太阳/散步"
+      ],
+      "riskTags": [
+        "天气影响强",
+        "交通可能较远",
+        "停车压力",
+        "蚊虫",
+        "节假日游客多"
+      ],
+      "environmentTags": [
+        "户外",
+        "自然",
+        "低压"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "high",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "outdoorExposure": "high",
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "notesForAgent": [
+        "weather_guard_required",
+        "rain_downweight",
+        "sunny_boost",
+        "heat_downweight"
+      ]
+    },
+    {
+      "id": "out_自然观察_2",
+      "name": "绿港竹林漫步线",
+      "category": "outdoor_nature",
+      "subCategory": "自然观察",
+      "playGroups": [
+        "outdoor_nature"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 51,
+      "durationMins": 90,
+      "suitableFor": [
+        "亲子",
+        "情侣",
+        "朋友轻户外",
+        "外地朋友",
+        "想晒太阳/散步"
+      ],
+      "riskTags": [
+        "天气影响强",
+        "交通可能较远",
+        "停车压力",
+        "蚊虫",
+        "节假日游客多"
+      ],
+      "environmentTags": [
+        "户外",
+        "自然",
+        "低压"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "high",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "outdoorExposure": "high",
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "notesForAgent": [
+        "weather_guard_required",
+        "rain_downweight",
+        "sunny_boost",
+        "heat_downweight"
+      ]
+    },
+    {
+      "id": "out_户外萌宠_1",
+      "name": "草坪萌宠会客厅",
+      "category": "outdoor_nature",
+      "subCategory": "户外萌宠",
+      "playGroups": [
+        "outdoor_nature"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 43,
+      "durationMins": 90,
+      "suitableFor": [
+        "亲子",
+        "情侣",
+        "朋友轻户外",
+        "外地朋友",
+        "想晒太阳/散步"
+      ],
+      "riskTags": [
+        "天气影响强",
+        "交通可能较远",
+        "停车压力",
+        "蚊虫",
+        "节假日游客多"
+      ],
+      "environmentTags": [
+        "户外",
+        "自然",
+        "低压"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "high",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "outdoorExposure": "high",
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "notesForAgent": [
+        "weather_guard_required",
+        "rain_downweight",
+        "sunny_boost",
+        "heat_downweight"
+      ]
+    },
+    {
+      "id": "out_户外萌宠_2",
+      "name": "北环宠物友好跑道",
+      "category": "outdoor_nature",
+      "subCategory": "户外萌宠",
+      "playGroups": [
+        "outdoor_nature"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 51,
+      "durationMins": 90,
+      "suitableFor": [
+        "亲子",
+        "情侣",
+        "朋友轻户外",
+        "外地朋友",
+        "想晒太阳/散步"
+      ],
+      "riskTags": [
+        "天气影响强",
+        "交通可能较远",
+        "停车压力",
+        "蚊虫",
+        "节假日游客多"
+      ],
+      "environmentTags": [
+        "户外",
+        "自然",
+        "低压"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "high",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "outdoorExposure": "high",
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "notesForAgent": [
+        "weather_guard_required",
+        "rain_downweight",
+        "sunny_boost",
+        "heat_downweight"
+      ]
+    },
+    {
+      "id": "out_轻徒步_散步路线_1",
+      "name": "湖畔轻步道",
+      "category": "outdoor_nature",
+      "subCategory": "轻徒步/散步路线",
+      "playGroups": [
+        "outdoor_nature"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 43,
+      "durationMins": 90,
+      "suitableFor": [
+        "亲子",
+        "情侣",
+        "朋友轻户外",
+        "外地朋友",
+        "想晒太阳/散步"
+      ],
+      "riskTags": [
+        "天气影响强",
+        "交通可能较远",
+        "停车压力",
+        "蚊虫",
+        "节假日游客多"
+      ],
+      "environmentTags": [
+        "户外",
+        "自然",
+        "低压"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "high",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "outdoorExposure": "high",
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "notesForAgent": [
+        "weather_guard_required",
+        "rain_downweight",
+        "sunny_boost",
+        "heat_downweight"
+      ]
+    },
+    {
+      "id": "out_轻徒步_散步路线_2",
+      "name": "静北文化散步线",
+      "category": "outdoor_nature",
+      "subCategory": "轻徒步/散步路线",
+      "playGroups": [
+        "outdoor_nature"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 51,
+      "durationMins": 90,
+      "suitableFor": [
+        "亲子",
+        "情侣",
+        "朋友轻户外",
+        "外地朋友",
+        "想晒太阳/散步"
+      ],
+      "riskTags": [
+        "天气影响强",
+        "交通可能较远",
+        "停车压力",
+        "蚊虫",
+        "节假日游客多"
+      ],
+      "environmentTags": [
+        "户外",
+        "自然",
+        "低压"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "high",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "outdoorExposure": "high",
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "notesForAgent": [
+        "weather_guard_required",
+        "rain_downweight",
+        "sunny_boost",
+        "heat_downweight"
+      ]
+    },
+    {
+      "id": "out_户外体育项目_1",
+      "name": "绿港骑行环线",
+      "category": "outdoor_nature",
+      "subCategory": "户外体育项目",
+      "playGroups": [
+        "outdoor_nature"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 43,
+      "durationMins": 90,
+      "suitableFor": [
+        "亲子",
+        "情侣",
+        "朋友轻户外",
+        "外地朋友",
+        "想晒太阳/散步"
+      ],
+      "riskTags": [
+        "天气影响强",
+        "交通可能较远",
+        "停车压力",
+        "蚊虫",
+        "节假日游客多"
+      ],
+      "environmentTags": [
+        "户外",
+        "自然",
+        "低压"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "high",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "outdoorExposure": "high",
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "notesForAgent": [
+        "weather_guard_required",
+        "rain_downweight",
+        "sunny_boost",
+        "heat_downweight"
+      ]
+    },
+    {
+      "id": "out_户外体育项目_2",
+      "name": "北环开放球场",
+      "category": "outdoor_nature",
+      "subCategory": "户外体育项目",
+      "playGroups": [
+        "outdoor_nature"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 51,
+      "durationMins": 90,
+      "suitableFor": [
+        "亲子",
+        "情侣",
+        "朋友轻户外",
+        "外地朋友",
+        "想晒太阳/散步"
+      ],
+      "riskTags": [
+        "天气影响强",
+        "交通可能较远",
+        "停车压力",
+        "蚊虫",
+        "节假日游客多"
+      ],
+      "environmentTags": [
+        "户外",
+        "自然",
+        "低压"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "high",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "outdoorExposure": "high",
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "notesForAgent": [
+        "weather_guard_required",
+        "rain_downweight",
+        "sunny_boost",
+        "heat_downweight"
+      ]
+    },
+    {
+      "id": "mal_商场_1",
+      "name": "环屿城市客厅",
+      "category": "mall_safe_choice",
+      "subCategory": "商场",
+      "playGroups": [
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 68,
+      "durationMins": 90,
+      "suitableFor": [
+        "怕踩雷",
+        "雨天",
+        "不想折腾",
+        "临时安排",
+        "家庭",
+        "情侣",
+        "朋友"
+      ],
+      "riskTags": [
+        "惊喜感弱",
+        "价格偏高",
+        "饭点排队",
+        "商场停车/动线复杂"
+      ],
+      "environmentTags": [
+        "室内",
+        "稳妥",
+        "低风险"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "mal_商场_2",
+      "name": "东门综合生活中心",
+      "category": "mall_safe_choice",
+      "subCategory": "商场",
+      "playGroups": [
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 76,
+      "durationMins": 90,
+      "suitableFor": [
+        "怕踩雷",
+        "雨天",
+        "不想折腾",
+        "临时安排",
+        "家庭",
+        "情侣",
+        "朋友"
+      ],
+      "riskTags": [
+        "惊喜感弱",
+        "价格偏高",
+        "饭点排队",
+        "商场停车/动线复杂"
+      ],
+      "environmentTags": [
+        "室内",
+        "稳妥",
+        "低风险"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "mal_电影院_1",
+      "name": "环屿雨天影城",
+      "category": "mall_safe_choice",
+      "subCategory": "电影院",
+      "playGroups": [
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 73,
+      "durationMins": 125,
+      "suitableFor": [
+        "怕踩雷",
+        "雨天",
+        "不想折腾",
+        "临时安排",
+        "家庭",
+        "情侣",
+        "朋友"
+      ],
+      "riskTags": [
+        "惊喜感弱",
+        "价格偏高",
+        "饭点排队",
+        "商场停车/动线复杂"
+      ],
+      "environmentTags": [
+        "室内",
+        "稳妥",
+        "低风险"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "mal_电影院_2",
+      "name": "北环家庭影院",
+      "category": "mall_safe_choice",
+      "subCategory": "电影院",
+      "playGroups": [
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 78,
+      "durationMins": 125,
+      "suitableFor": [
+        "怕踩雷",
+        "雨天",
+        "不想折腾",
+        "临时安排",
+        "家庭",
+        "情侣",
+        "朋友"
+      ],
+      "riskTags": [
+        "惊喜感弱",
+        "价格偏高",
+        "饭点排队",
+        "商场停车/动线复杂"
+      ],
+      "environmentTags": [
+        "室内",
+        "稳妥",
+        "低风险"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "mal_商场餐饮_1",
+      "name": "环屿家庭食集",
+      "category": "mall_safe_choice",
+      "subCategory": "商场餐饮",
+      "playGroups": [
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 68,
+      "durationMins": 90,
+      "suitableFor": [
+        "怕踩雷",
+        "雨天",
+        "不想折腾",
+        "临时安排",
+        "家庭",
+        "情侣",
+        "朋友"
+      ],
+      "riskTags": [
+        "惊喜感弱",
+        "价格偏高",
+        "饭点排队",
+        "商场停车/动线复杂"
+      ],
+      "environmentTags": [
+        "室内",
+        "稳妥",
+        "低风险"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "mal_商场餐饮_2",
+      "name": "东门快行食堂",
+      "category": "mall_safe_choice",
+      "subCategory": "商场餐饮",
+      "playGroups": [
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 76,
+      "durationMins": 90,
+      "suitableFor": [
+        "怕踩雷",
+        "雨天",
+        "不想折腾",
+        "临时安排",
+        "家庭",
+        "情侣",
+        "朋友"
+      ],
+      "riskTags": [
+        "惊喜感弱",
+        "价格偏高",
+        "饭点排队",
+        "商场停车/动线复杂"
+      ],
+      "environmentTags": [
+        "室内",
+        "稳妥",
+        "低风险"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "mal_甜品咖啡_1",
+      "name": "光庭甜品社",
+      "category": "mall_safe_choice",
+      "subCategory": "甜品咖啡",
+      "playGroups": [
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 68,
+      "durationMins": 55,
+      "suitableFor": [
+        "怕踩雷",
+        "雨天",
+        "不想折腾",
+        "临时安排",
+        "家庭",
+        "情侣",
+        "朋友"
+      ],
+      "riskTags": [
+        "惊喜感弱",
+        "价格偏高",
+        "饭点排队",
+        "商场停车/动线复杂"
+      ],
+      "environmentTags": [
+        "室内",
+        "稳妥",
+        "低风险"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "mal_甜品咖啡_2",
+      "name": "站前咖啡",
+      "category": "mall_safe_choice",
+      "subCategory": "甜品咖啡",
+      "playGroups": [
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 76,
+      "durationMins": 55,
+      "suitableFor": [
+        "怕踩雷",
+        "雨天",
+        "不想折腾",
+        "临时安排",
+        "家庭",
+        "情侣",
+        "朋友"
+      ],
+      "riskTags": [
+        "惊喜感弱",
+        "价格偏高",
+        "饭点排队",
+        "商场停车/动线复杂"
+      ],
+      "environmentTags": [
+        "室内",
+        "稳妥",
+        "低风险"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "mal_亲子活动_1",
+      "name": "环屿儿童活动角",
+      "category": "mall_safe_choice",
+      "subCategory": "亲子活动",
+      "playGroups": [
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 68,
+      "durationMins": 90,
+      "suitableFor": [
+        "怕踩雷",
+        "雨天",
+        "不想折腾",
+        "临时安排",
+        "家庭",
+        "情侣",
+        "朋友"
+      ],
+      "riskTags": [
+        "惊喜感弱",
+        "价格偏高",
+        "饭点排队",
+        "商场停车/动线复杂"
+      ],
+      "environmentTags": [
+        "室内",
+        "稳妥",
+        "低风险"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "mal_亲子活动_2",
+      "name": "北环亲子小剧场",
+      "category": "mall_safe_choice",
+      "subCategory": "亲子活动",
+      "playGroups": [
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 76,
+      "durationMins": 90,
+      "suitableFor": [
+        "怕踩雷",
+        "雨天",
+        "不想折腾",
+        "临时安排",
+        "家庭",
+        "情侣",
+        "朋友"
+      ],
+      "riskTags": [
+        "惊喜感弱",
+        "价格偏高",
+        "饭点排队",
+        "商场停车/动线复杂"
+      ],
+      "environmentTags": [
+        "室内",
+        "稳妥",
+        "低风险"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "mal_轻购物_1",
+      "name": "环屿轻购物廊",
+      "category": "mall_safe_choice",
+      "subCategory": "轻购物",
+      "playGroups": [
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 68,
+      "durationMins": 90,
+      "suitableFor": [
+        "怕踩雷",
+        "雨天",
+        "不想折腾",
+        "临时安排",
+        "家庭",
+        "情侣",
+        "朋友"
+      ],
+      "riskTags": [
+        "惊喜感弱",
+        "价格偏高",
+        "饭点排队",
+        "商场停车/动线复杂"
+      ],
+      "environmentTags": [
+        "室内",
+        "稳妥",
+        "低风险"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "mal_轻购物_2",
+      "name": "东门旅人轻逛街",
+      "category": "mall_safe_choice",
+      "subCategory": "轻购物",
+      "playGroups": [
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 76,
+      "durationMins": 90,
+      "suitableFor": [
+        "怕踩雷",
+        "雨天",
+        "不想折腾",
+        "临时安排",
+        "家庭",
+        "情侣",
+        "朋友"
+      ],
+      "riskTags": [
+        "惊喜感弱",
+        "价格偏高",
+        "饭点排队",
+        "商场停车/动线复杂"
+      ],
+      "environmentTags": [
+        "室内",
+        "稳妥",
+        "低风险"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "mal_室内展览_快闪_1",
+      "name": "环屿室内快闪展",
+      "category": "mall_safe_choice",
+      "subCategory": "室内展览/快闪",
+      "playGroups": [
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 68,
+      "durationMins": 90,
+      "suitableFor": [
+        "怕踩雷",
+        "雨天",
+        "不想折腾",
+        "临时安排",
+        "家庭",
+        "情侣",
+        "朋友"
+      ],
+      "riskTags": [
+        "惊喜感弱",
+        "价格偏高",
+        "饭点排队",
+        "商场停车/动线复杂"
+      ],
+      "environmentTags": [
+        "室内",
+        "稳妥",
+        "低风险"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "mal_室内展览_快闪_2",
+      "name": "东门到达层小展",
+      "category": "mall_safe_choice",
+      "subCategory": "室内展览/快闪",
+      "playGroups": [
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 76,
+      "durationMins": 90,
+      "suitableFor": [
+        "怕踩雷",
+        "雨天",
+        "不想折腾",
+        "临时安排",
+        "家庭",
+        "情侣",
+        "朋友"
+      ],
+      "riskTags": [
+        "惊喜感弱",
+        "价格偏高",
+        "饭点排队",
+        "商场停车/动线复杂"
+      ],
+      "environmentTags": [
+        "室内",
+        "稳妥",
+        "低风险"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": []
+    },
+    {
+      "id": "mal_商场按摩足疗_1",
+      "name": "环屿商场肩颈放松点",
+      "category": "mall_safe_choice",
+      "subCategory": "商场按摩足疗",
+      "playGroups": [
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 138,
+      "durationMins": 90,
+      "suitableFor": [
+        "怕踩雷",
+        "雨天",
+        "不想折腾",
+        "临时安排",
+        "家庭",
+        "情侣",
+        "朋友"
+      ],
+      "riskTags": [
+        "惊喜感弱",
+        "价格偏高",
+        "饭点排队",
+        "商场停车/动线复杂"
+      ],
+      "environmentTags": [
+        "室内",
+        "稳妥",
+        "低风险"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "avoid_minor"
+      ]
+    },
+    {
+      "id": "mal_商场按摩足疗_2",
+      "name": "北环商场足疗店",
+      "category": "mall_safe_choice",
+      "subCategory": "商场按摩足疗",
+      "playGroups": [
+        "mall_safe_choice"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 146,
+      "durationMins": 90,
+      "suitableFor": [
+        "怕踩雷",
+        "雨天",
+        "不想折腾",
+        "临时安排",
+        "家庭",
+        "情侣",
+        "朋友"
+      ],
+      "riskTags": [
+        "惊喜感弱",
+        "价格偏高",
+        "饭点排队",
+        "商场停车/动线复杂"
+      ],
+      "environmentTags": [
+        "室内",
+        "稳妥",
+        "低风险"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "medium",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 6
+      },
+      "isMainActivity": true,
+      "isSupportService": false,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "avoid_minor"
+      ]
+    },
+    {
+      "id": "ser_酒店_钟点房_休息点_1",
+      "name": "东门云上短住空间",
+      "category": "service_support",
+      "subCategory": "酒店/钟点房/休息点",
+      "playGroups": [
+        "service_support"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 28,
+      "durationMins": 90,
+      "suitableFor": [
+        "出发准备",
+        "等车",
+        "临时补给",
+        "履约支持"
+      ],
+      "riskTags": [
+        "不能作为主玩法",
+        "只适合作为辅助点"
+      ],
+      "environmentTags": [
+        "服务支持",
+        "执行增强"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 8
+      },
+      "isMainActivity": false,
+      "isSupportService": true,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "not_main_activity",
+        "execution_or_fallback_only"
+      ]
+    },
+    {
+      "id": "ser_酒店_钟点房_休息点_2",
+      "name": "环屿安静休息间",
+      "category": "service_support",
+      "subCategory": "酒店/钟点房/休息点",
+      "playGroups": [
+        "service_support"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 36,
+      "durationMins": 90,
+      "suitableFor": [
+        "出发准备",
+        "等车",
+        "临时补给",
+        "履约支持"
+      ],
+      "riskTags": [
+        "不能作为主玩法",
+        "只适合作为辅助点"
+      ],
+      "environmentTags": [
+        "服务支持",
+        "执行增强"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 8
+      },
+      "isMainActivity": false,
+      "isSupportService": true,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "not_main_activity",
+        "execution_or_fallback_only"
+      ]
+    },
+    {
+      "id": "ser_停车场_1",
+      "name": "环屿地下停车区",
+      "category": "service_support",
+      "subCategory": "停车场",
+      "playGroups": [
+        "service_support"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 28,
+      "durationMins": 10,
+      "suitableFor": [
+        "出发准备",
+        "等车",
+        "临时补给",
+        "履约支持"
+      ],
+      "riskTags": [
+        "不能作为主玩法",
+        "只适合作为辅助点"
+      ],
+      "environmentTags": [
+        "服务支持",
+        "执行增强"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 8
+      },
+      "isMainActivity": false,
+      "isSupportService": true,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "not_main_activity",
+        "execution_or_fallback_only"
+      ]
+    },
+    {
+      "id": "ser_停车场_2",
+      "name": "绿港北侧停车场",
+      "category": "service_support",
+      "subCategory": "停车场",
+      "playGroups": [
+        "service_support"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 36,
+      "durationMins": 10,
+      "suitableFor": [
+        "出发准备",
+        "等车",
+        "临时补给",
+        "履约支持"
+      ],
+      "riskTags": [
+        "不能作为主玩法",
+        "只适合作为辅助点"
+      ],
+      "environmentTags": [
+        "服务支持",
+        "执行增强"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 8
+      },
+      "isMainActivity": false,
+      "isSupportService": true,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "not_main_activity",
+        "execution_or_fallback_only"
+      ]
+    },
+    {
+      "id": "ser_寄存点_1",
+      "name": "东门旅人寄存点",
+      "category": "service_support",
+      "subCategory": "寄存点",
+      "playGroups": [
+        "service_support"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 28,
+      "durationMins": 10,
+      "suitableFor": [
+        "出发准备",
+        "等车",
+        "临时补给",
+        "履约支持"
+      ],
+      "riskTags": [
+        "不能作为主玩法",
+        "只适合作为辅助点"
+      ],
+      "environmentTags": [
+        "服务支持",
+        "执行增强"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 8
+      },
+      "isMainActivity": false,
+      "isSupportService": true,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "not_main_activity",
+        "execution_or_fallback_only"
+      ]
+    },
+    {
+      "id": "ser_寄存点_2",
+      "name": "环屿轻寄存柜",
+      "category": "service_support",
+      "subCategory": "寄存点",
+      "playGroups": [
+        "service_support"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 36,
+      "durationMins": 10,
+      "suitableFor": [
+        "出发准备",
+        "等车",
+        "临时补给",
+        "履约支持"
+      ],
+      "riskTags": [
+        "不能作为主玩法",
+        "只适合作为辅助点"
+      ],
+      "environmentTags": [
+        "服务支持",
+        "执行增强"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 8
+      },
+      "isMainActivity": false,
+      "isSupportService": true,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "not_main_activity",
+        "execution_or_fallback_only"
+      ]
+    },
+    {
+      "id": "ser_打车上车点_1",
+      "name": "东门北侧上车点",
+      "category": "service_support",
+      "subCategory": "打车上车点",
+      "playGroups": [
+        "service_support"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 0,
+      "durationMins": 10,
+      "suitableFor": [
+        "出发准备",
+        "等车",
+        "临时补给",
+        "履约支持"
+      ],
+      "riskTags": [
+        "不能作为主玩法",
+        "只适合作为辅助点"
+      ],
+      "environmentTags": [
+        "服务支持",
+        "执行增强"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 8
+      },
+      "isMainActivity": false,
+      "isSupportService": true,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "not_main_activity",
+        "execution_or_fallback_only"
+      ]
+    },
+    {
+      "id": "ser_打车上车点_2",
+      "name": "铸光散场上车口",
+      "category": "service_support",
+      "subCategory": "打车上车点",
+      "playGroups": [
+        "service_support"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 0,
+      "durationMins": 10,
+      "suitableFor": [
+        "出发准备",
+        "等车",
+        "临时补给",
+        "履约支持"
+      ],
+      "riskTags": [
+        "不能作为主玩法",
+        "只适合作为辅助点"
+      ],
+      "environmentTags": [
+        "服务支持",
+        "执行增强"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 8
+      },
+      "isMainActivity": false,
+      "isSupportService": true,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "not_main_activity",
+        "execution_or_fallback_only"
+      ]
+    },
+    {
+      "id": "ser_蛋糕店_1",
+      "name": "23点蛋糕社",
+      "category": "service_support",
+      "subCategory": "蛋糕店",
+      "playGroups": [
+        "service_support"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 28,
+      "durationMins": 10,
+      "suitableFor": [
+        "出发准备",
+        "等车",
+        "临时补给",
+        "履约支持"
+      ],
+      "riskTags": [
+        "不能作为主玩法",
+        "只适合作为辅助点"
+      ],
+      "environmentTags": [
+        "服务支持",
+        "执行增强"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 8
+      },
+      "isMainActivity": false,
+      "isSupportService": true,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "not_main_activity",
+        "execution_or_fallback_only"
+      ]
+    },
+    {
+      "id": "ser_蛋糕店_2",
+      "name": "白昼生日蛋糕柜",
+      "category": "service_support",
+      "subCategory": "蛋糕店",
+      "playGroups": [
+        "service_support"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 36,
+      "durationMins": 10,
+      "suitableFor": [
+        "出发准备",
+        "等车",
+        "临时补给",
+        "履约支持"
+      ],
+      "riskTags": [
+        "不能作为主玩法",
+        "只适合作为辅助点"
+      ],
+      "environmentTags": [
+        "服务支持",
+        "执行增强"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 8
+      },
+      "isMainActivity": false,
+      "isSupportService": true,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "not_main_activity",
+        "execution_or_fallback_only"
+      ]
+    },
+    {
+      "id": "ser_花店_1",
+      "name": "环屿花礼站",
+      "category": "service_support",
+      "subCategory": "花店",
+      "playGroups": [
+        "service_support"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 28,
+      "durationMins": 10,
+      "suitableFor": [
+        "出发准备",
+        "等车",
+        "临时补给",
+        "履约支持"
+      ],
+      "riskTags": [
+        "不能作为主玩法",
+        "只适合作为辅助点"
+      ],
+      "environmentTags": [
+        "服务支持",
+        "执行增强"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 8
+      },
+      "isMainActivity": false,
+      "isSupportService": true,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "not_main_activity",
+        "execution_or_fallback_only"
+      ]
+    },
+    {
+      "id": "ser_花店_2",
+      "name": "静北花事小铺",
+      "category": "service_support",
+      "subCategory": "花店",
+      "playGroups": [
+        "service_support"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 36,
+      "durationMins": 10,
+      "suitableFor": [
+        "出发准备",
+        "等车",
+        "临时补给",
+        "履约支持"
+      ],
+      "riskTags": [
+        "不能作为主玩法",
+        "只适合作为辅助点"
+      ],
+      "environmentTags": [
+        "服务支持",
+        "执行增强"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 8
+      },
+      "isMainActivity": false,
+      "isSupportService": true,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "not_main_activity",
+        "execution_or_fallback_only"
+      ]
+    },
+    {
+      "id": "ser_便利店_雨具点_1",
+      "name": "东门雨具便利点",
+      "category": "service_support",
+      "subCategory": "便利店/雨具点",
+      "playGroups": [
+        "service_support"
+      ],
+      "districtId": "dist_east_gate_hub",
+      "avgCost": 28,
+      "durationMins": 10,
+      "suitableFor": [
+        "出发准备",
+        "等车",
+        "临时补给",
+        "履约支持"
+      ],
+      "riskTags": [
+        "不能作为主玩法",
+        "只适合作为辅助点"
+      ],
+      "environmentTags": [
+        "服务支持",
+        "执行增强"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 8
+      },
+      "isMainActivity": false,
+      "isSupportService": true,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "not_main_activity",
+        "execution_or_fallback_only"
+      ]
+    },
+    {
+      "id": "ser_便利店_雨具点_2",
+      "name": "环屿应急便利店",
+      "category": "service_support",
+      "subCategory": "便利店/雨具点",
+      "playGroups": [
+        "service_support"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 36,
+      "durationMins": 10,
+      "suitableFor": [
+        "出发准备",
+        "等车",
+        "临时补给",
+        "履约支持"
+      ],
+      "riskTags": [
+        "不能作为主玩法",
+        "只适合作为辅助点"
+      ],
+      "environmentTags": [
+        "服务支持",
+        "执行增强"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 8
+      },
+      "isMainActivity": false,
+      "isSupportService": true,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "not_main_activity",
+        "execution_or_fallback_only"
+      ]
+    },
+    {
+      "id": "ser_亲子摄影_1",
+      "name": "环屿亲子摄影角",
+      "category": "service_support",
+      "subCategory": "亲子摄影",
+      "playGroups": [
+        "service_support"
+      ],
+      "districtId": "dist_neon_lane",
+      "avgCost": 28,
+      "durationMins": 90,
+      "suitableFor": [
+        "出发准备",
+        "等车",
+        "临时补给",
+        "履约支持"
+      ],
+      "riskTags": [
+        "不能作为主玩法",
+        "只适合作为辅助点"
+      ],
+      "environmentTags": [
+        "服务支持",
+        "执行增强"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 8
+      },
+      "isMainActivity": false,
+      "isSupportService": true,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "not_main_activity",
+        "execution_or_fallback_only"
+      ]
+    },
+    {
+      "id": "ser_亲子摄影_2",
+      "name": "绿港自然亲子摄影点",
+      "category": "service_support",
+      "subCategory": "亲子摄影",
+      "playGroups": [
+        "service_support"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 36,
+      "durationMins": 90,
+      "suitableFor": [
+        "出发准备",
+        "等车",
+        "临时补给",
+        "履约支持"
+      ],
+      "riskTags": [
+        "不能作为主玩法",
+        "只适合作为辅助点"
+      ],
+      "environmentTags": [
+        "服务支持",
+        "执行增强"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 8
+      },
+      "isMainActivity": false,
+      "isSupportService": true,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "not_main_activity",
+        "execution_or_fallback_only"
+      ]
+    },
+    {
+      "id": "ser_充电_储物服务_1",
+      "name": "东门充电储物站",
+      "category": "service_support",
+      "subCategory": "充电/储物服务",
+      "playGroups": [
+        "service_support"
+      ],
+      "districtId": "dist_quiet_north",
+      "avgCost": 28,
+      "durationMins": 10,
+      "suitableFor": [
+        "出发准备",
+        "等车",
+        "临时补给",
+        "履约支持"
+      ],
+      "riskTags": [
+        "不能作为主玩法",
+        "只适合作为辅助点"
+      ],
+      "environmentTags": [
+        "服务支持",
+        "执行增强"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 8
+      },
+      "isMainActivity": false,
+      "isSupportService": true,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "not_main_activity",
+        "execution_or_fallback_only"
+      ]
+    },
+    {
+      "id": "ser_充电_储物服务_2",
+      "name": "环屿共享充电柜",
+      "category": "service_support",
+      "subCategory": "充电/储物服务",
+      "playGroups": [
+        "service_support"
+      ],
+      "districtId": "dist_north_loop",
+      "avgCost": 36,
+      "durationMins": 10,
+      "suitableFor": [
+        "出发准备",
+        "等车",
+        "临时补给",
+        "履约支持"
+      ],
+      "riskTags": [
+        "不能作为主玩法",
+        "只适合作为辅助点"
+      ],
+      "environmentTags": [
+        "服务支持",
+        "执行增强"
+      ],
+      "reservationRequired": false,
+      "weatherSensitive": "low",
+      "noiseLevel": "low",
+      "energyLevel": "low",
+      "groupSizeFit": {
+        "min": 1,
+        "max": 8
+      },
+      "isMainActivity": false,
+      "isSupportService": true,
+      "timeWindowFit": "any",
+      "equipmentRequired": false,
+      "equipmentNotes": "",
+      "ageRange": [],
+      "outdoorExposure": "low",
+      "notesForAgent": [
+        "not_main_activity",
+        "execution_or_fallback_only"
+      ]
+    }
+  ]
+}

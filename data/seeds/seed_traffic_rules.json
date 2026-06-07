@@ -1,0 +1,1909 @@
+[
+  {
+    "id": "traffic-rule-1-东郊记忆",
+    "sourceSampleId": "sample-1-东郊记忆",
+    "sourceSampleName": "东郊记忆",
+    "district": "东郊记忆—二仙桥",
+    "rawInfo": "园区全年开放；地铁8号线东郊记忆站可达；大活动建议先看官方活动排期",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": true,
+      "keywords": [
+        "地铁",
+        "站"
+      ]
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-2-东八区影视文创园D区",
+    "sourceSampleId": "sample-2-东八区影视文创园D区",
+    "sourceSampleName": "东八区影视文创园D区",
+    "district": "东郊记忆—二仙桥",
+    "rawInfo": "可定位文德路295号；适合联动东郊记忆顺路采样",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-3-MAO-Livehouse成都",
+    "sourceSampleId": "sample-3-MAO-Livehouse成都",
+    "sourceSampleName": "MAO Livehouse成都",
+    "district": "东郊记忆—二仙桥",
+    "rawInfo": "常见演出晚场；地址为成华区杉板桥中路万科天荟城市广场1层1号；购票通常走演出平台",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": true,
+      "keywords": [
+        "购票"
+      ]
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-4-福馆-Full-House成都店",
+    "sourceSampleId": "sample-4-福馆-Full-House成都店",
+    "sourceSampleName": "福馆 Full House（成都店）",
+    "district": "东郊记忆—二仙桥",
+    "rawInfo": "常见晚间演出；导航可搜东郊记忆北大门或建设南路4号附近",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-5-忆咖啡",
+    "sourceSampleId": "sample-5-忆咖啡",
+    "sourceSampleName": "忆咖啡",
+    "district": "东郊记忆—二仙桥",
+    "rawInfo": "位于东郊记忆园区内；适合白天、傍晚两个时段采样比较氛围差异",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-6-7号创意集盒",
+    "sourceSampleId": "sample-6-7号创意集盒",
+    "sourceSampleName": "7号创意集盒",
+    "district": "东郊记忆—二仙桥",
+    "rawInfo": "在东郊记忆片区内，建议结合官方活动或思享会/市集排期采样",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-7-建设路小吃街",
+    "sourceSampleId": "sample-7-建设路小吃街",
+    "sourceSampleName": "建设路小吃街",
+    "district": "猛追湾—建设路",
+    "rawInfo": "建议晚间去；可乘地铁6号线建设北路站步行到达",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": true,
+      "keywords": [
+        "地铁",
+        "站",
+        "步行"
+      ]
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-8-徐亮胖哥烤蹄建设路店",
+    "sourceSampleId": "sample-8-徐亮胖哥烤蹄建设路店",
+    "sourceSampleName": "徐亮胖哥烤蹄（建设路店）",
+    "district": "猛追湾—建设路",
+    "rawInfo": "建设巷1号附近；参考营业时间 11:30-22:30；高峰时段排队明显",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": true,
+      "keywords": [
+        "排队"
+      ]
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": true,
+      "keywords": [
+        "高峰"
+      ]
+    }
+  },
+  {
+    "id": "traffic-rule-9-海乐星量贩KTVSM广场店",
+    "sourceSampleId": "sample-9-海乐星量贩KTVSM广场店",
+    "sourceSampleName": "海乐星量贩KTV（SM广场店）",
+    "district": "猛追湾—建设路",
+    "rawInfo": "位于 SM 广场 4 楼；团购与晚场档期建议提前确认",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-10-G2街区成都成华SM广场店",
+    "sourceSampleId": "sample-10-G2街区成都成华SM广场店",
+    "sourceSampleName": "G2街区成都成华SM广场店",
+    "district": "猛追湾—建设路",
+    "rawInfo": "位于 SM 广场三楼；适合和逛商场、看电影串联",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-11-成都成华SM广场",
+    "sourceSampleId": "sample-11-成都成华SM广场",
+    "sourceSampleName": "成都成华SM广场",
+    "district": "猛追湾—建设路",
+    "rawInfo": "地址成都市成华区二环路东二段29号；公交、打车都方便",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": true,
+      "keywords": [
+        "打车"
+      ]
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-12-万达影城SM广场店",
+    "sourceSampleId": "sample-12-万达影城SM广场店",
+    "sourceSampleName": "万达影城（SM广场店）",
+    "district": "猛追湾—建设路",
+    "rawInfo": "位于建设路商圈，建议按当日片单提前线上选座",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-13-M-Stand成都万象城店",
+    "sourceSampleId": "sample-13-M-Stand成都万象城店",
+    "sourceSampleName": "M Stand（成都万象城店）",
+    "district": "万象城—双庆路",
+    "rawInfo": "地址双庆路8号万象城A馆；参考营业时间07:30起",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-14-兰正韩韩国料理万象城店",
+    "sourceSampleId": "sample-14-兰正韩韩国料理万象城店",
+    "sourceSampleName": "兰正韩·韩国料理（万象城店）",
+    "district": "万象城—双庆路",
+    "rawInfo": "地址为万象城A馆5楼L530号附5号；高峰建议线上排队",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": true,
+      "keywords": [
+        "排队"
+      ]
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": true,
+      "keywords": [
+        "高峰"
+      ]
+    }
+  },
+  {
+    "id": "traffic-rule-15-冰纷万象滑冰场",
+    "sourceSampleId": "sample-15-冰纷万象滑冰场",
+    "sourceSampleName": "冰纷万象滑冰场",
+    "district": "万象城—双庆路",
+    "rawInfo": "位于万象城A馆5楼；建议先看当天场次",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-16-百老汇影城万象城店",
+    "sourceSampleId": "sample-16-百老汇影城万象城店",
+    "sourceSampleName": "百老汇影城（万象城店）",
+    "district": "万象城—双庆路",
+    "rawInfo": "地址双庆路8号华润万象城商场C区4层；商场停车首2小时免费，凭票有抵扣规则",
+    "parking": {
+      "matched": true,
+      "keywords": [
+        "停车"
+      ]
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-17-MELAND-CLUB成都万象城店",
+    "sourceSampleId": "sample-17-MELAND-CLUB成都万象城店",
+    "sourceSampleName": "MELAND CLUB（成都万象城店）",
+    "district": "万象城—双庆路",
+    "rawInfo": "位于万象城F3；建议停留2-4小时",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-18-成都万象城C馆6楼户外乐园",
+    "sourceSampleId": "sample-18-成都万象城C馆6楼户外乐园",
+    "sourceSampleName": "成都万象城C馆6楼户外乐园",
+    "district": "万象城—双庆路",
+    "rawInfo": "位于成都万象城C馆6楼户外；免费入场，个别互动设备单独付费",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-19-成都大熊猫繁育研究基地",
+    "sourceSampleId": "sample-19-成都大熊猫繁育研究基地",
+    "sourceSampleName": "成都大熊猫繁育研究基地",
+    "district": "熊猫基地—北湖",
+    "rawInfo": "夏季 7:30-18:00，17:00 停止入园；建议优先西门公共交通入园",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-20-成都北湖洛嘉森乐园",
+    "sourceSampleId": "sample-20-成都北湖洛嘉森乐园",
+    "sourceSampleName": "成都北湖洛嘉森乐园",
+    "district": "熊猫基地—北湖",
+    "rawInfo": "地址湖山路与蜀龙路交叉口东北200米；常见开放时段10:00-17:30或晚场延长",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-21-北湖生态公园",
+    "sourceSampleId": "sample-21-北湖生态公园",
+    "sourceSampleName": "北湖生态公园",
+    "district": "熊猫基地—北湖",
+    "rawInfo": "免费开放；地址青龙路与湖景一路交叉口南侧150米；可自驾也可公交接驳",
+    "parking": {
+      "matched": true,
+      "keywords": [
+        "自驾"
+      ]
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-22-熊猫绿道北湖生态公园段",
+    "sourceSampleId": "sample-22-熊猫绿道北湖生态公园段",
+    "sourceSampleName": "熊猫绿道（北湖生态公园段）",
+    "district": "熊猫基地—北湖",
+    "rawInfo": "可与北湖生态公园联动；适合早晚骑行，阴天体验更佳",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-23-竹韵餐厅熊猫基地",
+    "sourceSampleId": "sample-23-竹韵餐厅熊猫基地",
+    "sourceSampleName": "竹韵餐厅（熊猫基地）",
+    "district": "熊猫基地—北湖",
+    "rawInfo": "位于熊猫基地天鹅湖畔东南侧；午餐高峰建议错峰",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": true,
+      "keywords": [
+        "高峰"
+      ]
+    }
+  },
+  {
+    "id": "traffic-rule-24-熊猫基地观光车服务",
+    "sourceSampleId": "sample-24-熊猫基地观光车服务",
+    "sourceSampleName": "熊猫基地观光车服务",
+    "district": "熊猫基地—北湖",
+    "rawInfo": "夏季 7:30-17:30 售票/18:00 停运；冬季 8:00-17:00 售票/17:30 停运；票价30元/人",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-25-成都动物园",
+    "sourceSampleId": "sample-25-成都动物园",
+    "sourceSampleName": "成都动物园",
+    "district": "昭觉寺—动物园",
+    "rawInfo": "官方攻略显示夏季8:00-17:30、冬季8:30-17:30；五一等假期可能有限流安排",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-26-成都动物园-海豹馆",
+    "sourceSampleId": "sample-26-成都动物园-海豹馆",
+    "sourceSampleName": "成都动物园-海豹馆",
+    "district": "昭觉寺—动物园",
+    "rawInfo": "位于动物园内昭明路与荆泰一路交叉口东280米附近",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-27-昭觉寺",
+    "sourceSampleId": "sample-27-昭觉寺",
+    "sourceSampleName": "昭觉寺",
+    "district": "昭觉寺—动物园",
+    "rawInfo": "地址昭青路333号；百度地图显示开放约08:00-16:30，昭觉寺南路地铁站可达",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": true,
+      "keywords": [
+        "地铁",
+        "站"
+      ]
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-28-昭觉寺素斋",
+    "sourceSampleId": "sample-28-昭觉寺素斋",
+    "sourceSampleName": "昭觉寺素斋",
+    "district": "昭觉寺—动物园",
+    "rawInfo": "位于昭青路333号昭觉寺内；Trip 显示常见10:00起营业",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-29-泛悦Mall城市广场",
+    "sourceSampleId": "sample-29-泛悦Mall城市广场",
+    "sourceSampleName": "泛悦Mall·城市广场",
+    "district": "昭觉寺—动物园",
+    "rawInfo": "位于昭觉寺南路160号，地铁昭觉寺南路站附近",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": true,
+      "keywords": [
+        "地铁",
+        "站"
+      ]
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-30-笑傲江湖茶府昭觉寺南路店",
+    "sourceSampleId": "sample-30-笑傲江湖茶府昭觉寺南路店",
+    "sourceSampleName": "笑傲江湖茶府（昭觉寺南路店）",
+    "district": "昭觉寺—动物园",
+    "rawInfo": "地址昭觉寺南路119号附1号，可电话咨询包间与营业时间",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-31-乐刻运动健身王府井Discovery店",
+    "sourceSampleId": "sample-31-乐刻运动健身王府井Discovery店",
+    "sourceSampleName": "乐刻运动健身（王府井Discovery店）",
+    "district": "驷马桥—府青路—蓉北",
+    "rawInfo": "位于王府井Discovery购物中心2楼",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-32-振大优体恒温游泳健身佳兆业珑玺",
+    "sourceSampleId": "sample-32-振大优体恒温游泳健身佳兆业珑玺",
+    "sourceSampleName": "振大优体恒温游泳健身（佳兆业珑玺）",
+    "district": "驷马桥—府青路—蓉北",
+    "rawInfo": "常规9:00-22:00；建议周末和晚高峰提前预约",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": true,
+      "keywords": [
+        "预约"
+      ]
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": true,
+      "keywords": [
+        "高峰",
+        "周末"
+      ]
+    }
+  },
+  {
+    "id": "traffic-rule-33-大鼻子儿童乐园成都王府井Discovery店",
+    "sourceSampleId": "sample-33-大鼻子儿童乐园成都王府井Discovery店",
+    "sourceSampleName": "大鼻子儿童乐园（成都王府井Discovery店）",
+    "district": "驷马桥—府青路—蓉北",
+    "rawInfo": "位于成都王府井Discovery F1；适合半天亲子行程",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-34-王府井Discovery",
+    "sourceSampleId": "sample-34-王府井Discovery",
+    "sourceSampleName": "王府井Discovery",
+    "district": "驷马桥—府青路—蓉北",
+    "rawInfo": "地址成华区二环路北四段33号；适合下午到晚间逛街+聚会",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-35-KS-Party-KKTV王府井Discovery店",
+    "sourceSampleId": "sample-35-KS-Party-KKTV王府井Discovery店",
+    "sourceSampleName": "K.S-Party K·KTV（王府井Discovery店）",
+    "district": "驷马桥—府青路—蓉北",
+    "rawInfo": "位于王府井Discovery F4；晚间档更热门",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-36-肆坊美食街",
+    "sourceSampleId": "sample-36-肆坊美食街",
+    "sourceSampleName": "肆坊美食街",
+    "district": "驷马桥—府青路—蓉北",
+    "rawInfo": "与王府井Discovery片区联动，适合晚餐到夜宵时段采样",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-37-瑞幸咖啡钢铁领域店",
+    "sourceSampleId": "sample-37-瑞幸咖啡钢铁领域店",
+    "sourceSampleName": "瑞幸咖啡（钢铁领域店）",
+    "district": "龙潭寺—产业区",
+    "rawInfo": "地址为龙潭工业园成宏路18号钢铁领域A座一层大堂",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-38-小高乒乓球馆龙潭寺店",
+    "sourceSampleId": "sample-38-小高乒乓球馆龙潭寺店",
+    "sourceSampleName": "小高乒乓球馆（龙潭寺店）",
+    "district": "龙潭寺—产业区",
+    "rawInfo": "位于龙港路36号3栋4楼；适合工作日晚间采样",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-39-羽动力羽毛球馆",
+    "sourceSampleId": "sample-39-羽动力羽毛球馆",
+    "sourceSampleName": "羽动力·羽毛球馆",
+    "district": "龙潭寺—产业区",
+    "rawInfo": "建议提前约场；适合下班后与周末白天采样",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": true,
+      "keywords": [
+        "周末"
+      ]
+    }
+  },
+  {
+    "id": "traffic-rule-40-天月茶生活",
+    "sourceSampleId": "sample-40-天月茶生活",
+    "sourceSampleName": "天月茶生活",
+    "district": "龙潭寺—产业区",
+    "rawInfo": "位于华翰路86号；地铁8号线龙潭立交站步行约12分钟",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": true,
+      "keywords": [
+        "地铁",
+        "站",
+        "步行"
+      ]
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-41-麻小川棋牌屋龙潭店",
+    "sourceSampleId": "sample-41-麻小川棋牌屋龙潭店",
+    "sourceSampleName": "麻小川棋牌屋（龙潭店）",
+    "district": "龙潭寺—产业区",
+    "rawInfo": "位于富润生活广场F6；适合晚间和周末组局",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": true,
+      "keywords": [
+        "周末"
+      ]
+    }
+  },
+  {
+    "id": "traffic-rule-42-凯德广场魅力城",
+    "sourceSampleId": "sample-42-凯德广场魅力城",
+    "sourceSampleName": "凯德广场·魅力城",
+    "district": "东客站—保和",
+    "rawInfo": "地址万科路1/9号附近；靠近东三环和东客站，适合转车间隙消费",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": true,
+      "keywords": [
+        "站"
+      ]
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-43-卢米埃影城凯德广场魅力城店",
+    "sourceSampleId": "sample-43-卢米埃影城凯德广场魅力城店",
+    "sourceSampleName": "卢米埃影城（凯德广场魅力城店）",
+    "district": "东客站—保和",
+    "rawInfo": "位于万科路9号凯德广场魅力城4层；可先线上购票",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": true,
+      "keywords": [
+        "购票"
+      ]
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-44-成都东站24小时智能寄存柜",
+    "sourceSampleId": "sample-44-成都东站24小时智能寄存柜",
+    "sourceSampleName": "成都东站24小时智能寄存柜",
+    "district": "东客站—保和",
+    "rawInfo": "东客站负一层落客通道设置智能寄存柜，可从地铁出口或高铁到达层往东广场方向寻找",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": true,
+      "keywords": [
+        "地铁",
+        "站"
+      ]
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-45-答案Answer设计师高空观景酒店成都东站凯德广场店",
+    "sourceSampleId": "sample-45-答案Answer设计师高空观景酒店成都东站凯德广场店",
+    "sourceSampleName": "答案｜Answer设计师高空观景酒店（成都东站凯德广场店）",
+    "district": "东客站—保和",
+    "rawInfo": "成华区万科路19号1幢附50号；适合晚到早走或中转短住",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-46-悠游堂魅力凯德广场店",
+    "sourceSampleId": "sample-46-悠游堂魅力凯德广场店",
+    "sourceSampleName": "悠游堂（魅力凯德广场店）",
+    "district": "东客站—保和",
+    "rawInfo": "地址万科路9号凯德广场3层；适合短时带娃放电",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-47-乡村基凯德广场店",
+    "sourceSampleId": "sample-47-乡村基凯德广场店",
+    "sourceSampleName": "乡村基（凯德广场店）",
+    "district": "东客站—保和",
+    "rawInfo": "位于万科路9号凯德广场B1层；营业约7:30-21:30；适合赶车前后快速解决一餐",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-48-浪美术馆",
+    "sourceSampleId": "sample-48-浪美术馆",
+    "sourceSampleName": "浪美术馆",
+    "district": "东郊记忆—二仙桥",
+    "rawInfo": "营业时间11:00-18:00，可当日预订门票、停车方便",
+    "parking": {
+      "matched": true,
+      "keywords": [
+        "停车"
+      ]
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": true,
+      "keywords": [
+        "门票"
+      ]
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-49-东郊记忆成都国际时尚产业园",
+    "sourceSampleId": "sample-49-东郊记忆成都国际时尚产业园",
+    "sourceSampleName": "东郊记忆·成都国际时尚产业园",
+    "district": "东郊记忆—二仙桥",
+    "rawInfo": "无需门票、有停车场、近地铁口",
+    "parking": {
+      "matched": true,
+      "keywords": [
+        "停车"
+      ]
+    },
+    "metro": {
+      "matched": true,
+      "keywords": [
+        "地铁"
+      ]
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": true,
+      "keywords": [
+        "门票"
+      ]
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-50-东区超现场演艺空间",
+    "sourceSampleId": "sample-50-东区超现场演艺空间",
+    "sourceSampleName": "东区超现场演艺空间",
+    "district": "东郊记忆—二仙桥",
+    "rawInfo": "提需前购票，需提前了解演出时间、交通方便",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": true,
+      "keywords": [
+        "购票"
+      ]
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-51-梦田音乐Livehouse",
+    "sourceSampleId": "sample-51-梦田音乐Livehouse",
+    "sourceSampleName": "梦田音乐Livehouse",
+    "district": "东郊记忆—二仙桥",
+    "rawInfo": "营业时间20:00-次日4:00，交通便利",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-52-董小姐和马丁咖啡馆",
+    "sourceSampleId": "sample-52-董小姐和马丁咖啡馆",
+    "sourceSampleName": "董小姐和马丁咖啡馆",
+    "district": "东郊记忆—二仙桥",
+    "rawInfo": "营业时间10:00-20:00，无停车位",
+    "parking": {
+      "matched": true,
+      "keywords": [
+        "停车",
+        "车位"
+      ]
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-53-春日美食集市",
+    "sourceSampleId": "sample-53-春日美食集市",
+    "sourceSampleName": "春日美食集市",
+    "district": "东郊记忆—二仙桥",
+    "rawInfo": "3月23日-3月29日， 11:00-21:00",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-54-建设路小吃街",
+    "sourceSampleId": "sample-54-建设路小吃街",
+    "sourceSampleName": "建设路小吃街",
+    "district": "猛追湾—建设路",
+    "rawInfo": "无需预约",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": true,
+      "keywords": [
+        "预约"
+      ]
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-55-蜀大侠火锅",
+    "sourceSampleId": "sample-55-蜀大侠火锅",
+    "sourceSampleName": "蜀大侠火锅",
+    "district": "猛追湾—建设路",
+    "rawInfo": "营业时间10:00-2:00，可停车",
+    "parking": {
+      "matched": true,
+      "keywords": [
+        "停车"
+      ]
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-56-TF密室逃脱",
+    "sourceSampleId": "sample-56-TF密室逃脱",
+    "sourceSampleName": "TF密室逃脱",
+    "district": "猛追湾—建设路",
+    "rawInfo": "营业时间10:00-23:00、交通方便",
+    "parking": {
+      "matched": false,
+      "keywords": []
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-57-无忧桌游吧",
+    "sourceSampleId": "sample-57-无忧桌游吧",
+    "sourceSampleName": "无忧桌游吧",
+    "district": "猛追湾—建设路",
+    "rawInfo": "营业时间12:00-24:00，需提前预约，付费停车，交通方便",
+    "parking": {
+      "matched": true,
+      "keywords": [
+        "停车"
+      ]
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": true,
+      "keywords": [
+        "预约"
+      ]
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-58-印象城商场",
+    "sourceSampleId": "sample-58-印象城商场",
+    "sourceSampleName": "印象城（商场）",
+    "district": "猛追湾—建设路",
+    "rawInfo": "10:00-22:00、可停车、交通方便",
+    "parking": {
+      "matched": true,
+      "keywords": [
+        "停车"
+      ]
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  },
+  {
+    "id": "traffic-rule-59-万象城商场",
+    "sourceSampleId": "sample-59-万象城商场",
+    "sourceSampleName": "万象城（商场）",
+    "district": "万象城—双庆路",
+    "rawInfo": "10:00-22:00、可停车、交通方便",
+    "parking": {
+      "matched": true,
+      "keywords": [
+        "停车"
+      ]
+    },
+    "metro": {
+      "matched": false,
+      "keywords": []
+    },
+    "queue": {
+      "matched": false,
+      "keywords": []
+    },
+    "reservation": {
+      "matched": false,
+      "keywords": []
+    },
+    "taxi": {
+      "matched": false,
+      "keywords": []
+    },
+    "crowding": {
+      "matched": false,
+      "keywords": []
+    }
+  }
+]

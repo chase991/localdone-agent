@@ -1,0 +1,320 @@
+[
+  {
+    "id": "foundry-gate",
+    "name": "Foundry Gate",
+    "chineseName": "铸光门",
+    "district": "铸光区",
+    "coordinate": {
+      "x": 340,
+      "y": 400
+    },
+    "lineIds": [
+      "m1-amber",
+      "m3-cobalt"
+    ],
+    "isInterchange": true,
+    "nearPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03",
+      "mock-poi-foundry-quarter-04",
+      "mock-poi-foundry-quarter-05"
+    ],
+    "entryHints": [
+      "出口指向清晰",
+      "雨天优先选择有顶棚通道"
+    ],
+    "crowdProfile": "换乘客流高，周末和晚高峰需要预留时间。"
+  },
+  {
+    "id": "neon-crossing",
+    "name": "Neon Crossing",
+    "chineseName": "霓巷交汇",
+    "district": "霓巷区",
+    "coordinate": {
+      "x": 580,
+      "y": 400
+    },
+    "lineIds": [
+      "m1-amber"
+    ],
+    "isInterchange": false,
+    "nearPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03",
+      "mock-poi-neon-lane-04",
+      "mock-poi-neon-lane-05"
+    ],
+    "entryHints": [
+      "出口指向清晰",
+      "雨天优先选择有顶棚通道"
+    ],
+    "crowdProfile": "常规客流，随片区活动强度波动。"
+  },
+  {
+    "id": "halo-center",
+    "name": "Halo Center",
+    "chineseName": "环屿中心",
+    "district": "环屿商圈",
+    "coordinate": {
+      "x": 840,
+      "y": 420
+    },
+    "lineIds": [
+      "m1-amber",
+      "m2-jade",
+      "m3-cobalt"
+    ],
+    "isInterchange": true,
+    "nearPoiIds": [
+      "mock-poi-halo-district-01",
+      "mock-poi-halo-district-02",
+      "mock-poi-halo-district-03",
+      "mock-poi-halo-district-04",
+      "mock-poi-halo-district-05"
+    ],
+    "entryHints": [
+      "出口指向清晰",
+      "雨天优先选择有顶棚通道"
+    ],
+    "crowdProfile": "换乘客流高，周末和晚高峰需要预留时间。"
+  },
+  {
+    "id": "east-gate-terminal",
+    "name": "East Gate Terminal",
+    "chineseName": "东门总站",
+    "district": "东门枢纽",
+    "coordinate": {
+      "x": 1120,
+      "y": 500
+    },
+    "lineIds": [
+      "m1-amber",
+      "m2-jade",
+      "m3-cobalt"
+    ],
+    "isInterchange": true,
+    "nearPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03",
+      "mock-poi-east-gate-hub-04",
+      "mock-poi-east-gate-hub-05"
+    ],
+    "entryHints": [
+      "出口指向清晰",
+      "雨天优先选择有顶棚通道"
+    ],
+    "crowdProfile": "换乘客流高，周末和晚高峰需要预留时间。"
+  },
+  {
+    "id": "north-loop-arena",
+    "name": "North Loop Arena",
+    "chineseName": "北环场",
+    "district": "北环区",
+    "coordinate": {
+      "x": 360,
+      "y": 200
+    },
+    "lineIds": [
+      "m1-amber"
+    ],
+    "isInterchange": false,
+    "nearPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03",
+      "mock-poi-north-loop-04",
+      "mock-poi-north-loop-05"
+    ],
+    "entryHints": [
+      "出口指向清晰",
+      "雨天优先选择有顶棚通道"
+    ],
+    "crowdProfile": "常规客流，随片区活动强度波动。"
+  },
+  {
+    "id": "quiet-court",
+    "name": "Quiet Court",
+    "chineseName": "静庭",
+    "district": "静北区",
+    "coordinate": {
+      "x": 680,
+      "y": 200
+    },
+    "lineIds": [
+      "m2-jade"
+    ],
+    "isInterchange": false,
+    "nearPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03",
+      "mock-poi-quiet-north-04",
+      "mock-poi-quiet-north-05"
+    ],
+    "entryHints": [
+      "出口指向清晰",
+      "雨天优先选择有顶棚通道"
+    ],
+    "crowdProfile": "常规客流，随片区活动强度波动。"
+  },
+  {
+    "id": "north-pavilion",
+    "name": "North Pavilion",
+    "chineseName": "北亭",
+    "district": "静北区",
+    "coordinate": {
+      "x": 600,
+      "y": 280
+    },
+    "lineIds": [
+      "m2-jade"
+    ],
+    "isInterchange": false,
+    "nearPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03",
+      "mock-poi-quiet-north-04",
+      "mock-poi-quiet-north-05"
+    ],
+    "entryHints": [
+      "出口指向清晰",
+      "雨天优先选择有顶棚通道"
+    ],
+    "crowdProfile": "常规客流，随片区活动强度波动。"
+  },
+  {
+    "id": "green-quay",
+    "name": "Green Quay",
+    "chineseName": "绿港码头",
+    "district": "绿港区",
+    "coordinate": {
+      "x": 1000,
+      "y": 200
+    },
+    "lineIds": [
+      "m2-jade"
+    ],
+    "isInterchange": false,
+    "nearPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03",
+      "mock-poi-green-harbor-04",
+      "mock-poi-green-harbor-05"
+    ],
+    "entryHints": [
+      "出口指向清晰",
+      "雨天优先选择有顶棚通道"
+    ],
+    "crowdProfile": "常规客流，随片区活动强度波动。"
+  },
+  {
+    "id": "forge-commons",
+    "name": "Forge Commons",
+    "chineseName": "创研广场",
+    "district": "创研区",
+    "coordinate": {
+      "x": 360,
+      "y": 640
+    },
+    "lineIds": [
+      "m3-cobalt"
+    ],
+    "isInterchange": false,
+    "nearPoiIds": [
+      "mock-poi-forge-park-01",
+      "mock-poi-forge-park-02",
+      "mock-poi-forge-park-03",
+      "mock-poi-forge-park-04",
+      "mock-poi-forge-park-05"
+    ],
+    "entryHints": [
+      "出口指向清晰",
+      "雨天优先选择有顶棚通道"
+    ],
+    "crowdProfile": "常规客流，随片区活动强度波动。"
+  },
+  {
+    "id": "meridian-exchange",
+    "name": "Meridian Exchange",
+    "chineseName": "子午换乘",
+    "district": "环屿商圈",
+    "coordinate": {
+      "x": 960,
+      "y": 420
+    },
+    "lineIds": [
+      "m1-amber",
+      "m3-cobalt"
+    ],
+    "isInterchange": true,
+    "nearPoiIds": [
+      "mock-poi-halo-district-01",
+      "mock-poi-halo-district-02",
+      "mock-poi-halo-district-03",
+      "mock-poi-halo-district-04",
+      "mock-poi-halo-district-05"
+    ],
+    "entryHints": [
+      "出口指向清晰",
+      "雨天优先选择有顶棚通道"
+    ],
+    "crowdProfile": "换乘客流高，周末和晚高峰需要预留时间。"
+  },
+  {
+    "id": "harbor-south",
+    "name": "Harbor South",
+    "chineseName": "港南",
+    "district": "绿港区",
+    "coordinate": {
+      "x": 960,
+      "y": 320
+    },
+    "lineIds": [
+      "m2-jade"
+    ],
+    "isInterchange": false,
+    "nearPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03",
+      "mock-poi-green-harbor-04",
+      "mock-poi-green-harbor-05"
+    ],
+    "entryHints": [
+      "出口指向清晰",
+      "雨天优先选择有顶棚通道"
+    ],
+    "crowdProfile": "常规客流，随片区活动强度波动。"
+  },
+  {
+    "id": "foundry-south",
+    "name": "Foundry South",
+    "chineseName": "铸光南",
+    "district": "铸光区",
+    "coordinate": {
+      "x": 340,
+      "y": 520
+    },
+    "lineIds": [
+      "m3-cobalt"
+    ],
+    "isInterchange": false,
+    "nearPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03",
+      "mock-poi-foundry-quarter-04",
+      "mock-poi-foundry-quarter-05"
+    ],
+    "entryHints": [
+      "出口指向清晰",
+      "雨天优先选择有顶棚通道"
+    ],
+    "crowdProfile": "常规客流，随片区活动强度波动。"
+  }
+]

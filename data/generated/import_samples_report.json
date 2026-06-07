@@ -1,0 +1,30 @@
+{
+  "sourceFile": "data/raw/chenghua_samples_cleaned.xlsx",
+  "sheetName": "合并清洗表",
+  "importedRows": 59,
+  "emptyValueCounts": {
+    "serialNumber": 0,
+    "district": 0,
+    "primaryCategory": 0,
+    "sampleName": 0,
+    "sampleType": 0,
+    "sampleAttributes": 0,
+    "realTags": 0,
+    "positiveKeywords": 0,
+    "negativeKeywords": 0,
+    "timeTrafficReservationInfo": 0,
+    "confidence": 0,
+    "seedTarget": 0,
+    "sourceUrl": 12,
+    "sourceNote": 0
+  },
+  "warnings": [],
+  "generatedFiles": [
+    "data/seeds/seed_samples_raw.json",
+    "data/seeds/seed_districts.json",
+    "data/seeds/seed_poi_templates.json",
+    "data/seeds/seed_review_rules.json",
+    "data/seeds/seed_traffic_rules.json",
+    "data/seeds/seed_scenarios.json"
+  ]
+}

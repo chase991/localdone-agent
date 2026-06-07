@@ -1,0 +1,1035 @@
+[
+  {
+    "id": "mock-traffic-foundry-quarter-parking_pressure",
+    "district": "铸光区",
+    "eventType": "parking_pressure",
+    "timeWindow": "周末 14:00-21:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03",
+      "mock-poi-foundry-quarter-04",
+      "mock-poi-foundry-quarter-05",
+      "mock-poi-foundry-quarter-06",
+      "mock-poi-foundry-quarter-07",
+      "mock-poi-foundry-quarter-08"
+    ],
+    "message": "核心入口和地下停车区压力上升。",
+    "mitigation": "优先地铁或提前一站停车后步行。"
+  },
+  {
+    "id": "mock-traffic-foundry-quarter-metro_recommended",
+    "district": "铸光区",
+    "eventType": "metro_recommended",
+    "timeWindow": "全天",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03",
+      "mock-poi-foundry-quarter-04",
+      "mock-poi-foundry-quarter-05",
+      "mock-poi-foundry-quarter-06",
+      "mock-poi-foundry-quarter-07",
+      "mock-poi-foundry-quarter-08"
+    ],
+    "message": "轨道交通比地面车流更稳定。",
+    "mitigation": "优先选择最近站点进入片区。"
+  },
+  {
+    "id": "mock-traffic-foundry-quarter-taxi_difficult",
+    "district": "铸光区",
+    "eventType": "taxi_difficult",
+    "timeWindow": "周末晚高峰",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03",
+      "mock-poi-foundry-quarter-04",
+      "mock-poi-foundry-quarter-05",
+      "mock-poi-foundry-quarter-06",
+      "mock-poi-foundry-quarter-07",
+      "mock-poi-foundry-quarter-08"
+    ],
+    "message": "热门点位散场后叫车等待增加。",
+    "mitigation": "提前 15 分钟叫车，或步行到主干道外侧上车。"
+  },
+  {
+    "id": "mock-traffic-foundry-quarter-weekend_crowd",
+    "district": "铸光区",
+    "eventType": "weekend_crowd",
+    "timeWindow": "周六/周日 15:00-20:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03",
+      "mock-poi-foundry-quarter-04",
+      "mock-poi-foundry-quarter-05",
+      "mock-poi-foundry-quarter-06",
+      "mock-poi-foundry-quarter-07",
+      "mock-poi-foundry-quarter-08"
+    ],
+    "message": "周末客流集中，餐饮和娱乐点位容易拥挤。",
+    "mitigation": "把热门点位放在第一站，餐饮准备同区备选。"
+  },
+  {
+    "id": "mock-traffic-foundry-quarter-rainy_day_outdoor_penalty",
+    "district": "铸光区",
+    "eventType": "rainy_day_outdoor_penalty",
+    "timeWindow": "雨天全天",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03",
+      "mock-poi-foundry-quarter-04",
+      "mock-poi-foundry-quarter-05",
+      "mock-poi-foundry-quarter-06",
+      "mock-poi-foundry-quarter-07",
+      "mock-poi-foundry-quarter-08"
+    ],
+    "message": "户外和慢行体验下降，步行转场成本增加。",
+    "mitigation": "切换到室内点位或缩短户外停留。"
+  },
+  {
+    "id": "mock-traffic-foundry-quarter-dinner_queue",
+    "district": "铸光区",
+    "eventType": "dinner_queue",
+    "timeWindow": "17:30-20:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03",
+      "mock-poi-foundry-quarter-04",
+      "mock-poi-foundry-quarter-05",
+      "mock-poi-foundry-quarter-06",
+      "mock-poi-foundry-quarter-07",
+      "mock-poi-foundry-quarter-08"
+    ],
+    "message": "晚餐时段排队和等位概率上升。",
+    "mitigation": "提前取号或把正餐提前到 17:00 前后。"
+  },
+  {
+    "id": "mock-traffic-foundry-quarter-event_dispersal",
+    "district": "铸光区",
+    "eventType": "event_dispersal",
+    "timeWindow": "演出/活动结束后 21:30-23:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03",
+      "mock-poi-foundry-quarter-04",
+      "mock-poi-foundry-quarter-05",
+      "mock-poi-foundry-quarter-06",
+      "mock-poi-foundry-quarter-07",
+      "mock-poi-foundry-quarter-08"
+    ],
+    "message": "散场口和临停区会短时拥堵。",
+    "mitigation": "先去附近休息点错峰离开。"
+  },
+  {
+    "id": "mock-traffic-neon-lane-parking_pressure",
+    "district": "霓巷区",
+    "eventType": "parking_pressure",
+    "timeWindow": "周末 14:00-21:00",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03",
+      "mock-poi-neon-lane-04",
+      "mock-poi-neon-lane-05",
+      "mock-poi-neon-lane-06",
+      "mock-poi-neon-lane-07",
+      "mock-poi-neon-lane-08"
+    ],
+    "message": "核心入口和地下停车区压力上升。",
+    "mitigation": "优先地铁或提前一站停车后步行。"
+  },
+  {
+    "id": "mock-traffic-neon-lane-metro_recommended",
+    "district": "霓巷区",
+    "eventType": "metro_recommended",
+    "timeWindow": "全天",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03",
+      "mock-poi-neon-lane-04",
+      "mock-poi-neon-lane-05",
+      "mock-poi-neon-lane-06",
+      "mock-poi-neon-lane-07",
+      "mock-poi-neon-lane-08"
+    ],
+    "message": "轨道交通比地面车流更稳定。",
+    "mitigation": "优先选择最近站点进入片区。"
+  },
+  {
+    "id": "mock-traffic-neon-lane-taxi_difficult",
+    "district": "霓巷区",
+    "eventType": "taxi_difficult",
+    "timeWindow": "周末晚高峰",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03",
+      "mock-poi-neon-lane-04",
+      "mock-poi-neon-lane-05",
+      "mock-poi-neon-lane-06",
+      "mock-poi-neon-lane-07",
+      "mock-poi-neon-lane-08"
+    ],
+    "message": "热门点位散场后叫车等待增加。",
+    "mitigation": "提前 15 分钟叫车，或步行到主干道外侧上车。"
+  },
+  {
+    "id": "mock-traffic-neon-lane-weekend_crowd",
+    "district": "霓巷区",
+    "eventType": "weekend_crowd",
+    "timeWindow": "周六/周日 15:00-20:00",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03",
+      "mock-poi-neon-lane-04",
+      "mock-poi-neon-lane-05",
+      "mock-poi-neon-lane-06",
+      "mock-poi-neon-lane-07",
+      "mock-poi-neon-lane-08"
+    ],
+    "message": "周末客流集中，餐饮和娱乐点位容易拥挤。",
+    "mitigation": "把热门点位放在第一站，餐饮准备同区备选。"
+  },
+  {
+    "id": "mock-traffic-neon-lane-rainy_day_outdoor_penalty",
+    "district": "霓巷区",
+    "eventType": "rainy_day_outdoor_penalty",
+    "timeWindow": "雨天全天",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-taxonomy-out_公园_2",
+      "mock-poi-taxonomy-out_生态活动_1",
+      "mock-poi-taxonomy-out_轻徒步_散步路线_2",
+      "mock-poi-taxonomy-out_户外体育项目_1"
+    ],
+    "message": "户外和慢行体验下降，步行转场成本增加。",
+    "mitigation": "切换到室内点位或缩短户外停留。"
+  },
+  {
+    "id": "mock-traffic-neon-lane-dinner_queue",
+    "district": "霓巷区",
+    "eventType": "dinner_queue",
+    "timeWindow": "17:30-20:00",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03",
+      "mock-poi-neon-lane-04",
+      "mock-poi-neon-lane-05",
+      "mock-poi-neon-lane-06",
+      "mock-poi-neon-lane-07",
+      "mock-poi-neon-lane-08"
+    ],
+    "message": "晚餐时段排队和等位概率上升。",
+    "mitigation": "提前取号或把正餐提前到 17:00 前后。"
+  },
+  {
+    "id": "mock-traffic-neon-lane-event_dispersal",
+    "district": "霓巷区",
+    "eventType": "event_dispersal",
+    "timeWindow": "演出/活动结束后 21:30-23:00",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03",
+      "mock-poi-neon-lane-04",
+      "mock-poi-neon-lane-05",
+      "mock-poi-neon-lane-06",
+      "mock-poi-neon-lane-07",
+      "mock-poi-neon-lane-08"
+    ],
+    "message": "散场口和临停区会短时拥堵。",
+    "mitigation": "先去附近休息点错峰离开。"
+  },
+  {
+    "id": "mock-traffic-halo-district-parking_pressure",
+    "district": "环屿商圈",
+    "eventType": "parking_pressure",
+    "timeWindow": "周末 14:00-21:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-halo-district-01",
+      "mock-poi-halo-district-02",
+      "mock-poi-halo-district-03",
+      "mock-poi-halo-district-04",
+      "mock-poi-halo-district-05",
+      "mock-poi-halo-district-06",
+      "mock-poi-halo-district-07",
+      "mock-poi-halo-district-08"
+    ],
+    "message": "核心入口和地下停车区压力上升。",
+    "mitigation": "优先地铁或提前一站停车后步行。"
+  },
+  {
+    "id": "mock-traffic-halo-district-metro_recommended",
+    "district": "环屿商圈",
+    "eventType": "metro_recommended",
+    "timeWindow": "全天",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-halo-district-01",
+      "mock-poi-halo-district-02",
+      "mock-poi-halo-district-03",
+      "mock-poi-halo-district-04",
+      "mock-poi-halo-district-05",
+      "mock-poi-halo-district-06",
+      "mock-poi-halo-district-07",
+      "mock-poi-halo-district-08"
+    ],
+    "message": "轨道交通比地面车流更稳定。",
+    "mitigation": "优先选择最近站点进入片区。"
+  },
+  {
+    "id": "mock-traffic-halo-district-taxi_difficult",
+    "district": "环屿商圈",
+    "eventType": "taxi_difficult",
+    "timeWindow": "周末晚高峰",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-halo-district-01",
+      "mock-poi-halo-district-02",
+      "mock-poi-halo-district-03",
+      "mock-poi-halo-district-04",
+      "mock-poi-halo-district-05",
+      "mock-poi-halo-district-06",
+      "mock-poi-halo-district-07",
+      "mock-poi-halo-district-08"
+    ],
+    "message": "热门点位散场后叫车等待增加。",
+    "mitigation": "提前 15 分钟叫车，或步行到主干道外侧上车。"
+  },
+  {
+    "id": "mock-traffic-halo-district-weekend_crowd",
+    "district": "环屿商圈",
+    "eventType": "weekend_crowd",
+    "timeWindow": "周六/周日 15:00-20:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-halo-district-01",
+      "mock-poi-halo-district-02",
+      "mock-poi-halo-district-03",
+      "mock-poi-halo-district-04",
+      "mock-poi-halo-district-05",
+      "mock-poi-halo-district-06",
+      "mock-poi-halo-district-07",
+      "mock-poi-halo-district-08"
+    ],
+    "message": "周末客流集中，餐饮和娱乐点位容易拥挤。",
+    "mitigation": "把热门点位放在第一站，餐饮准备同区备选。"
+  },
+  {
+    "id": "mock-traffic-halo-district-rainy_day_outdoor_penalty",
+    "district": "环屿商圈",
+    "eventType": "rainy_day_outdoor_penalty",
+    "timeWindow": "雨天全天",
+    "severity": "high",
+    "affectedPoiIds": [],
+    "message": "户外和慢行体验下降，步行转场成本增加。",
+    "mitigation": "切换到室内点位或缩短户外停留。"
+  },
+  {
+    "id": "mock-traffic-halo-district-dinner_queue",
+    "district": "环屿商圈",
+    "eventType": "dinner_queue",
+    "timeWindow": "17:30-20:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-halo-district-01",
+      "mock-poi-halo-district-02",
+      "mock-poi-halo-district-03",
+      "mock-poi-halo-district-04",
+      "mock-poi-halo-district-05",
+      "mock-poi-halo-district-06",
+      "mock-poi-halo-district-07",
+      "mock-poi-halo-district-08"
+    ],
+    "message": "晚餐时段排队和等位概率上升。",
+    "mitigation": "提前取号或把正餐提前到 17:00 前后。"
+  },
+  {
+    "id": "mock-traffic-halo-district-event_dispersal",
+    "district": "环屿商圈",
+    "eventType": "event_dispersal",
+    "timeWindow": "演出/活动结束后 21:30-23:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-halo-district-01",
+      "mock-poi-halo-district-02",
+      "mock-poi-halo-district-03",
+      "mock-poi-halo-district-04",
+      "mock-poi-halo-district-05",
+      "mock-poi-halo-district-06",
+      "mock-poi-halo-district-07",
+      "mock-poi-halo-district-08"
+    ],
+    "message": "散场口和临停区会短时拥堵。",
+    "mitigation": "先去附近休息点错峰离开。"
+  },
+  {
+    "id": "mock-traffic-green-harbor-parking_pressure",
+    "district": "绿港区",
+    "eventType": "parking_pressure",
+    "timeWindow": "周末 14:00-21:00",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03",
+      "mock-poi-green-harbor-04",
+      "mock-poi-green-harbor-05",
+      "mock-poi-green-harbor-06",
+      "mock-poi-green-harbor-07",
+      "mock-poi-green-harbor-08"
+    ],
+    "message": "核心入口和地下停车区压力上升。",
+    "mitigation": "优先地铁或提前一站停车后步行。"
+  },
+  {
+    "id": "mock-traffic-green-harbor-metro_recommended",
+    "district": "绿港区",
+    "eventType": "metro_recommended",
+    "timeWindow": "全天",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03",
+      "mock-poi-green-harbor-04",
+      "mock-poi-green-harbor-05",
+      "mock-poi-green-harbor-06",
+      "mock-poi-green-harbor-07",
+      "mock-poi-green-harbor-08"
+    ],
+    "message": "轨道交通比地面车流更稳定。",
+    "mitigation": "优先选择最近站点进入片区。"
+  },
+  {
+    "id": "mock-traffic-green-harbor-taxi_difficult",
+    "district": "绿港区",
+    "eventType": "taxi_difficult",
+    "timeWindow": "周末晚高峰",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03",
+      "mock-poi-green-harbor-04",
+      "mock-poi-green-harbor-05",
+      "mock-poi-green-harbor-06",
+      "mock-poi-green-harbor-07",
+      "mock-poi-green-harbor-08"
+    ],
+    "message": "热门点位散场后叫车等待增加。",
+    "mitigation": "提前 15 分钟叫车，或步行到主干道外侧上车。"
+  },
+  {
+    "id": "mock-traffic-green-harbor-weekend_crowd",
+    "district": "绿港区",
+    "eventType": "weekend_crowd",
+    "timeWindow": "周六/周日 15:00-20:00",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03",
+      "mock-poi-green-harbor-04",
+      "mock-poi-green-harbor-05",
+      "mock-poi-green-harbor-06",
+      "mock-poi-green-harbor-07",
+      "mock-poi-green-harbor-08"
+    ],
+    "message": "周末客流集中，餐饮和娱乐点位容易拥挤。",
+    "mitigation": "把热门点位放在第一站，餐饮准备同区备选。"
+  },
+  {
+    "id": "mock-traffic-green-harbor-rainy_day_outdoor_penalty",
+    "district": "绿港区",
+    "eventType": "rainy_day_outdoor_penalty",
+    "timeWindow": "雨天全天",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03",
+      "mock-poi-green-harbor-04",
+      "mock-poi-green-harbor-05",
+      "mock-poi-green-harbor-06",
+      "mock-poi-green-harbor-07",
+      "mock-poi-green-harbor-08"
+    ],
+    "message": "户外和慢行体验下降，步行转场成本增加。",
+    "mitigation": "切换到室内点位或缩短户外停留。"
+  },
+  {
+    "id": "mock-traffic-green-harbor-dinner_queue",
+    "district": "绿港区",
+    "eventType": "dinner_queue",
+    "timeWindow": "17:30-20:00",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03",
+      "mock-poi-green-harbor-04",
+      "mock-poi-green-harbor-05",
+      "mock-poi-green-harbor-06",
+      "mock-poi-green-harbor-07",
+      "mock-poi-green-harbor-08"
+    ],
+    "message": "晚餐时段排队和等位概率上升。",
+    "mitigation": "提前取号或把正餐提前到 17:00 前后。"
+  },
+  {
+    "id": "mock-traffic-green-harbor-event_dispersal",
+    "district": "绿港区",
+    "eventType": "event_dispersal",
+    "timeWindow": "演出/活动结束后 21:30-23:00",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03",
+      "mock-poi-green-harbor-04",
+      "mock-poi-green-harbor-05",
+      "mock-poi-green-harbor-06",
+      "mock-poi-green-harbor-07",
+      "mock-poi-green-harbor-08"
+    ],
+    "message": "散场口和临停区会短时拥堵。",
+    "mitigation": "先去附近休息点错峰离开。"
+  },
+  {
+    "id": "mock-traffic-quiet-north-parking_pressure",
+    "district": "静北区",
+    "eventType": "parking_pressure",
+    "timeWindow": "周末 14:00-21:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03",
+      "mock-poi-quiet-north-04",
+      "mock-poi-quiet-north-05",
+      "mock-poi-quiet-north-06",
+      "mock-poi-quiet-north-07",
+      "mock-poi-quiet-north-08"
+    ],
+    "message": "核心入口和地下停车区压力上升。",
+    "mitigation": "优先地铁或提前一站停车后步行。"
+  },
+  {
+    "id": "mock-traffic-quiet-north-metro_recommended",
+    "district": "静北区",
+    "eventType": "metro_recommended",
+    "timeWindow": "全天",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03",
+      "mock-poi-quiet-north-04",
+      "mock-poi-quiet-north-05",
+      "mock-poi-quiet-north-06",
+      "mock-poi-quiet-north-07",
+      "mock-poi-quiet-north-08"
+    ],
+    "message": "轨道交通比地面车流更稳定。",
+    "mitigation": "优先选择最近站点进入片区。"
+  },
+  {
+    "id": "mock-traffic-quiet-north-taxi_difficult",
+    "district": "静北区",
+    "eventType": "taxi_difficult",
+    "timeWindow": "周末晚高峰",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03",
+      "mock-poi-quiet-north-04",
+      "mock-poi-quiet-north-05",
+      "mock-poi-quiet-north-06",
+      "mock-poi-quiet-north-07",
+      "mock-poi-quiet-north-08"
+    ],
+    "message": "热门点位散场后叫车等待增加。",
+    "mitigation": "提前 15 分钟叫车，或步行到主干道外侧上车。"
+  },
+  {
+    "id": "mock-traffic-quiet-north-weekend_crowd",
+    "district": "静北区",
+    "eventType": "weekend_crowd",
+    "timeWindow": "周六/周日 15:00-20:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03",
+      "mock-poi-quiet-north-04",
+      "mock-poi-quiet-north-05",
+      "mock-poi-quiet-north-06",
+      "mock-poi-quiet-north-07",
+      "mock-poi-quiet-north-08"
+    ],
+    "message": "周末客流集中，餐饮和娱乐点位容易拥挤。",
+    "mitigation": "把热门点位放在第一站，餐饮准备同区备选。"
+  },
+  {
+    "id": "mock-traffic-quiet-north-rainy_day_outdoor_penalty",
+    "district": "静北区",
+    "eventType": "rainy_day_outdoor_penalty",
+    "timeWindow": "雨天全天",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-supp-outdoor-bbq-02",
+      "mock-poi-supp-outdoor-park-02",
+      "mock-poi-supp-outdoor-farm-02",
+      "mock-poi-supp-outdoor-hike-01",
+      "mock-poi-supp-outdoor-rest-02",
+      "mock-poi-taxonomy-out_生态活动_2",
+      "mock-poi-taxonomy-out_自然观察_1",
+      "mock-poi-taxonomy-out_户外体育项目_2"
+    ],
+    "message": "户外和慢行体验下降，步行转场成本增加。",
+    "mitigation": "切换到室内点位或缩短户外停留。"
+  },
+  {
+    "id": "mock-traffic-quiet-north-dinner_queue",
+    "district": "静北区",
+    "eventType": "dinner_queue",
+    "timeWindow": "17:30-20:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03",
+      "mock-poi-quiet-north-04",
+      "mock-poi-quiet-north-05",
+      "mock-poi-quiet-north-06",
+      "mock-poi-quiet-north-07",
+      "mock-poi-quiet-north-08"
+    ],
+    "message": "晚餐时段排队和等位概率上升。",
+    "mitigation": "提前取号或把正餐提前到 17:00 前后。"
+  },
+  {
+    "id": "mock-traffic-quiet-north-event_dispersal",
+    "district": "静北区",
+    "eventType": "event_dispersal",
+    "timeWindow": "演出/活动结束后 21:30-23:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03",
+      "mock-poi-quiet-north-04",
+      "mock-poi-quiet-north-05",
+      "mock-poi-quiet-north-06",
+      "mock-poi-quiet-north-07",
+      "mock-poi-quiet-north-08"
+    ],
+    "message": "散场口和临停区会短时拥堵。",
+    "mitigation": "先去附近休息点错峰离开。"
+  },
+  {
+    "id": "mock-traffic-north-loop-parking_pressure",
+    "district": "北环区",
+    "eventType": "parking_pressure",
+    "timeWindow": "周末 14:00-21:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03",
+      "mock-poi-north-loop-04",
+      "mock-poi-north-loop-05",
+      "mock-poi-north-loop-06",
+      "mock-poi-north-loop-07",
+      "mock-poi-north-loop-08"
+    ],
+    "message": "核心入口和地下停车区压力上升。",
+    "mitigation": "优先地铁或提前一站停车后步行。"
+  },
+  {
+    "id": "mock-traffic-north-loop-metro_recommended",
+    "district": "北环区",
+    "eventType": "metro_recommended",
+    "timeWindow": "全天",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03",
+      "mock-poi-north-loop-04",
+      "mock-poi-north-loop-05",
+      "mock-poi-north-loop-06",
+      "mock-poi-north-loop-07",
+      "mock-poi-north-loop-08"
+    ],
+    "message": "轨道交通比地面车流更稳定。",
+    "mitigation": "优先选择最近站点进入片区。"
+  },
+  {
+    "id": "mock-traffic-north-loop-taxi_difficult",
+    "district": "北环区",
+    "eventType": "taxi_difficult",
+    "timeWindow": "周末晚高峰",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03",
+      "mock-poi-north-loop-04",
+      "mock-poi-north-loop-05",
+      "mock-poi-north-loop-06",
+      "mock-poi-north-loop-07",
+      "mock-poi-north-loop-08"
+    ],
+    "message": "热门点位散场后叫车等待增加。",
+    "mitigation": "提前 15 分钟叫车，或步行到主干道外侧上车。"
+  },
+  {
+    "id": "mock-traffic-north-loop-weekend_crowd",
+    "district": "北环区",
+    "eventType": "weekend_crowd",
+    "timeWindow": "周六/周日 15:00-20:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03",
+      "mock-poi-north-loop-04",
+      "mock-poi-north-loop-05",
+      "mock-poi-north-loop-06",
+      "mock-poi-north-loop-07",
+      "mock-poi-north-loop-08"
+    ],
+    "message": "周末客流集中，餐饮和娱乐点位容易拥挤。",
+    "mitigation": "把热门点位放在第一站，餐饮准备同区备选。"
+  },
+  {
+    "id": "mock-traffic-north-loop-rainy_day_outdoor_penalty",
+    "district": "北环区",
+    "eventType": "rainy_day_outdoor_penalty",
+    "timeWindow": "雨天全天",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-taxonomy-out_露营采摘_1",
+      "mock-poi-taxonomy-out_自然观察_2",
+      "mock-poi-taxonomy-out_户外萌宠_1"
+    ],
+    "message": "户外和慢行体验下降，步行转场成本增加。",
+    "mitigation": "切换到室内点位或缩短户外停留。"
+  },
+  {
+    "id": "mock-traffic-north-loop-dinner_queue",
+    "district": "北环区",
+    "eventType": "dinner_queue",
+    "timeWindow": "17:30-20:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03",
+      "mock-poi-north-loop-04",
+      "mock-poi-north-loop-05",
+      "mock-poi-north-loop-06",
+      "mock-poi-north-loop-07",
+      "mock-poi-north-loop-08"
+    ],
+    "message": "晚餐时段排队和等位概率上升。",
+    "mitigation": "提前取号或把正餐提前到 17:00 前后。"
+  },
+  {
+    "id": "mock-traffic-north-loop-event_dispersal",
+    "district": "北环区",
+    "eventType": "event_dispersal",
+    "timeWindow": "演出/活动结束后 21:30-23:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03",
+      "mock-poi-north-loop-04",
+      "mock-poi-north-loop-05",
+      "mock-poi-north-loop-06",
+      "mock-poi-north-loop-07",
+      "mock-poi-north-loop-08"
+    ],
+    "message": "散场口和临停区会短时拥堵。",
+    "mitigation": "先去附近休息点错峰离开。"
+  },
+  {
+    "id": "mock-traffic-forge-park-parking_pressure",
+    "district": "创研区",
+    "eventType": "parking_pressure",
+    "timeWindow": "周末 14:00-21:00",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-forge-park-01",
+      "mock-poi-forge-park-02",
+      "mock-poi-forge-park-03",
+      "mock-poi-forge-park-04",
+      "mock-poi-forge-park-05",
+      "mock-poi-forge-park-06",
+      "mock-poi-forge-park-07",
+      "mock-poi-forge-park-08"
+    ],
+    "message": "核心入口和地下停车区压力上升。",
+    "mitigation": "优先地铁或提前一站停车后步行。"
+  },
+  {
+    "id": "mock-traffic-forge-park-metro_recommended",
+    "district": "创研区",
+    "eventType": "metro_recommended",
+    "timeWindow": "全天",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-forge-park-01",
+      "mock-poi-forge-park-02",
+      "mock-poi-forge-park-03",
+      "mock-poi-forge-park-04",
+      "mock-poi-forge-park-05",
+      "mock-poi-forge-park-06",
+      "mock-poi-forge-park-07",
+      "mock-poi-forge-park-08"
+    ],
+    "message": "轨道交通比地面车流更稳定。",
+    "mitigation": "优先选择最近站点进入片区。"
+  },
+  {
+    "id": "mock-traffic-forge-park-taxi_difficult",
+    "district": "创研区",
+    "eventType": "taxi_difficult",
+    "timeWindow": "周末晚高峰",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-forge-park-01",
+      "mock-poi-forge-park-02",
+      "mock-poi-forge-park-03",
+      "mock-poi-forge-park-04",
+      "mock-poi-forge-park-05",
+      "mock-poi-forge-park-06",
+      "mock-poi-forge-park-07",
+      "mock-poi-forge-park-08"
+    ],
+    "message": "热门点位散场后叫车等待增加。",
+    "mitigation": "提前 15 分钟叫车，或步行到主干道外侧上车。"
+  },
+  {
+    "id": "mock-traffic-forge-park-weekend_crowd",
+    "district": "创研区",
+    "eventType": "weekend_crowd",
+    "timeWindow": "周六/周日 15:00-20:00",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-forge-park-01",
+      "mock-poi-forge-park-02",
+      "mock-poi-forge-park-03",
+      "mock-poi-forge-park-04",
+      "mock-poi-forge-park-05",
+      "mock-poi-forge-park-06",
+      "mock-poi-forge-park-07",
+      "mock-poi-forge-park-08"
+    ],
+    "message": "周末客流集中，餐饮和娱乐点位容易拥挤。",
+    "mitigation": "把热门点位放在第一站，餐饮准备同区备选。"
+  },
+  {
+    "id": "mock-traffic-forge-park-rainy_day_outdoor_penalty",
+    "district": "创研区",
+    "eventType": "rainy_day_outdoor_penalty",
+    "timeWindow": "雨天全天",
+    "severity": "medium",
+    "affectedPoiIds": [],
+    "message": "户外和慢行体验下降，步行转场成本增加。",
+    "mitigation": "切换到室内点位或缩短户外停留。"
+  },
+  {
+    "id": "mock-traffic-forge-park-dinner_queue",
+    "district": "创研区",
+    "eventType": "dinner_queue",
+    "timeWindow": "17:30-20:00",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-forge-park-01",
+      "mock-poi-forge-park-02",
+      "mock-poi-forge-park-03",
+      "mock-poi-forge-park-04",
+      "mock-poi-forge-park-05",
+      "mock-poi-forge-park-06",
+      "mock-poi-forge-park-07",
+      "mock-poi-forge-park-08"
+    ],
+    "message": "晚餐时段排队和等位概率上升。",
+    "mitigation": "提前取号或把正餐提前到 17:00 前后。"
+  },
+  {
+    "id": "mock-traffic-forge-park-event_dispersal",
+    "district": "创研区",
+    "eventType": "event_dispersal",
+    "timeWindow": "演出/活动结束后 21:30-23:00",
+    "severity": "medium",
+    "affectedPoiIds": [
+      "mock-poi-forge-park-01",
+      "mock-poi-forge-park-02",
+      "mock-poi-forge-park-03",
+      "mock-poi-forge-park-04",
+      "mock-poi-forge-park-05",
+      "mock-poi-forge-park-06",
+      "mock-poi-forge-park-07",
+      "mock-poi-forge-park-08"
+    ],
+    "message": "散场口和临停区会短时拥堵。",
+    "mitigation": "先去附近休息点错峰离开。"
+  },
+  {
+    "id": "mock-traffic-east-gate-hub-parking_pressure",
+    "district": "东门枢纽",
+    "eventType": "parking_pressure",
+    "timeWindow": "周末 14:00-21:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03",
+      "mock-poi-east-gate-hub-04",
+      "mock-poi-east-gate-hub-05",
+      "mock-poi-east-gate-hub-06",
+      "mock-poi-east-gate-hub-07",
+      "mock-poi-east-gate-hub-08"
+    ],
+    "message": "核心入口和地下停车区压力上升。",
+    "mitigation": "优先地铁或提前一站停车后步行。"
+  },
+  {
+    "id": "mock-traffic-east-gate-hub-metro_recommended",
+    "district": "东门枢纽",
+    "eventType": "metro_recommended",
+    "timeWindow": "全天",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03",
+      "mock-poi-east-gate-hub-04",
+      "mock-poi-east-gate-hub-05",
+      "mock-poi-east-gate-hub-06",
+      "mock-poi-east-gate-hub-07",
+      "mock-poi-east-gate-hub-08"
+    ],
+    "message": "轨道交通比地面车流更稳定。",
+    "mitigation": "优先选择最近站点进入片区。"
+  },
+  {
+    "id": "mock-traffic-east-gate-hub-taxi_difficult",
+    "district": "东门枢纽",
+    "eventType": "taxi_difficult",
+    "timeWindow": "周末晚高峰",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03",
+      "mock-poi-east-gate-hub-04",
+      "mock-poi-east-gate-hub-05",
+      "mock-poi-east-gate-hub-06",
+      "mock-poi-east-gate-hub-07",
+      "mock-poi-east-gate-hub-08"
+    ],
+    "message": "热门点位散场后叫车等待增加。",
+    "mitigation": "提前 15 分钟叫车，或步行到主干道外侧上车。"
+  },
+  {
+    "id": "mock-traffic-east-gate-hub-weekend_crowd",
+    "district": "东门枢纽",
+    "eventType": "weekend_crowd",
+    "timeWindow": "周六/周日 15:00-20:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03",
+      "mock-poi-east-gate-hub-04",
+      "mock-poi-east-gate-hub-05",
+      "mock-poi-east-gate-hub-06",
+      "mock-poi-east-gate-hub-07",
+      "mock-poi-east-gate-hub-08"
+    ],
+    "message": "周末客流集中，餐饮和娱乐点位容易拥挤。",
+    "mitigation": "把热门点位放在第一站，餐饮准备同区备选。"
+  },
+  {
+    "id": "mock-traffic-east-gate-hub-rainy_day_outdoor_penalty",
+    "district": "东门枢纽",
+    "eventType": "rainy_day_outdoor_penalty",
+    "timeWindow": "雨天全天",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-taxonomy-out_露营采摘_2",
+      "mock-poi-taxonomy-out_公园_1",
+      "mock-poi-taxonomy-out_户外萌宠_2",
+      "mock-poi-taxonomy-out_轻徒步_散步路线_1"
+    ],
+    "message": "户外和慢行体验下降，步行转场成本增加。",
+    "mitigation": "切换到室内点位或缩短户外停留。"
+  },
+  {
+    "id": "mock-traffic-east-gate-hub-dinner_queue",
+    "district": "东门枢纽",
+    "eventType": "dinner_queue",
+    "timeWindow": "17:30-20:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03",
+      "mock-poi-east-gate-hub-04",
+      "mock-poi-east-gate-hub-05",
+      "mock-poi-east-gate-hub-06",
+      "mock-poi-east-gate-hub-07",
+      "mock-poi-east-gate-hub-08"
+    ],
+    "message": "晚餐时段排队和等位概率上升。",
+    "mitigation": "提前取号或把正餐提前到 17:00 前后。"
+  },
+  {
+    "id": "mock-traffic-east-gate-hub-event_dispersal",
+    "district": "东门枢纽",
+    "eventType": "event_dispersal",
+    "timeWindow": "演出/活动结束后 21:30-23:00",
+    "severity": "high",
+    "affectedPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03",
+      "mock-poi-east-gate-hub-04",
+      "mock-poi-east-gate-hub-05",
+      "mock-poi-east-gate-hub-06",
+      "mock-poi-east-gate-hub-07",
+      "mock-poi-east-gate-hub-08"
+    ],
+    "message": "散场口和临停区会短时拥堵。",
+    "mitigation": "先去附近休息点错峰离开。"
+  }
+]

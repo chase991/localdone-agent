@@ -1,0 +1,1126 @@
+[
+  {
+    "id": "mock-guide-foundry-quarter-01",
+    "district": "铸光区",
+    "title": "铸光区 半日路线提示",
+    "bestFor": [
+      "工业更新与文创夜生活中心",
+      "艺术展览",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "铸光区适合下午后段进入，节奏更稳。",
+      "展演和市集时段人流集中，晚间打车等待上升。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "热门时段预留等待时间。"
+    ],
+    "routeHints": [
+      "Foundry Quarter 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-foundry-quarter",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-foundry-quarter-02",
+    "district": "铸光区",
+    "title": "铸光区 轻松玩法提示",
+    "bestFor": [
+      "工业更新与文创夜生活中心",
+      "艺术展览",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "铸光区适合午后进入，节奏更稳。",
+      "展演和市集时段人流集中，晚间打车等待上升。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "热门时段预留等待时间。"
+    ],
+    "routeHints": [
+      "Foundry Quarter 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-foundry-quarter",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-foundry-quarter-03",
+    "district": "铸光区",
+    "title": "铸光区 半日路线提示",
+    "bestFor": [
+      "工业更新与文创夜生活中心",
+      "艺术展览",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "铸光区适合下午后段进入，节奏更稳。",
+      "展演和市集时段人流集中，晚间打车等待上升。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "热门时段预留等待时间。"
+    ],
+    "routeHints": [
+      "Foundry Quarter 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-foundry-quarter",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-foundry-quarter-04",
+    "district": "铸光区",
+    "title": "铸光区 轻松玩法提示",
+    "bestFor": [
+      "工业更新与文创夜生活中心",
+      "艺术展览",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "铸光区适合午后进入，节奏更稳。",
+      "展演和市集时段人流集中，晚间打车等待上升。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "热门时段预留等待时间。"
+    ],
+    "routeHints": [
+      "Foundry Quarter 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-foundry-quarter",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-foundry-quarter-05",
+    "district": "铸光区",
+    "title": "铸光区 半日路线提示",
+    "bestFor": [
+      "工业更新与文创夜生活中心",
+      "艺术展览",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "铸光区适合下午后段进入，节奏更稳。",
+      "展演和市集时段人流集中，晚间打车等待上升。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "热门时段预留等待时间。"
+    ],
+    "routeHints": [
+      "Foundry Quarter 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-foundry-quarter",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-neon-lane-01",
+    "district": "霓巷区",
+    "title": "霓巷区 半日路线提示",
+    "bestFor": [
+      "青年烟火与社交娱乐中心",
+      "夜食",
+      "metro",
+      "walking"
+    ],
+    "timeTips": [
+      "霓巷区适合下午后段进入，节奏更稳。",
+      "饭点、夜场和周末下午容易排队。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "热门时段预留等待时间。"
+    ],
+    "routeHints": [
+      "Neon Lane 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-neon-lane",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-neon-lane-02",
+    "district": "霓巷区",
+    "title": "霓巷区 轻松玩法提示",
+    "bestFor": [
+      "青年烟火与社交娱乐中心",
+      "夜食",
+      "metro",
+      "walking"
+    ],
+    "timeTips": [
+      "霓巷区适合午后进入，节奏更稳。",
+      "饭点、夜场和周末下午容易排队。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "热门时段预留等待时间。"
+    ],
+    "routeHints": [
+      "Neon Lane 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-neon-lane",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-neon-lane-03",
+    "district": "霓巷区",
+    "title": "霓巷区 半日路线提示",
+    "bestFor": [
+      "青年烟火与社交娱乐中心",
+      "夜食",
+      "metro",
+      "walking"
+    ],
+    "timeTips": [
+      "霓巷区适合下午后段进入，节奏更稳。",
+      "饭点、夜场和周末下午容易排队。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "热门时段预留等待时间。"
+    ],
+    "routeHints": [
+      "Neon Lane 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-neon-lane",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-neon-lane-04",
+    "district": "霓巷区",
+    "title": "霓巷区 轻松玩法提示",
+    "bestFor": [
+      "青年烟火与社交娱乐中心",
+      "夜食",
+      "metro",
+      "walking"
+    ],
+    "timeTips": [
+      "霓巷区适合午后进入，节奏更稳。",
+      "饭点、夜场和周末下午容易排队。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "热门时段预留等待时间。"
+    ],
+    "routeHints": [
+      "Neon Lane 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-neon-lane",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-halo-district-01",
+    "district": "环屿商圈",
+    "title": "环屿商圈 半日路线提示",
+    "bestFor": [
+      "主商业核心与三线换乘中心",
+      "购物中心",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "环屿商圈适合下午后段进入，节奏更稳。",
+      "周末商圈拥挤，地下停车和晚餐排队压力高。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "高峰期不要把自驾当作唯一方案。",
+      "热门时段预留等待时间。"
+    ],
+    "routeHints": [
+      "Halo District 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-halo-district",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-halo-district-02",
+    "district": "环屿商圈",
+    "title": "环屿商圈 轻松玩法提示",
+    "bestFor": [
+      "主商业核心与三线换乘中心",
+      "购物中心",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "环屿商圈适合午后进入，节奏更稳。",
+      "周末商圈拥挤，地下停车和晚餐排队压力高。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "高峰期不要把自驾当作唯一方案。",
+      "热门时段预留等待时间。"
+    ],
+    "routeHints": [
+      "Halo District 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-halo-district",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-halo-district-03",
+    "district": "环屿商圈",
+    "title": "环屿商圈 半日路线提示",
+    "bestFor": [
+      "主商业核心与三线换乘中心",
+      "购物中心",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "环屿商圈适合下午后段进入，节奏更稳。",
+      "周末商圈拥挤，地下停车和晚餐排队压力高。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "高峰期不要把自驾当作唯一方案。",
+      "热门时段预留等待时间。"
+    ],
+    "routeHints": [
+      "Halo District 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-halo-district",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-halo-district-04",
+    "district": "环屿商圈",
+    "title": "环屿商圈 轻松玩法提示",
+    "bestFor": [
+      "主商业核心与三线换乘中心",
+      "购物中心",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "环屿商圈适合午后进入，节奏更稳。",
+      "周末商圈拥挤，地下停车和晚餐排队压力高。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "高峰期不要把自驾当作唯一方案。",
+      "热门时段预留等待时间。"
+    ],
+    "routeHints": [
+      "Halo District 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-halo-district",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-halo-district-05",
+    "district": "环屿商圈",
+    "title": "环屿商圈 半日路线提示",
+    "bestFor": [
+      "主商业核心与三线换乘中心",
+      "购物中心",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "环屿商圈适合下午后段进入，节奏更稳。",
+      "周末商圈拥挤，地下停车和晚餐排队压力高。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "高峰期不要把自驾当作唯一方案。",
+      "热门时段预留等待时间。"
+    ],
+    "routeHints": [
+      "Halo District 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-halo-district",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-green-harbor-01",
+    "district": "绿港区",
+    "title": "绿港区 半日路线提示",
+    "bestFor": [
+      "东北生态休闲外圈",
+      "湖畔公园",
+      "metro",
+      "taxi",
+      "cycling"
+    ],
+    "timeTips": [
+      "绿港区适合下午后段进入，节奏更稳。",
+      "周末亲子客流和停车压力上升，雨天慢行效率下降。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "高峰期不要把自驾当作唯一方案。"
+    ],
+    "routeHints": [
+      "Green Harbor 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-green-harbor",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-green-harbor-02",
+    "district": "绿港区",
+    "title": "绿港区 轻松玩法提示",
+    "bestFor": [
+      "东北生态休闲外圈",
+      "湖畔公园",
+      "metro",
+      "taxi",
+      "cycling"
+    ],
+    "timeTips": [
+      "绿港区适合午后进入，节奏更稳。",
+      "周末亲子客流和停车压力上升，雨天慢行效率下降。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "高峰期不要把自驾当作唯一方案。"
+    ],
+    "routeHints": [
+      "Green Harbor 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-green-harbor",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-green-harbor-03",
+    "district": "绿港区",
+    "title": "绿港区 半日路线提示",
+    "bestFor": [
+      "东北生态休闲外圈",
+      "湖畔公园",
+      "metro",
+      "taxi",
+      "cycling"
+    ],
+    "timeTips": [
+      "绿港区适合下午后段进入，节奏更稳。",
+      "周末亲子客流和停车压力上升，雨天慢行效率下降。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "高峰期不要把自驾当作唯一方案。"
+    ],
+    "routeHints": [
+      "Green Harbor 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-green-harbor",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-green-harbor-04",
+    "district": "绿港区",
+    "title": "绿港区 轻松玩法提示",
+    "bestFor": [
+      "东北生态休闲外圈",
+      "湖畔公园",
+      "metro",
+      "taxi",
+      "cycling"
+    ],
+    "timeTips": [
+      "绿港区适合午后进入，节奏更稳。",
+      "周末亲子客流和停车压力上升，雨天慢行效率下降。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "高峰期不要把自驾当作唯一方案。"
+    ],
+    "routeHints": [
+      "Green Harbor 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-green-harbor",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-green-harbor-05",
+    "district": "绿港区",
+    "title": "绿港区 半日路线提示",
+    "bestFor": [
+      "东北生态休闲外圈",
+      "湖畔公园",
+      "metro",
+      "taxi",
+      "cycling"
+    ],
+    "timeTips": [
+      "绿港区适合下午后段进入，节奏更稳。",
+      "周末亲子客流和停车压力上升，雨天慢行效率下降。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "高峰期不要把自驾当作唯一方案。"
+    ],
+    "routeHints": [
+      "Green Harbor 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-green-harbor",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-quiet-north-01",
+    "district": "静北区",
+    "title": "静北区 半日路线提示",
+    "bestFor": [
+      "安静家庭与长辈友好生活区",
+      "动物观察",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "静北区适合下午后段进入，节奏更稳。",
+      "家庭出行集中在周末上午和午后。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [],
+    "routeHints": [
+      "Quiet North 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-quiet-north",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-quiet-north-02",
+    "district": "静北区",
+    "title": "静北区 轻松玩法提示",
+    "bestFor": [
+      "安静家庭与长辈友好生活区",
+      "动物观察",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "静北区适合午后进入，节奏更稳。",
+      "家庭出行集中在周末上午和午后。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [],
+    "routeHints": [
+      "Quiet North 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-quiet-north",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-quiet-north-03",
+    "district": "静北区",
+    "title": "静北区 半日路线提示",
+    "bestFor": [
+      "安静家庭与长辈友好生活区",
+      "动物观察",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "静北区适合下午后段进入，节奏更稳。",
+      "家庭出行集中在周末上午和午后。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [],
+    "routeHints": [
+      "Quiet North 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-quiet-north",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-quiet-north-04",
+    "district": "静北区",
+    "title": "静北区 轻松玩法提示",
+    "bestFor": [
+      "安静家庭与长辈友好生活区",
+      "动物观察",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "静北区适合午后进入，节奏更稳。",
+      "家庭出行集中在周末上午和午后。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [],
+    "routeHints": [
+      "Quiet North 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-quiet-north",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-quiet-north-05",
+    "district": "静北区",
+    "title": "静北区 半日路线提示",
+    "bestFor": [
+      "安静家庭与长辈友好生活区",
+      "动物观察",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "静北区适合下午后段进入，节奏更稳。",
+      "家庭出行集中在周末上午和午后。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [],
+    "routeHints": [
+      "Quiet North 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-quiet-north",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-quiet-north-06",
+    "district": "静北区",
+    "title": "静北区 轻松玩法提示",
+    "bestFor": [
+      "安静家庭与长辈友好生活区",
+      "动物观察",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "静北区适合午后进入，节奏更稳。",
+      "家庭出行集中在周末上午和午后。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [],
+    "routeHints": [
+      "Quiet North 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-quiet-north",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-north-loop-01",
+    "district": "北环区",
+    "title": "北环区 半日路线提示",
+    "bestFor": [
+      "北部社区生活与运动中心",
+      "运动场馆",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "北环区适合下午后段进入，节奏更稳。",
+      "晚高峰和周末运动场馆周边压力上升。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [],
+    "routeHints": [
+      "North Loop 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-north-loop",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-north-loop-02",
+    "district": "北环区",
+    "title": "北环区 轻松玩法提示",
+    "bestFor": [
+      "北部社区生活与运动中心",
+      "运动场馆",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "北环区适合午后进入，节奏更稳。",
+      "晚高峰和周末运动场馆周边压力上升。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [],
+    "routeHints": [
+      "North Loop 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-north-loop",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-north-loop-03",
+    "district": "北环区",
+    "title": "北环区 半日路线提示",
+    "bestFor": [
+      "北部社区生活与运动中心",
+      "运动场馆",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "北环区适合下午后段进入，节奏更稳。",
+      "晚高峰和周末运动场馆周边压力上升。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [],
+    "routeHints": [
+      "North Loop 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-north-loop",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-north-loop-04",
+    "district": "北环区",
+    "title": "北环区 轻松玩法提示",
+    "bestFor": [
+      "北部社区生活与运动中心",
+      "运动场馆",
+      "metro",
+      "walking",
+      "taxi"
+    ],
+    "timeTips": [
+      "北环区适合午后进入，节奏更稳。",
+      "晚高峰和周末运动场馆周边压力上升。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [],
+    "routeHints": [
+      "North Loop 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-north-loop",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-forge-park-01",
+    "district": "创研区",
+    "title": "创研区 半日路线提示",
+    "bestFor": [
+      "西南产业与工作日配套中心",
+      "咖啡",
+      "metro",
+      "taxi"
+    ],
+    "timeTips": [
+      "创研区适合下午后段进入，节奏更稳。",
+      "通勤时段明显，周末整体压力较低但吸引力也低。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "如果目标是周末热闹局，不建议把这里作为主目的地。"
+    ],
+    "routeHints": [
+      "Forge Park 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-forge-park",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-forge-park-02",
+    "district": "创研区",
+    "title": "创研区 轻松玩法提示",
+    "bestFor": [
+      "西南产业与工作日配套中心",
+      "咖啡",
+      "metro",
+      "taxi"
+    ],
+    "timeTips": [
+      "创研区适合午后进入，节奏更稳。",
+      "通勤时段明显，周末整体压力较低但吸引力也低。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "如果目标是周末热闹局，不建议把这里作为主目的地。"
+    ],
+    "routeHints": [
+      "Forge Park 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-forge-park",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-forge-park-03",
+    "district": "创研区",
+    "title": "创研区 半日路线提示",
+    "bestFor": [
+      "西南产业与工作日配套中心",
+      "咖啡",
+      "metro",
+      "taxi"
+    ],
+    "timeTips": [
+      "创研区适合下午后段进入，节奏更稳。",
+      "通勤时段明显，周末整体压力较低但吸引力也低。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "如果目标是周末热闹局，不建议把这里作为主目的地。"
+    ],
+    "routeHints": [
+      "Forge Park 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-forge-park",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-forge-park-04",
+    "district": "创研区",
+    "title": "创研区 轻松玩法提示",
+    "bestFor": [
+      "西南产业与工作日配套中心",
+      "咖啡",
+      "metro",
+      "taxi"
+    ],
+    "timeTips": [
+      "创研区适合午后进入，节奏更稳。",
+      "通勤时段明显，周末整体压力较低但吸引力也低。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "如果目标是周末热闹局，不建议把这里作为主目的地。"
+    ],
+    "routeHints": [
+      "Forge Park 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-forge-park",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-forge-park-05",
+    "district": "创研区",
+    "title": "创研区 半日路线提示",
+    "bestFor": [
+      "西南产业与工作日配套中心",
+      "咖啡",
+      "metro",
+      "taxi"
+    ],
+    "timeTips": [
+      "创研区适合下午后段进入，节奏更稳。",
+      "通勤时段明显，周末整体压力较低但吸引力也低。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [
+      "如果目标是周末热闹局，不建议把这里作为主目的地。"
+    ],
+    "routeHints": [
+      "Forge Park 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-forge-park",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-east-gate-hub-01",
+    "district": "东门枢纽",
+    "title": "东门枢纽 半日路线提示",
+    "bestFor": [
+      "东南门户与转乘衔接中心",
+      "寄存",
+      "metro",
+      "taxi",
+      "hub_shuttle"
+    ],
+    "timeTips": [
+      "东门枢纽适合下午后段进入，节奏更稳。",
+      "节假日到达层和接驳区拥堵明显，地铁可靠性高于出租车。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [],
+    "routeHints": [
+      "East Gate Hub 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-east-gate-hub",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-east-gate-hub-02",
+    "district": "东门枢纽",
+    "title": "东门枢纽 轻松玩法提示",
+    "bestFor": [
+      "东南门户与转乘衔接中心",
+      "寄存",
+      "metro",
+      "taxi",
+      "hub_shuttle"
+    ],
+    "timeTips": [
+      "东门枢纽适合午后进入，节奏更稳。",
+      "节假日到达层和接驳区拥堵明显，地铁可靠性高于出租车。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [],
+    "routeHints": [
+      "East Gate Hub 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-east-gate-hub",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-east-gate-hub-03",
+    "district": "东门枢纽",
+    "title": "东门枢纽 半日路线提示",
+    "bestFor": [
+      "东南门户与转乘衔接中心",
+      "寄存",
+      "metro",
+      "taxi",
+      "hub_shuttle"
+    ],
+    "timeTips": [
+      "东门枢纽适合下午后段进入，节奏更稳。",
+      "节假日到达层和接驳区拥堵明显，地铁可靠性高于出租车。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [],
+    "routeHints": [
+      "East Gate Hub 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-east-gate-hub",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-east-gate-hub-04",
+    "district": "东门枢纽",
+    "title": "东门枢纽 轻松玩法提示",
+    "bestFor": [
+      "东南门户与转乘衔接中心",
+      "寄存",
+      "metro",
+      "taxi",
+      "hub_shuttle"
+    ],
+    "timeTips": [
+      "东门枢纽适合午后进入，节奏更稳。",
+      "节假日到达层和接驳区拥堵明显，地铁可靠性高于出租车。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [],
+    "routeHints": [
+      "East Gate Hub 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-east-gate-hub",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-east-gate-hub-05",
+    "district": "东门枢纽",
+    "title": "东门枢纽 半日路线提示",
+    "bestFor": [
+      "东南门户与转乘衔接中心",
+      "寄存",
+      "metro",
+      "taxi",
+      "hub_shuttle"
+    ],
+    "timeTips": [
+      "东门枢纽适合下午后段进入，节奏更稳。",
+      "节假日到达层和接驳区拥堵明显，地铁可靠性高于出租车。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [],
+    "routeHints": [
+      "East Gate Hub 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-east-gate-hub",
+      "traffic-archetypes-59"
+    ]
+  },
+  {
+    "id": "mock-guide-east-gate-hub-06",
+    "district": "东门枢纽",
+    "title": "东门枢纽 轻松玩法提示",
+    "bestFor": [
+      "东南门户与转乘衔接中心",
+      "寄存",
+      "metro",
+      "taxi",
+      "hub_shuttle"
+    ],
+    "timeTips": [
+      "东门枢纽适合午后进入，节奏更稳。",
+      "节假日到达层和接驳区拥堵明显，地铁可靠性高于出租车。",
+      "雨天优先压缩户外停留，把休息点放进路线中段。"
+    ],
+    "avoidTips": [],
+    "routeHints": [
+      "East Gate Hub 内部建议用短步行串联。",
+      "优先选择 metro 到达，再按体力增减停留点。",
+      "把高确定性点位放前面，后半段保留一个休息点。"
+    ],
+    "sourceSeedIds": [
+      "synthetic-east-gate-hub",
+      "traffic-archetypes-59"
+    ]
+  }
+]

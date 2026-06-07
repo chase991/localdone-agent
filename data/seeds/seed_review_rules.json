@@ -1,0 +1,1331 @@
+[
+  {
+    "id": "review-rule-1-东郊记忆",
+    "sourceSampleId": "sample-1-东郊记忆",
+    "sourceSampleName": "东郊记忆",
+    "positiveKeywords": [
+      "工业风",
+      "好出片",
+      "活动多",
+      "园区大",
+      "年轻人多"
+    ],
+    "negativeKeywords": [
+      "周末人多",
+      "停车紧张",
+      "热门展演需提前看档期"
+    ],
+    "reviewToneHints": [
+      "突出工业风",
+      "突出好出片",
+      "突出活动多",
+      "突出园区大",
+      "突出年轻人多",
+      "避雷周末人多",
+      "避雷停车紧张",
+      "避雷热门展演需提前看档期"
+    ]
+  },
+  {
+    "id": "review-rule-2-东八区影视文创园D区",
+    "sourceSampleId": "sample-2-东八区影视文创园D区",
+    "sourceSampleName": "东八区影视文创园D区",
+    "positiveKeywords": [
+      "新园区",
+      "影视氛围",
+      "活动上新",
+      "园区感强"
+    ],
+    "negativeKeywords": [
+      "公开用户评价较少",
+      "现场商业成熟度待观察"
+    ],
+    "reviewToneHints": [
+      "突出新园区",
+      "突出影视氛围",
+      "突出活动上新",
+      "突出园区感强",
+      "避雷公开用户评价较少",
+      "避雷现场商业成熟度待观察"
+    ]
+  },
+  {
+    "id": "review-rule-3-MAO-Livehouse成都",
+    "sourceSampleId": "sample-3-MAO-Livehouse成都",
+    "sourceSampleName": "MAO Livehouse成都",
+    "positiveKeywords": [
+      "演出多",
+      "乐队场次密集",
+      "青年客群集中"
+    ],
+    "negativeKeywords": [
+      "热门场次需抢票",
+      "散场较晚",
+      "周边打车高峰明显"
+    ],
+    "reviewToneHints": [
+      "突出演出多",
+      "突出乐队场次密集",
+      "突出青年客群集中",
+      "避雷热门场次需抢票",
+      "避雷散场较晚",
+      "避雷周边打车高峰明显"
+    ]
+  },
+  {
+    "id": "review-rule-4-福馆-Full-House成都店",
+    "sourceSampleId": "sample-4-福馆-Full-House成都店",
+    "sourceSampleName": "福馆 Full House（成都店）",
+    "positiveKeywords": [
+      "演出密集",
+      "离东郊记忆近",
+      "夜场氛围强"
+    ],
+    "negativeKeywords": [
+      "散场晚",
+      "热门演出需提前订票",
+      "周边停车一般"
+    ],
+    "reviewToneHints": [
+      "突出演出密集",
+      "突出离东郊记忆近",
+      "突出夜场氛围强",
+      "避雷散场晚",
+      "避雷热门演出需提前订票",
+      "避雷周边停车一般"
+    ]
+  },
+  {
+    "id": "review-rule-5-忆咖啡",
+    "sourceSampleId": "sample-5-忆咖啡",
+    "sourceSampleName": "忆咖啡",
+    "positiveKeywords": [
+      "绿皮车厢",
+      "复古文艺",
+      "服务不错",
+      "拍照有感觉"
+    ],
+    "negativeKeywords": [
+      "傍晚后客流增加",
+      "想拍空景建议早点去"
+    ],
+    "reviewToneHints": [
+      "突出绿皮车厢",
+      "突出复古文艺",
+      "突出服务不错",
+      "突出拍照有感觉",
+      "避雷傍晚后客流增加",
+      "避雷想拍空景建议早点去"
+    ]
+  },
+  {
+    "id": "review-rule-6-7号创意集盒",
+    "sourceSampleId": "sample-6-7号创意集盒",
+    "sourceSampleName": "7号创意集盒",
+    "positiveKeywords": [
+      "新空间",
+      "创意感强",
+      "适合逛展",
+      "活动"
+    ],
+    "negativeKeywords": [
+      "零售与 DIY 信息公开有限",
+      "更适合按活动排期去"
+    ],
+    "reviewToneHints": [
+      "突出新空间",
+      "突出创意感强",
+      "突出适合逛展",
+      "突出活动",
+      "避雷零售与 DIY 信息公开有限",
+      "避雷更适合按活动排期去"
+    ]
+  },
+  {
+    "id": "review-rule-7-建设路小吃街",
+    "sourceSampleId": "sample-7-建设路小吃街",
+    "sourceSampleName": "建设路小吃街",
+    "positiveKeywords": [
+      "小吃密集",
+      "选择多",
+      "晚上热闹",
+      "氛围好"
+    ],
+    "negativeKeywords": [
+      "人多拥挤",
+      "部分摊位需排队",
+      "保管财物"
+    ],
+    "reviewToneHints": [
+      "突出小吃密集",
+      "突出选择多",
+      "突出晚上热闹",
+      "突出氛围好",
+      "避雷人多拥挤",
+      "避雷部分摊位需排队",
+      "避雷保管财物"
+    ]
+  },
+  {
+    "id": "review-rule-8-徐亮胖哥烤蹄建设路店",
+    "sourceSampleId": "sample-8-徐亮胖哥烤蹄建设路店",
+    "sourceSampleName": "徐亮胖哥烤蹄（建设路店）",
+    "positiveKeywords": [
+      "把把烧香",
+      "佐料到位",
+      "刚出炉香"
+    ],
+    "negativeKeywords": [
+      "高峰排队",
+      "猪皮放凉后咬不动",
+      "口感波动"
+    ],
+    "reviewToneHints": [
+      "突出把把烧香",
+      "突出佐料到位",
+      "突出刚出炉香",
+      "避雷高峰排队",
+      "避雷猪皮放凉后咬不动",
+      "避雷口感波动"
+    ]
+  },
+  {
+    "id": "review-rule-9-海乐星量贩KTVSM广场店",
+    "sourceSampleId": "sample-9-海乐星量贩KTVSM广场店",
+    "sourceSampleName": "海乐星量贩KTV（SM广场店）",
+    "positiveKeywords": [
+      "SM广场内",
+      "位置好找",
+      "适合多人聚会"
+    ],
+    "negativeKeywords": [
+      "公开真实点评抓取有限",
+      "高峰包厢需提前问"
+    ],
+    "reviewToneHints": [
+      "突出SM广场内",
+      "突出位置好找",
+      "突出适合多人聚会",
+      "避雷公开真实点评抓取有限",
+      "避雷高峰包厢需提前问"
+    ]
+  },
+  {
+    "id": "review-rule-10-G2街区成都成华SM广场店",
+    "sourceSampleId": "sample-10-G2街区成都成华SM广场店",
+    "sourceSampleName": "G2街区成都成华SM广场店",
+    "positiveKeywords": [
+      "音游设备",
+      "商场内",
+      "适合短时娱乐"
+    ],
+    "negativeKeywords": [
+      "高峰机位可能紧张",
+      "公开评论有限"
+    ],
+    "reviewToneHints": [
+      "突出音游设备",
+      "突出商场内",
+      "突出适合短时娱乐",
+      "避雷高峰机位可能紧张",
+      "避雷公开评论有限"
+    ]
+  },
+  {
+    "id": "review-rule-11-成都成华SM广场",
+    "sourceSampleId": "sample-11-成都成华SM广场",
+    "sourceSampleName": "成都成华SM广场",
+    "positiveKeywords": [
+      "商场成熟",
+      "吃喝看电影方便",
+      "配套全"
+    ],
+    "negativeKeywords": [
+      "周末客流大",
+      "热门餐饮等位"
+    ],
+    "reviewToneHints": [
+      "突出商场成熟",
+      "突出吃喝看电影方便",
+      "突出配套全",
+      "避雷周末客流大",
+      "避雷热门餐饮等位"
+    ]
+  },
+  {
+    "id": "review-rule-12-万达影城SM广场店",
+    "sourceSampleId": "sample-12-万达影城SM广场店",
+    "sourceSampleName": "万达影城（SM广场店）",
+    "positiveKeywords": [
+      "商场内一站式",
+      "看完可继续吃喝逛"
+    ],
+    "negativeKeywords": [
+      "直接公开用户评价抓取有限",
+      "热门档期需提前选座"
+    ],
+    "reviewToneHints": [
+      "突出商场内一站式",
+      "突出看完可继续吃喝逛",
+      "避雷直接公开用户评价抓取有限",
+      "避雷热门档期需提前选座"
+    ]
+  },
+  {
+    "id": "review-rule-13-M-Stand成都万象城店",
+    "sourceSampleId": "sample-13-M-Stand成都万象城店",
+    "sourceSampleName": "M Stand（成都万象城店）",
+    "positiveKeywords": [
+      "精品咖啡",
+      "一店一设计",
+      "早开门",
+      "轻松坐坐"
+    ],
+    "negativeKeywords": [
+      "公开差评抓取不足",
+      "周末热门时段可能满座"
+    ],
+    "reviewToneHints": [
+      "突出精品咖啡",
+      "突出一店一设计",
+      "突出早开门",
+      "突出轻松坐坐",
+      "避雷公开差评抓取不足",
+      "避雷周末热门时段可能满座"
+    ]
+  },
+  {
+    "id": "review-rule-14-兰正韩韩国料理万象城店",
+    "sourceSampleId": "sample-14-兰正韩韩国料理万象城店",
+    "sourceSampleName": "兰正韩·韩国料理（万象城店）",
+    "positiveKeywords": [
+      "商场餐厅",
+      "定位明确",
+      "适合聚餐"
+    ],
+    "negativeKeywords": [
+      "公开评价抓取不足"
+    ],
+    "reviewToneHints": [
+      "突出商场餐厅",
+      "突出定位明确",
+      "突出适合聚餐",
+      "避雷公开评价抓取不足"
+    ]
+  },
+  {
+    "id": "review-rule-15-冰纷万象滑冰场",
+    "sourceSampleId": "sample-15-冰纷万象滑冰场",
+    "sourceSampleName": "冰纷万象滑冰场",
+    "positiveKeywords": [
+      "真冰场",
+      "面积大",
+      "课程多",
+      "适合孩子和新手"
+    ],
+    "negativeKeywords": [
+      "周末高峰人多",
+      "热门时段建议避开"
+    ],
+    "reviewToneHints": [
+      "突出真冰场",
+      "突出面积大",
+      "突出课程多",
+      "突出适合孩子和新手",
+      "避雷周末高峰人多",
+      "避雷热门时段建议避开"
+    ]
+  },
+  {
+    "id": "review-rule-16-百老汇影城万象城店",
+    "sourceSampleId": "sample-16-百老汇影城万象城店",
+    "sourceSampleName": "百老汇影城（万象城店）",
+    "positiveKeywords": [
+      "影城成熟",
+      "可停车",
+      "有休息区"
+    ],
+    "negativeKeywords": [
+      "热门片场需提前选座"
+    ],
+    "reviewToneHints": [
+      "突出影城成熟",
+      "突出可停车",
+      "突出有休息区",
+      "避雷热门片场需提前选座"
+    ]
+  },
+  {
+    "id": "review-rule-17-MELAND-CLUB成都万象城店",
+    "sourceSampleId": "sample-17-MELAND-CLUB成都万象城店",
+    "sourceSampleName": "MELAND CLUB（成都万象城店）",
+    "positiveKeywords": [
+      "适合遛娃一整天",
+      "滑梯长",
+      "沙池区",
+      "安全防撞"
+    ],
+    "negativeKeywords": [
+      "公开差评抓取不足",
+      "热门假日建议提前到"
+    ],
+    "reviewToneHints": [
+      "突出适合遛娃一整天",
+      "突出滑梯长",
+      "突出沙池区",
+      "突出安全防撞",
+      "避雷公开差评抓取不足",
+      "避雷热门假日建议提前到"
+    ]
+  },
+  {
+    "id": "review-rule-18-成都万象城C馆6楼户外乐园",
+    "sourceSampleId": "sample-18-成都万象城C馆6楼户外乐园",
+    "sourceSampleName": "成都万象城C馆6楼户外乐园",
+    "positiveKeywords": [
+      "免费",
+      "项目温和",
+      "适合小宝",
+      "泡泡池",
+      "秋千",
+      "滑梯"
+    ],
+    "negativeKeywords": [
+      "泡泡机可能维护",
+      "亲子客流高时需等位"
+    ],
+    "reviewToneHints": [
+      "突出免费",
+      "突出项目温和",
+      "突出适合小宝",
+      "突出泡泡池",
+      "突出秋千",
+      "突出滑梯",
+      "避雷泡泡机可能维护",
+      "避雷亲子客流高时需等位"
+    ]
+  },
+  {
+    "id": "review-rule-19-成都大熊猫繁育研究基地",
+    "sourceSampleId": "sample-19-成都大熊猫繁育研究基地",
+    "sourceSampleName": "成都大熊猫繁育研究基地",
+    "positiveKeywords": [
+      "看熊猫",
+      "科普属性强",
+      "园区大",
+      "自然环境好"
+    ],
+    "negativeKeywords": [
+      "需实名预约",
+      "南门高峰拥堵",
+      "建议早去"
+    ],
+    "reviewToneHints": [
+      "突出看熊猫",
+      "突出科普属性强",
+      "突出园区大",
+      "突出自然环境好",
+      "避雷需实名预约",
+      "避雷南门高峰拥堵",
+      "避雷建议早去"
+    ]
+  },
+  {
+    "id": "review-rule-20-成都北湖洛嘉森乐园",
+    "sourceSampleId": "sample-20-成都北湖洛嘉森乐园",
+    "sourceSampleName": "成都北湖洛嘉森乐园",
+    "positiveKeywords": [
+      "恐龙主题",
+      "玩法多",
+      "滑梯",
+      "绳网",
+      "卡丁车",
+      "萌宠"
+    ],
+    "negativeKeywords": [
+      "玩水项目建议带换洗衣物",
+      "不买票不能进游乐区"
+    ],
+    "reviewToneHints": [
+      "突出恐龙主题",
+      "突出玩法多",
+      "突出滑梯",
+      "突出绳网",
+      "突出卡丁车",
+      "突出萌宠",
+      "避雷玩水项目建议带换洗衣物",
+      "避雷不买票不能进游乐区"
+    ]
+  },
+  {
+    "id": "review-rule-21-北湖生态公园",
+    "sourceSampleId": "sample-21-北湖生态公园",
+    "sourceSampleName": "北湖生态公园",
+    "positiveKeywords": [
+      "免费",
+      "湖景",
+      "野餐",
+      "骑行",
+      "宠物友好"
+    ],
+    "negativeKeywords": [
+      "帐篷只限指定露营区",
+      "周末停车紧张"
+    ],
+    "reviewToneHints": [
+      "突出免费",
+      "突出湖景",
+      "突出野餐",
+      "突出骑行",
+      "突出宠物友好",
+      "避雷帐篷只限指定露营区",
+      "避雷周末停车紧张"
+    ]
+  },
+  {
+    "id": "review-rule-22-熊猫绿道北湖生态公园段",
+    "sourceSampleId": "sample-22-熊猫绿道北湖生态公园段",
+    "sourceSampleName": "熊猫绿道（北湖生态公园段）",
+    "positiveKeywords": [
+      "环湖骑行",
+      "吹风舒服",
+      "轻运动友好"
+    ],
+    "negativeKeywords": [
+      "夏天日晒强",
+      "节假日停车位紧张"
+    ],
+    "reviewToneHints": [
+      "突出环湖骑行",
+      "突出吹风舒服",
+      "突出轻运动友好",
+      "避雷夏天日晒强",
+      "避雷节假日停车位紧张"
+    ]
+  },
+  {
+    "id": "review-rule-23-竹韵餐厅熊猫基地",
+    "sourceSampleId": "sample-23-竹韵餐厅熊猫基地",
+    "sourceSampleName": "竹韵餐厅（熊猫基地）",
+    "positiveKeywords": [
+      "天鹅湖畔",
+      "竹文化",
+      "可容纳多人",
+      "适合家庭"
+    ],
+    "negativeKeywords": [
+      "高峰用餐可能集中",
+      "景区餐饮价格通常高于街边"
+    ],
+    "reviewToneHints": [
+      "突出天鹅湖畔",
+      "突出竹文化",
+      "突出可容纳多人",
+      "突出适合家庭",
+      "避雷高峰用餐可能集中",
+      "避雷景区餐饮价格通常高于街边"
+    ]
+  },
+  {
+    "id": "review-rule-24-熊猫基地观光车服务",
+    "sourceSampleId": "sample-24-熊猫基地观光车服务",
+    "sourceSampleName": "熊猫基地观光车服务",
+    "positiveKeywords": [
+      "省脚力",
+      "票务清晰",
+      "亲子友好"
+    ],
+    "negativeKeywords": [
+      "热门时段排队",
+      "自费项目"
+    ],
+    "reviewToneHints": [
+      "突出省脚力",
+      "突出票务清晰",
+      "突出亲子友好",
+      "避雷热门时段排队",
+      "避雷自费项目"
+    ]
+  },
+  {
+    "id": "review-rule-25-成都动物园",
+    "sourceSampleId": "sample-25-成都动物园",
+    "sourceSampleName": "成都动物园",
+    "positiveKeywords": [
+      "近市区",
+      "带娃方便",
+      "动物种类多",
+      "性价比高"
+    ],
+    "negativeKeywords": [
+      "假期限流",
+      "热门展区拥挤",
+      "建议早去"
+    ],
+    "reviewToneHints": [
+      "突出近市区",
+      "突出带娃方便",
+      "突出动物种类多",
+      "突出性价比高",
+      "避雷假期限流",
+      "避雷热门展区拥挤",
+      "避雷建议早去"
+    ]
+  },
+  {
+    "id": "review-rule-26-成都动物园-海豹馆",
+    "sourceSampleId": "sample-26-成都动物园-海豹馆",
+    "sourceSampleName": "成都动物园-海豹馆",
+    "positiveKeywords": [
+      "孩子爱看",
+      "适合亲子停留"
+    ],
+    "negativeKeywords": [
+      "热门馆内停留人多",
+      "公开评论有限"
+    ],
+    "reviewToneHints": [
+      "突出孩子爱看",
+      "突出适合亲子停留",
+      "避雷热门馆内停留人多",
+      "避雷公开评论有限"
+    ]
+  },
+  {
+    "id": "review-rule-27-昭觉寺",
+    "sourceSampleId": "sample-27-昭觉寺",
+    "sourceSampleName": "昭觉寺",
+    "positiveKeywords": [
+      "清净",
+      "历史感",
+      "香火旺",
+      "传统中轴空间"
+    ],
+    "negativeKeywords": [
+      "16:30停止入场",
+      "节假日香客多"
+    ],
+    "reviewToneHints": [
+      "突出清净",
+      "突出历史感",
+      "突出香火旺",
+      "突出传统中轴空间",
+      "避雷16:30停止入场",
+      "避雷节假日香客多"
+    ]
+  },
+  {
+    "id": "review-rule-28-昭觉寺素斋",
+    "sourceSampleId": "sample-28-昭觉寺素斋",
+    "sourceSampleName": "昭觉寺素斋",
+    "positiveKeywords": [
+      "寺内用餐",
+      "素食体验",
+      "文化感强"
+    ],
+    "negativeKeywords": [
+      "公开评论较少",
+      "高峰期可能需要等位"
+    ],
+    "reviewToneHints": [
+      "突出寺内用餐",
+      "突出素食体验",
+      "突出文化感强",
+      "避雷公开评论较少",
+      "避雷高峰期可能需要等位"
+    ]
+  },
+  {
+    "id": "review-rule-29-泛悦Mall城市广场",
+    "sourceSampleId": "sample-29-泛悦Mall城市广场",
+    "sourceSampleName": "泛悦Mall·城市广场",
+    "positiveKeywords": [
+      "体量大",
+      "首店多",
+      "家庭+青年双客群",
+      "国潮感"
+    ],
+    "negativeKeywords": [
+      "片区商业仍在迭代",
+      "具体品牌更新快"
+    ],
+    "reviewToneHints": [
+      "突出体量大",
+      "突出首店多",
+      "突出家庭+青年双客群",
+      "突出国潮感",
+      "避雷片区商业仍在迭代",
+      "避雷具体品牌更新快"
+    ]
+  },
+  {
+    "id": "review-rule-30-笑傲江湖茶府昭觉寺南路店",
+    "sourceSampleId": "sample-30-笑傲江湖茶府昭觉寺南路店",
+    "sourceSampleName": "笑傲江湖茶府（昭觉寺南路店）",
+    "positiveKeywords": [
+      "本地茶馆",
+      "休闲",
+      "适合坐坐"
+    ],
+    "negativeKeywords": [
+      "公开点评内容较少"
+    ],
+    "reviewToneHints": [
+      "突出本地茶馆",
+      "突出休闲",
+      "突出适合坐坐",
+      "避雷公开点评内容较少"
+    ]
+  },
+  {
+    "id": "review-rule-31-乐刻运动健身王府井Discovery店",
+    "sourceSampleId": "sample-31-乐刻运动健身王府井Discovery店",
+    "sourceSampleName": "乐刻运动健身（王府井Discovery店）",
+    "positiveKeywords": [
+      "24小时",
+      "智能化",
+      "性价比",
+      "社区化运营"
+    ],
+    "negativeKeywords": [
+      "晚高峰器械紧张",
+      "团课需看排班"
+    ],
+    "reviewToneHints": [
+      "突出24小时",
+      "突出智能化",
+      "突出性价比",
+      "突出社区化运营",
+      "避雷晚高峰器械紧张",
+      "避雷团课需看排班"
+    ]
+  },
+  {
+    "id": "review-rule-32-振大优体恒温游泳健身佳兆业珑玺",
+    "sourceSampleId": "sample-32-振大优体恒温游泳健身佳兆业珑玺",
+    "sourceSampleName": "振大优体恒温游泳健身（佳兆业珑玺）",
+    "positiveKeywords": [
+      "恒温",
+      "泳道标准",
+      "更衣淋浴齐",
+      "适合全年"
+    ],
+    "negativeKeywords": [
+      "18:00-21:00高峰限流",
+      "需自带泳帽"
+    ],
+    "reviewToneHints": [
+      "突出恒温",
+      "突出泳道标准",
+      "突出更衣淋浴齐",
+      "突出适合全年",
+      "避雷18:00-21:00高峰限流",
+      "避雷需自带泳帽"
+    ]
+  },
+  {
+    "id": "review-rule-33-大鼻子儿童乐园成都王府井Discovery店",
+    "sourceSampleId": "sample-33-大鼻子儿童乐园成都王府井Discovery店",
+    "sourceSampleName": "大鼻子儿童乐园（成都王府井Discovery店）",
+    "positiveKeywords": [
+      "商场内",
+      "适合低龄儿童",
+      "方便顺带吃饭购物"
+    ],
+    "negativeKeywords": [
+      "公开评论有限",
+      "节假日可能较闹"
+    ],
+    "reviewToneHints": [
+      "突出商场内",
+      "突出适合低龄儿童",
+      "突出方便顺带吃饭购物",
+      "避雷公开评论有限",
+      "避雷节假日可能较闹"
+    ]
+  },
+  {
+    "id": "review-rule-34-王府井Discovery",
+    "sourceSampleId": "sample-34-王府井Discovery",
+    "sourceSampleName": "王府井Discovery",
+    "positiveKeywords": [
+      "Z世代地标",
+      "街区感",
+      "娱乐业态多",
+      "主题活动多"
+    ],
+    "negativeKeywords": [
+      "定位偏年轻",
+      "部分家庭客对品牌匹配度评价分化"
+    ],
+    "reviewToneHints": [
+      "突出Z世代地标",
+      "突出街区感",
+      "突出娱乐业态多",
+      "突出主题活动多",
+      "避雷定位偏年轻",
+      "避雷部分家庭客对品牌匹配度评价分化"
+    ]
+  },
+  {
+    "id": "review-rule-35-KS-Party-KKTV王府井Discovery店",
+    "sourceSampleId": "sample-35-KS-Party-KKTV王府井Discovery店",
+    "sourceSampleName": "K.S-Party K·KTV（王府井Discovery店）",
+    "positiveKeywords": [
+      "包厢聚会",
+      "位置在商场",
+      "适合下班放松"
+    ],
+    "negativeKeywords": [
+      "热门夜场可能满房",
+      "建议提前团购或预订"
+    ],
+    "reviewToneHints": [
+      "突出包厢聚会",
+      "突出位置在商场",
+      "突出适合下班放松",
+      "避雷热门夜场可能满房",
+      "避雷建议提前团购或预订"
+    ]
+  },
+  {
+    "id": "review-rule-36-肆坊美食街",
+    "sourceSampleId": "sample-36-肆坊美食街",
+    "sourceSampleName": "肆坊美食街",
+    "positiveKeywords": [
+      "火锅串串多",
+      "茶馆酒吧齐",
+      "烟火气",
+      "夜生活"
+    ],
+    "negativeKeywords": [
+      "口味偏重",
+      "停车与高峰客流需留意"
+    ],
+    "reviewToneHints": [
+      "突出火锅串串多",
+      "突出茶馆酒吧齐",
+      "突出烟火气",
+      "突出夜生活",
+      "避雷口味偏重",
+      "避雷停车与高峰客流需留意"
+    ]
+  },
+  {
+    "id": "review-rule-37-瑞幸咖啡钢铁领域店",
+    "sourceSampleId": "sample-37-瑞幸咖啡钢铁领域店",
+    "sourceSampleName": "瑞幸咖啡（钢铁领域店）",
+    "positiveKeywords": [
+      "价格便宜",
+      "上班路上顺手买",
+      "办公楼下方便"
+    ],
+    "negativeKeywords": [
+      "门店偏外带",
+      "驻留感弱"
+    ],
+    "reviewToneHints": [
+      "突出价格便宜",
+      "突出上班路上顺手买",
+      "突出办公楼下方便",
+      "避雷门店偏外带",
+      "避雷驻留感弱"
+    ]
+  },
+  {
+    "id": "review-rule-38-小高乒乓球馆龙潭寺店",
+    "sourceSampleId": "sample-38-小高乒乓球馆龙潭寺店",
+    "sourceSampleName": "小高乒乓球馆（龙潭寺店）",
+    "positiveKeywords": [
+      "社区近",
+      "打球方便",
+      "本地常用场"
+    ],
+    "negativeKeywords": [
+      "公开详细评论不多",
+      "高峰约场需提前问"
+    ],
+    "reviewToneHints": [
+      "突出社区近",
+      "突出打球方便",
+      "突出本地常用场",
+      "避雷公开详细评论不多",
+      "避雷高峰约场需提前问"
+    ]
+  },
+  {
+    "id": "review-rule-39-羽动力羽毛球馆",
+    "sourceSampleId": "sample-39-羽动力羽毛球馆",
+    "sourceSampleName": "羽动力·羽毛球馆",
+    "positiveKeywords": [
+      "层高好",
+      "防眩灯",
+      "木地板+地胶",
+      "更衣室"
+    ],
+    "negativeKeywords": [
+      "空调另收费",
+      "淋浴另收费"
+    ],
+    "reviewToneHints": [
+      "突出层高好",
+      "突出防眩灯",
+      "突出木地板+地胶",
+      "突出更衣室",
+      "避雷空调另收费",
+      "避雷淋浴另收费"
+    ]
+  },
+  {
+    "id": "review-rule-40-天月茶生活",
+    "sourceSampleId": "sample-40-天月茶生活",
+    "sourceSampleName": "天月茶生活",
+    "positiveKeywords": [
+      "清幽",
+      "茶+棋牌",
+      "适合朋友聚会",
+      "商务轻社交"
+    ],
+    "negativeKeywords": [
+      "高峰停车紧张",
+      "收费需到店确认"
+    ],
+    "reviewToneHints": [
+      "突出清幽",
+      "突出茶+棋牌",
+      "突出适合朋友聚会",
+      "突出商务轻社交",
+      "避雷高峰停车紧张",
+      "避雷收费需到店确认"
+    ]
+  },
+  {
+    "id": "review-rule-41-麻小川棋牌屋龙潭店",
+    "sourceSampleId": "sample-41-麻小川棋牌屋龙潭店",
+    "sourceSampleName": "麻小川棋牌屋（龙潭店）",
+    "positiveKeywords": [
+      "新中式",
+      "独立茶室",
+      "环境清幽",
+      "社区放松"
+    ],
+    "negativeKeywords": [
+      "公开点评不多",
+      "需要现场确认包间和价格"
+    ],
+    "reviewToneHints": [
+      "突出新中式",
+      "突出独立茶室",
+      "突出环境清幽",
+      "突出社区放松",
+      "避雷公开点评不多",
+      "避雷需要现场确认包间和价格"
+    ]
+  },
+  {
+    "id": "review-rule-42-凯德广场魅力城",
+    "sourceSampleId": "sample-42-凯德广场魅力城",
+    "sourceSampleName": "凯德广场·魅力城",
+    "positiveKeywords": [
+      "一站式",
+      "离东站近",
+      "餐饮休闲齐",
+      "家庭需求强"
+    ],
+    "negativeKeywords": [
+      "周末人多",
+      "与东站高峰叠加时停车拥堵"
+    ],
+    "reviewToneHints": [
+      "突出一站式",
+      "突出离东站近",
+      "突出餐饮休闲齐",
+      "突出家庭需求强",
+      "避雷周末人多",
+      "避雷与东站高峰叠加时停车拥堵"
+    ]
+  },
+  {
+    "id": "review-rule-43-卢米埃影城凯德广场魅力城店",
+    "sourceSampleId": "sample-43-卢米埃影城凯德广场魅力城店",
+    "sourceSampleName": "卢米埃影城（凯德广场魅力城店）",
+    "positiveKeywords": [
+      "激光厅",
+      "商场内方便",
+      "可线上选座"
+    ],
+    "negativeKeywords": [
+      "热门档期排片满",
+      "节假日上座率高"
+    ],
+    "reviewToneHints": [
+      "突出激光厅",
+      "突出商场内方便",
+      "突出可线上选座",
+      "避雷热门档期排片满",
+      "避雷节假日上座率高"
+    ]
+  },
+  {
+    "id": "review-rule-44-成都东站24小时智能寄存柜",
+    "sourceSampleId": "sample-44-成都东站24小时智能寄存柜",
+    "sourceSampleName": "成都东站24小时智能寄存柜",
+    "positiveKeywords": [
+      "24小时",
+      "东广场",
+      "到达层可达",
+      "换乘友好"
+    ],
+    "negativeKeywords": [
+      "高峰可能满柜",
+      "需找空柜"
+    ],
+    "reviewToneHints": [
+      "突出24小时",
+      "突出东广场",
+      "突出到达层可达",
+      "突出换乘友好",
+      "避雷高峰可能满柜",
+      "避雷需找空柜"
+    ]
+  },
+  {
+    "id": "review-rule-45-答案Answer设计师高空观景酒店成都东站凯德广场店",
+    "sourceSampleId": "sample-45-答案Answer设计师高空观景酒店成都东站凯德广场店",
+    "sourceSampleName": "答案｜Answer设计师高空观景酒店（成都东站凯德广场店）",
+    "positiveKeywords": [
+      "离东站近",
+      "夜景好",
+      "前台服务好",
+      "楼下吃饭方便"
+    ],
+    "negativeKeywords": [
+      "多酒店共用电梯",
+      "部分房型体验有差异"
+    ],
+    "reviewToneHints": [
+      "突出离东站近",
+      "突出夜景好",
+      "突出前台服务好",
+      "突出楼下吃饭方便",
+      "避雷多酒店共用电梯",
+      "避雷部分房型体验有差异"
+    ]
+  },
+  {
+    "id": "review-rule-46-悠游堂魅力凯德广场店",
+    "sourceSampleId": "sample-46-悠游堂魅力凯德广场店",
+    "sourceSampleName": "悠游堂（魅力凯德广场店）",
+    "positiveKeywords": [
+      "商场三楼",
+      "带娃方便",
+      "与餐饮联动强"
+    ],
+    "negativeKeywords": [
+      "公开评论较少",
+      "节假日可能较挤"
+    ],
+    "reviewToneHints": [
+      "突出商场三楼",
+      "突出带娃方便",
+      "突出与餐饮联动强",
+      "避雷公开评论较少",
+      "避雷节假日可能较挤"
+    ]
+  },
+  {
+    "id": "review-rule-47-乡村基凯德广场店",
+    "sourceSampleId": "sample-47-乡村基凯德广场店",
+    "sourceSampleName": "乡村基（凯德广场店）",
+    "positiveKeywords": [
+      "7:30开门",
+      "价格友好",
+      "自助选菜",
+      "米饭续加"
+    ],
+    "negativeKeywords": [
+      "高峰排队",
+      "典型快餐环境不强社交"
+    ],
+    "reviewToneHints": [
+      "突出7:30开门",
+      "突出价格友好",
+      "突出自助选菜",
+      "突出米饭续加",
+      "避雷高峰排队",
+      "避雷典型快餐环境不强社交"
+    ]
+  },
+  {
+    "id": "review-rule-48-浪美术馆",
+    "sourceSampleId": "sample-48-浪美术馆",
+    "sourceSampleName": "浪美术馆",
+    "positiveKeywords": [
+      "预约方便",
+      "适合停车",
+      "亲子友好",
+      "沉浸感",
+      "艺术盛宴"
+    ],
+    "negativeKeywords": [
+      "体验时间较短",
+      "性价比低"
+    ],
+    "reviewToneHints": [
+      "突出预约方便",
+      "突出适合停车",
+      "突出亲子友好",
+      "突出沉浸感",
+      "突出艺术盛宴",
+      "避雷体验时间较短",
+      "避雷性价比低"
+    ]
+  },
+  {
+    "id": "review-rule-49-东郊记忆成都国际时尚产业园",
+    "sourceSampleId": "sample-49-东郊记忆成都国际时尚产业园",
+    "sourceSampleName": "东郊记忆·成都国际时尚产业园",
+    "positiveKeywords": [
+      "特色工业风",
+      "园区很大",
+      "潮流前线",
+      "交通方便",
+      "宠物友好",
+      "艺术氛围浓厚"
+    ],
+    "negativeKeywords": [
+      "游客多",
+      "过于商业化",
+      "停车费贵",
+      "节假日排队久"
+    ],
+    "reviewToneHints": [
+      "突出特色工业风",
+      "突出园区很大",
+      "突出潮流前线",
+      "突出交通方便",
+      "突出宠物友好",
+      "突出艺术氛围浓厚",
+      "避雷游客多",
+      "避雷过于商业化",
+      "避雷停车费贵",
+      "避雷节假日排队久"
+    ]
+  },
+  {
+    "id": "review-rule-50-东区超现场演艺空间",
+    "sourceSampleId": "sample-50-东区超现场演艺空间",
+    "sourceSampleName": "东区超现场演艺空间",
+    "positiveKeywords": [
+      "环境很好",
+      "音响效果好",
+      "体验很棒",
+      "交通便利",
+      "人气旺"
+    ],
+    "negativeKeywords": [
+      "现场管理混乱",
+      "座位不舒服"
+    ],
+    "reviewToneHints": [
+      "突出环境很好",
+      "突出音响效果好",
+      "突出体验很棒",
+      "突出交通便利",
+      "突出人气旺",
+      "避雷现场管理混乱",
+      "避雷座位不舒服"
+    ]
+  },
+  {
+    "id": "review-rule-51-梦田音乐Livehouse",
+    "sourceSampleId": "sample-51-梦田音乐Livehouse",
+    "sourceSampleName": "梦田音乐Livehouse",
+    "positiveKeywords": [
+      "环境好",
+      "氛围很好",
+      "服务热情",
+      "性价比高",
+      "有现场表演"
+    ],
+    "negativeKeywords": [
+      "音响差",
+      "小吃味道一般",
+      "烟味重"
+    ],
+    "reviewToneHints": [
+      "突出环境好",
+      "突出氛围很好",
+      "突出服务热情",
+      "突出性价比高",
+      "突出有现场表演",
+      "避雷音响差",
+      "避雷小吃味道一般",
+      "避雷烟味重"
+    ]
+  },
+  {
+    "id": "review-rule-52-董小姐和马丁咖啡馆",
+    "sourceSampleId": "sample-52-董小姐和马丁咖啡馆",
+    "sourceSampleName": "董小姐和马丁咖啡馆",
+    "positiveKeywords": [
+      "位置好",
+      "绿树环绕环境舒适",
+      "氛围感强",
+      "饮品与甜点味道好"
+    ],
+    "negativeKeywords": [
+      "节假日人多"
+    ],
+    "reviewToneHints": [
+      "突出位置好",
+      "突出绿树环绕环境舒适",
+      "突出氛围感强",
+      "突出饮品与甜点味道好",
+      "避雷节假日人多"
+    ]
+  },
+  {
+    "id": "review-rule-53-春日美食集市",
+    "sourceSampleId": "sample-53-春日美食集市",
+    "sourceSampleName": "春日美食集市",
+    "positiveKeywords": [
+      "热闹",
+      "有趣",
+      "氛围好"
+    ],
+    "negativeKeywords": [
+      "停车不方便"
+    ],
+    "reviewToneHints": [
+      "突出热闹",
+      "突出有趣",
+      "突出氛围好",
+      "避雷停车不方便"
+    ]
+  },
+  {
+    "id": "review-rule-54-建设路小吃街",
+    "sourceSampleId": "sample-54-建设路小吃街",
+    "sourceSampleName": "建设路小吃街",
+    "positiveKeywords": [
+      "热闹",
+      "美味",
+      "物美价廉"
+    ],
+    "negativeKeywords": [
+      "节假日人多",
+      "交通不便",
+      "节假日拥挤"
+    ],
+    "reviewToneHints": [
+      "突出热闹",
+      "突出美味",
+      "突出物美价廉",
+      "避雷节假日人多",
+      "避雷交通不便",
+      "避雷节假日拥挤"
+    ]
+  },
+  {
+    "id": "review-rule-55-蜀大侠火锅",
+    "sourceSampleId": "sample-55-蜀大侠火锅",
+    "sourceSampleName": "蜀大侠火锅",
+    "positiveKeywords": [
+      "食材新鲜",
+      "装修精美",
+      "味道好"
+    ],
+    "negativeKeywords": [
+      "上菜速度慢",
+      "收费贵"
+    ],
+    "reviewToneHints": [
+      "突出食材新鲜",
+      "突出装修精美",
+      "突出味道好",
+      "避雷上菜速度慢",
+      "避雷收费贵"
+    ]
+  },
+  {
+    "id": "review-rule-56-TF密室逃脱",
+    "sourceSampleId": "sample-56-TF密室逃脱",
+    "sourceSampleName": "TF密室逃脱",
+    "positiveKeywords": [
+      "代入感强",
+      "刺激好玩",
+      "服务热情"
+    ],
+    "negativeKeywords": [
+      "关卡难",
+      "性价比低"
+    ],
+    "reviewToneHints": [
+      "突出代入感强",
+      "突出刺激好玩",
+      "突出服务热情",
+      "避雷关卡难",
+      "避雷性价比低"
+    ]
+  },
+  {
+    "id": "review-rule-57-无忧桌游吧",
+    "sourceSampleId": "sample-57-无忧桌游吧",
+    "sourceSampleName": "无忧桌游吧",
+    "positiveKeywords": [
+      "氛围好",
+      "服务热情",
+      "游戏品种多",
+      "店铺干净"
+    ],
+    "negativeKeywords": [
+      "无"
+    ],
+    "reviewToneHints": [
+      "突出氛围好",
+      "突出服务热情",
+      "突出游戏品种多",
+      "突出店铺干净",
+      "避雷无"
+    ]
+  },
+  {
+    "id": "review-rule-58-印象城商场",
+    "sourceSampleId": "sample-58-印象城商场",
+    "sourceSampleName": "印象城（商场）",
+    "positiveKeywords": [
+      "商品丰富",
+      "人气旺"
+    ],
+    "negativeKeywords": [
+      "无"
+    ],
+    "reviewToneHints": [
+      "突出商品丰富",
+      "突出人气旺",
+      "避雷无"
+    ]
+  },
+  {
+    "id": "review-rule-59-万象城商场",
+    "sourceSampleId": "sample-59-万象城商场",
+    "sourceSampleName": "万象城（商场）",
+    "positiveKeywords": [
+      "商品丰富",
+      "人气旺",
+      "活动多",
+      "热闹"
+    ],
+    "negativeKeywords": [
+      "无"
+    ],
+    "reviewToneHints": [
+      "突出商品丰富",
+      "突出人气旺",
+      "突出活动多",
+      "突出热闹",
+      "避雷无"
+    ]
+  }
+]

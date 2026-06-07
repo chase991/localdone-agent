@@ -1,0 +1,1436 @@
+{
+  "cityName": "Asteria City / 星港城",
+  "syntheticCity": true,
+  "spatialModel": "schematic-octilinear-polycentric-ring-radial-ecological",
+  "gridSize": 40,
+  "districts": [
+    {
+      "id": "foundry-quarter",
+      "name": "铸光区",
+      "englishName": "Foundry Quarter",
+      "role": "工业更新与文创夜生活中心",
+      "vibe": "艺术展览、现场演出、工业风咖啡与文创市集聚集。",
+      "centerPoint": {
+        "x": 340,
+        "y": 400
+      },
+      "boundary": [
+        {
+          "x": 248,
+          "y": 325
+        },
+        {
+          "x": 432,
+          "y": 325
+        },
+        {
+          "x": 460,
+          "y": 353
+        },
+        {
+          "x": 460,
+          "y": 447
+        },
+        {
+          "x": 432,
+          "y": 475
+        },
+        {
+          "x": 248,
+          "y": 475
+        },
+        {
+          "x": 220,
+          "y": 447
+        },
+        {
+          "x": 220,
+          "y": 353
+        }
+      ],
+      "adjacentDistricts": [
+        "霓巷区",
+        "北环区",
+        "创研区",
+        "环屿商圈"
+      ],
+      "mobilityProfile": "轨道和步行串联强，演出散场后需要错峰离开。",
+      "trafficPressureProfile": "展演和市集时段人流集中，晚间打车等待上升。",
+      "recommendedTransitModes": [
+        "metro",
+        "walking",
+        "taxi"
+      ],
+      "urbanPlanningProfile": {
+        "planningType": "Brownfield Regeneration / 工业更新文创区",
+        "spatialCharacteristics": "老厂房改造、街巷密集、展览演出密度高、夜间活跃、停车困难、噪声上限高。",
+        "socialFunction": "承担年轻人夜生活、展览、Livehouse、朋友局热场功能。",
+        "mobilityRole": "适合地铁 + 步行，不适合自驾停车。",
+        "environmentalTags": [
+          "工业更新",
+          "夜间活跃",
+          "噪声过载",
+          "停车困难",
+          "演出散场打车难"
+        ],
+        "agentReasoningHints": [
+          "朋友局加权",
+          "想安静用户降权",
+          "自驾用户降权",
+          "演出后需要交通 buffer"
+        ]
+      }
+    },
+    {
+      "id": "neon-lane",
+      "name": "霓巷区",
+      "englishName": "Neon Lane",
+      "role": "青年烟火与社交娱乐中心",
+      "vibe": "夜食、小吃、K 歌、密室、电玩和桌游组成高活力街区。",
+      "centerPoint": {
+        "x": 580,
+        "y": 400
+      },
+      "boundary": [
+        {
+          "x": 508,
+          "y": 325
+        },
+        {
+          "x": 652,
+          "y": 325
+        },
+        {
+          "x": 680,
+          "y": 353
+        },
+        {
+          "x": 680,
+          "y": 447
+        },
+        {
+          "x": 652,
+          "y": 475
+        },
+        {
+          "x": 508,
+          "y": 475
+        },
+        {
+          "x": 480,
+          "y": 447
+        },
+        {
+          "x": 480,
+          "y": 353
+        }
+      ],
+      "adjacentDistricts": [
+        "铸光区",
+        "环屿商圈",
+        "北环区"
+      ],
+      "mobilityProfile": "短距离步行体验强，晚间出租车需求集中。",
+      "trafficPressureProfile": "饭点、夜场和周末下午容易排队。",
+      "recommendedTransitModes": [
+        "metro",
+        "walking"
+      ],
+      "urbanPlanningProfile": {
+        "planningType": "Youth Street Grid / 青年烟火街巷区",
+        "spatialCharacteristics": "小吃、电玩、桌游、密室密集，街区步行友好但高峰拥挤。",
+        "socialFunction": "承担低预算朋友局、不冷场社交、饭后续摊功能。",
+        "mobilityRole": "适合步行串联，晚间拥挤度高。",
+        "environmentalTags": [
+          "烟火气",
+          "低预算",
+          "朋友局",
+          "高峰拥挤",
+          "排队明显"
+        ],
+        "agentReasoningHints": [
+          "别冷场加权",
+          "预算敏感加权",
+          "怕吵用户降权",
+          "周末夜间排队风险提示"
+        ]
+      }
+    },
+    {
+      "id": "halo-district",
+      "name": "环屿商圈",
+      "englishName": "Halo District",
+      "role": "主商业核心与三线换乘中心",
+      "vibe": "购物中心、影院、精品餐饮、亲子活动和雨天稳妥选择。",
+      "centerPoint": {
+        "x": 840,
+        "y": 420
+      },
+      "boundary": [
+        {
+          "x": 748,
+          "y": 335
+        },
+        {
+          "x": 932,
+          "y": 335
+        },
+        {
+          "x": 960,
+          "y": 363
+        },
+        {
+          "x": 960,
+          "y": 477
+        },
+        {
+          "x": 932,
+          "y": 505
+        },
+        {
+          "x": 748,
+          "y": 505
+        },
+        {
+          "x": 720,
+          "y": 477
+        },
+        {
+          "x": 720,
+          "y": 363
+        }
+      ],
+      "adjacentDistricts": [
+        "霓巷区",
+        "铸光区",
+        "绿港区",
+        "创研区",
+        "东门枢纽",
+        "静北区"
+      ],
+      "mobilityProfile": "轨道可达性最高，商业内部慢行网络成熟。",
+      "trafficPressureProfile": "周末商圈拥挤，地下停车和晚餐排队压力高。",
+      "recommendedTransitModes": [
+        "metro",
+        "walking",
+        "taxi"
+      ],
+      "urbanPlanningProfile": {
+        "planningType": "Central TOD Hub / 核心 TOD 换乘商圈",
+        "spatialCharacteristics": "高密度、室内连廊、轨道接驳、商业综合体、雨天友好、转场阻尼低。",
+        "socialFunction": "承担高确定性消费、约会、家庭、雨天 Plan B 和集合功能。",
+        "mobilityRole": "三线换乘核心，适合地铁到达，不适合高峰自驾。",
+        "environmentalTags": [
+          "雨天不踩雷",
+          "立体换乘",
+          "室内连通",
+          "高确定性",
+          "饭点排队"
+        ],
+        "agentReasoningHints": [
+          "雨天优先加权",
+          "怕踩雷用户加权",
+          "低能量用户加权",
+          "周末饭点需要排队风险提示"
+        ]
+      }
+    },
+    {
+      "id": "green-harbor",
+      "name": "绿港区",
+      "englishName": "Green Harbor",
+      "role": "东北生态休闲外圈",
+      "vibe": "湖畔公园、骑行、露营、自然课堂和家庭餐厅。",
+      "centerPoint": {
+        "x": 990,
+        "y": 205
+      },
+      "boundary": [
+        {
+          "x": 888,
+          "y": 120
+        },
+        {
+          "x": 1092,
+          "y": 120
+        },
+        {
+          "x": 1120,
+          "y": 148
+        },
+        {
+          "x": 1120,
+          "y": 262
+        },
+        {
+          "x": 1092,
+          "y": 290
+        },
+        {
+          "x": 888,
+          "y": 290
+        },
+        {
+          "x": 860,
+          "y": 262
+        },
+        {
+          "x": 860,
+          "y": 148
+        }
+      ],
+      "adjacentDistricts": [
+        "静北区",
+        "环屿商圈",
+        "东门枢纽"
+      ],
+      "mobilityProfile": "生态目的地明确，雨天户外体验降权明显。",
+      "trafficPressureProfile": "周末亲子客流和停车压力上升，雨天慢行效率下降。",
+      "recommendedTransitModes": [
+        "metro",
+        "taxi",
+        "cycling"
+      ],
+      "urbanPlanningProfile": {
+        "planningType": "Waterfront Low-Energy Belt / 滨水慢行休闲带",
+        "spatialCharacteristics": "生态外圈、湖畔/绿地、慢行步道、户外活动强、天气敏感、转场阻尼大。",
+        "socialFunction": "承担亲子、散步、自然教育、低能量留白功能。",
+        "mobilityRole": "适合半日游，不适合频繁转场。",
+        "environmentalTags": [
+          "户外",
+          "慢行",
+          "低能量",
+          "亲子自然",
+          "雨天降权",
+          "转场时间长"
+        ],
+        "agentReasoningHints": [
+          "晴天亲子加权",
+          "雨天降权",
+          "低能量用户可加权",
+          "时间不足时降权"
+        ]
+      }
+    },
+    {
+      "id": "quiet-north",
+      "name": "静北区",
+      "englishName": "Quiet North",
+      "role": "安静家庭与长辈友好生活区",
+      "vibe": "动物观察、传统文化、茶馆、素食和家庭轻出行。",
+      "centerPoint": {
+        "x": 670,
+        "y": 195
+      },
+      "boundary": [
+        {
+          "x": 588,
+          "y": 120
+        },
+        {
+          "x": 752,
+          "y": 120
+        },
+        {
+          "x": 780,
+          "y": 148
+        },
+        {
+          "x": 780,
+          "y": 242
+        },
+        {
+          "x": 752,
+          "y": 270
+        },
+        {
+          "x": 588,
+          "y": 270
+        },
+        {
+          "x": 560,
+          "y": 242
+        },
+        {
+          "x": 560,
+          "y": 148
+        }
+      ],
+      "adjacentDistricts": [
+        "北环区",
+        "绿港区",
+        "环屿商圈"
+      ],
+      "mobilityProfile": "节奏慢，适合短步行和茶歇。",
+      "trafficPressureProfile": "家庭出行集中在周末上午和午后。",
+      "recommendedTransitModes": [
+        "metro",
+        "walking",
+        "taxi"
+      ],
+      "urbanPlanningProfile": {
+        "planningType": "Cultural Family Quarter / 安静家庭文化区",
+        "spatialCharacteristics": "低噪音、家庭友好、传统文化、茶馆、动物观察、长辈友好。",
+        "socialFunction": "承担亲子教育、长辈陪伴、低强度文化活动。",
+        "mobilityRole": "适合慢节奏半日，不适合追求刺激的年轻朋友局。",
+        "environmentalTags": [
+          "长辈友好",
+          "亲子友好",
+          "安静",
+          "文化感",
+          "步行舒适"
+        ],
+        "agentReasoningHints": [
+          "长辈/亲子加权",
+          "朋友热闹局降权",
+          "低体力用户加权"
+        ]
+      }
+    },
+    {
+      "id": "north-loop",
+      "name": "北环区",
+      "englishName": "North Loop",
+      "role": "北部社区生活与运动中心",
+      "vibe": "运动场馆、游泳馆、亲子娱乐、综合商场和日常聚会。",
+      "centerPoint": {
+        "x": 360,
+        "y": 195
+      },
+      "boundary": [
+        {
+          "x": 268,
+          "y": 120
+        },
+        {
+          "x": 452,
+          "y": 120
+        },
+        {
+          "x": 480,
+          "y": 148
+        },
+        {
+          "x": 480,
+          "y": 242
+        },
+        {
+          "x": 452,
+          "y": 270
+        },
+        {
+          "x": 268,
+          "y": 270
+        },
+        {
+          "x": 240,
+          "y": 242
+        },
+        {
+          "x": 240,
+          "y": 148
+        }
+      ],
+      "adjacentDistricts": [
+        "铸光区",
+        "霓巷区",
+        "静北区"
+      ],
+      "mobilityProfile": "社区路网稳定，场馆预约对体验影响较大。",
+      "trafficPressureProfile": "晚高峰和周末运动场馆周边压力上升。",
+      "recommendedTransitModes": [
+        "metro",
+        "walking",
+        "taxi"
+      ],
+      "urbanPlanningProfile": {
+        "planningType": "Community Sports Loop / 北部运动社区环",
+        "spatialCharacteristics": "运动、游泳、棋牌、KTV、社区商业混合，设施分散但功能齐全。",
+        "socialFunction": "承担社区聚会、运动释放、熟人局。",
+        "mobilityRole": "适合本地用户，不适合跨城专程打卡。",
+        "environmentalTags": [
+          "运动",
+          "社区聚会",
+          "熟人局",
+          "周末场馆紧张",
+          "装备要求"
+        ],
+        "agentReasoningHints": [
+          "运动需求加权",
+          "熟人局加权",
+          "临时出行注意预约",
+          "穿搭不适合运动时降权"
+        ]
+      }
+    },
+    {
+      "id": "forge-park",
+      "name": "创研区",
+      "englishName": "Forge Park",
+      "role": "西南产业与工作日配套中心",
+      "vibe": "咖啡、轻食、球馆、茶事和下班后放松，周末娱乐密度较低。",
+      "centerPoint": {
+        "x": 370,
+        "y": 650
+      },
+      "boundary": [
+        {
+          "x": 268,
+          "y": 570
+        },
+        {
+          "x": 472,
+          "y": 570
+        },
+        {
+          "x": 500,
+          "y": 598
+        },
+        {
+          "x": 500,
+          "y": 702
+        },
+        {
+          "x": 472,
+          "y": 730
+        },
+        {
+          "x": 268,
+          "y": 730
+        },
+        {
+          "x": 240,
+          "y": 702
+        },
+        {
+          "x": 240,
+          "y": 598
+        }
+      ],
+      "adjacentDistricts": [
+        "铸光区",
+        "环屿商圈",
+        "东门枢纽"
+      ],
+      "mobilityProfile": "工作日可达性高，周末不适合作为热闹局主目的地。",
+      "trafficPressureProfile": "通勤时段明显，周末整体压力较低但吸引力也低。",
+      "recommendedTransitModes": [
+        "metro",
+        "taxi"
+      ],
+      "urbanPlanningProfile": {
+        "planningType": "Tech Residential Valley / 科技居住与产业新城",
+        "spatialCharacteristics": "超级街区格网、道路宽、园区感、工作日强、周末弱、公共空间开阔。",
+        "socialFunction": "承担工作日午休、下班运动、轻食咖啡、低娱乐密度反推荐。",
+        "mobilityRole": "工作日通达性好，周末不适合专程玩。",
+        "environmentalTags": [
+          "工作日友好",
+          "园区轻食",
+          "周末冷清",
+          "道路宽",
+          "低娱乐密度"
+        ],
+        "agentReasoningHints": [
+          "工作日加权",
+          "周末朋友局降权",
+          "附近用户加权",
+          "反推荐能力测试区"
+        ]
+      }
+    },
+    {
+      "id": "east-gate-hub",
+      "name": "东门枢纽",
+      "englishName": "East Gate Hub",
+      "role": "东南门户与转乘衔接中心",
+      "vibe": "寄存、短住空间、快餐、临时休息和转乘衔接。",
+      "centerPoint": {
+        "x": 1110,
+        "y": 495
+      },
+      "boundary": [
+        {
+          "x": 1028,
+          "y": 410
+        },
+        {
+          "x": 1192,
+          "y": 410
+        },
+        {
+          "x": 1220,
+          "y": 438
+        },
+        {
+          "x": 1220,
+          "y": 552
+        },
+        {
+          "x": 1192,
+          "y": 580
+        },
+        {
+          "x": 1028,
+          "y": 580
+        },
+        {
+          "x": 1000,
+          "y": 552
+        },
+        {
+          "x": 1000,
+          "y": 438
+        }
+      ],
+      "adjacentDistricts": [
+        "环屿商圈",
+        "绿港区",
+        "创研区"
+      ],
+      "mobilityProfile": "门户交通强但停留短，适合到达、离开和外地朋友衔接。",
+      "trafficPressureProfile": "节假日到达层和接驳区拥堵明显，地铁可靠性高于出租车。",
+      "recommendedTransitModes": [
+        "metro",
+        "taxi",
+        "hub_shuttle"
+      ],
+      "urbanPlanningProfile": {
+        "planningType": "Gateway Mobility Hub / 城市门户交通枢纽",
+        "spatialCharacteristics": "枢纽客流、寄存、短住、快餐、交通接驳、节假日拥堵。",
+        "socialFunction": "承担外地朋友衔接、到达/离开前短暂停留、行李友好服务。",
+        "mobilityRole": "高轨道可达性，高人流波动。",
+        "environmentalTags": [
+          "交通门户",
+          "行李友好",
+          "短暂停留",
+          "节假日拥堵",
+          "快进快出"
+        ],
+        "agentReasoningHints": [
+          "外地朋友加权",
+          "带行李加权",
+          "普通朋友局降权",
+          "节假日预留 buffer"
+        ]
+      }
+    }
+  ],
+  "transitLines": [
+    {
+      "id": "m1-amber",
+      "name": "M1 Amber Line",
+      "chineseName": "琥珀线",
+      "color": "#F59E0B",
+      "stations": [
+        "north-loop-arena",
+        "foundry-gate",
+        "neon-crossing",
+        "halo-center",
+        "meridian-exchange",
+        "east-gate-terminal"
+      ],
+      "pathPoints": [
+        {
+          "x": 360,
+          "y": 200
+        },
+        {
+          "x": 360,
+          "y": 320
+        },
+        {
+          "x": 340,
+          "y": 340
+        },
+        {
+          "x": 340,
+          "y": 394
+        },
+        {
+          "x": 580,
+          "y": 394
+        },
+        {
+          "x": 620,
+          "y": 394
+        },
+        {
+          "x": 640,
+          "y": 414
+        },
+        {
+          "x": 840,
+          "y": 414
+        },
+        {
+          "x": 960,
+          "y": 414
+        },
+        {
+          "x": 1040,
+          "y": 414
+        },
+        {
+          "x": 1120,
+          "y": 494
+        }
+      ],
+      "headwayMinutes": 6,
+      "serviceHours": "06:20-23:40",
+      "role": "门户—商圈—青年娱乐—文创—北部生活。"
+    },
+    {
+      "id": "m2-jade",
+      "name": "M2 Jade Line",
+      "chineseName": "翡翠线",
+      "color": "#10B981",
+      "stations": [
+        "green-quay",
+        "quiet-court",
+        "north-pavilion",
+        "halo-center",
+        "east-gate-terminal"
+      ],
+      "pathPoints": [
+        {
+          "x": 1000,
+          "y": 200
+        },
+        {
+          "x": 680,
+          "y": 200
+        },
+        {
+          "x": 600,
+          "y": 280
+        },
+        {
+          "x": 740,
+          "y": 420
+        },
+        {
+          "x": 840,
+          "y": 420
+        },
+        {
+          "x": 1040,
+          "y": 420
+        },
+        {
+          "x": 1120,
+          "y": 500
+        }
+      ],
+      "headwayMinutes": 7,
+      "serviceHours": "06:30-23:20",
+      "role": "生态—安静家庭—北部生活—商圈—门户。"
+    },
+    {
+      "id": "m3-cobalt",
+      "name": "M3 Cobalt Line",
+      "chineseName": "钴蓝线",
+      "color": "#2563EB",
+      "stations": [
+        "forge-commons",
+        "foundry-south",
+        "foundry-gate",
+        "halo-center",
+        "meridian-exchange",
+        "east-gate-terminal"
+      ],
+      "pathPoints": [
+        {
+          "x": 360,
+          "y": 640
+        },
+        {
+          "x": 340,
+          "y": 620
+        },
+        {
+          "x": 340,
+          "y": 520
+        },
+        {
+          "x": 340,
+          "y": 406
+        },
+        {
+          "x": 580,
+          "y": 406
+        },
+        {
+          "x": 620,
+          "y": 406
+        },
+        {
+          "x": 640,
+          "y": 426
+        },
+        {
+          "x": 840,
+          "y": 426
+        },
+        {
+          "x": 960,
+          "y": 426
+        },
+        {
+          "x": 1040,
+          "y": 426
+        },
+        {
+          "x": 1120,
+          "y": 506
+        }
+      ],
+      "headwayMinutes": 8,
+      "serviceHours": "06:40-23:10",
+      "role": "产业—文创—商圈—东南门户。"
+    }
+  ],
+  "weightedTopology": {
+    "cityName": "Asteria City / 星港城",
+    "generatedAt": "2026-06-07T13:52:55.712Z",
+    "nodes": [
+      {
+        "id": "dist_foundry_quarter",
+        "type": "district",
+        "districtId": "foundry-quarter",
+        "name": "Foundry Quarter",
+        "mobilityRole": "Brownfield Regeneration / 工业更新文创区"
+      },
+      {
+        "id": "dist_neon_lane",
+        "type": "district",
+        "districtId": "neon-lane",
+        "name": "Neon Lane",
+        "mobilityRole": "Youth Street Grid / 青年烟火街巷区"
+      },
+      {
+        "id": "dist_halo_district",
+        "type": "district",
+        "districtId": "halo-district",
+        "name": "Halo District",
+        "mobilityRole": "Central TOD Hub / 核心 TOD 换乘商圈"
+      },
+      {
+        "id": "dist_green_harbor",
+        "type": "district",
+        "districtId": "green-harbor",
+        "name": "Green Harbor",
+        "mobilityRole": "Waterfront Low-Energy Belt / 滨水慢行休闲带"
+      },
+      {
+        "id": "dist_quiet_north",
+        "type": "district",
+        "districtId": "quiet-north",
+        "name": "Quiet North",
+        "mobilityRole": "Cultural Family Quarter / 安静家庭文化区"
+      },
+      {
+        "id": "dist_north_loop",
+        "type": "district",
+        "districtId": "north-loop",
+        "name": "North Loop",
+        "mobilityRole": "Community Sports Loop / 北部运动社区环"
+      },
+      {
+        "id": "dist_forge_park",
+        "type": "district",
+        "districtId": "forge-park",
+        "name": "Forge Park",
+        "mobilityRole": "Tech Residential Valley / 科技居住与产业新城"
+      },
+      {
+        "id": "dist_east_gate_hub",
+        "type": "district",
+        "districtId": "east-gate-hub",
+        "name": "East Gate Hub",
+        "mobilityRole": "Gateway Mobility Hub / 城市门户交通枢纽"
+      },
+      {
+        "id": "st_foundry_gate",
+        "type": "station",
+        "districtId": "foundry-quarter",
+        "name": "Foundry Gate",
+        "isInterchange": true,
+        "mobilityRole": "interchange_station"
+      },
+      {
+        "id": "st_neon_crossing",
+        "type": "station",
+        "districtId": "neon-lane",
+        "name": "Neon Crossing",
+        "isInterchange": false,
+        "mobilityRole": "local_station"
+      },
+      {
+        "id": "st_halo_center",
+        "type": "station",
+        "districtId": "halo-district",
+        "name": "Halo Center",
+        "isInterchange": true,
+        "mobilityRole": "interchange_station"
+      },
+      {
+        "id": "st_east_gate_terminal",
+        "type": "station",
+        "districtId": "east-gate-hub",
+        "name": "East Gate Terminal",
+        "isInterchange": true,
+        "mobilityRole": "interchange_station"
+      },
+      {
+        "id": "st_north_loop_arena",
+        "type": "station",
+        "districtId": "north-loop",
+        "name": "North Loop Arena",
+        "isInterchange": false,
+        "mobilityRole": "local_station"
+      },
+      {
+        "id": "st_quiet_court",
+        "type": "station",
+        "districtId": "quiet-north",
+        "name": "Quiet Court",
+        "isInterchange": false,
+        "mobilityRole": "local_station"
+      },
+      {
+        "id": "st_north_pavilion",
+        "type": "station",
+        "districtId": "quiet-north",
+        "name": "North Pavilion",
+        "isInterchange": false,
+        "mobilityRole": "local_station"
+      },
+      {
+        "id": "st_green_quay",
+        "type": "station",
+        "districtId": "green-harbor",
+        "name": "Green Quay",
+        "isInterchange": false,
+        "mobilityRole": "local_station"
+      },
+      {
+        "id": "st_forge_commons",
+        "type": "station",
+        "districtId": "forge-park",
+        "name": "Forge Commons",
+        "isInterchange": false,
+        "mobilityRole": "local_station"
+      },
+      {
+        "id": "st_meridian_exchange",
+        "type": "station",
+        "districtId": "halo-district",
+        "name": "Meridian Exchange",
+        "isInterchange": true,
+        "mobilityRole": "interchange_station"
+      },
+      {
+        "id": "st_harbor_south",
+        "type": "station",
+        "districtId": "green-harbor",
+        "name": "Harbor South",
+        "isInterchange": false,
+        "mobilityRole": "local_station"
+      },
+      {
+        "id": "st_foundry_south",
+        "type": "station",
+        "districtId": "foundry-quarter",
+        "name": "Foundry South",
+        "isInterchange": false,
+        "mobilityRole": "local_station"
+      }
+    ],
+    "edges": [
+      {
+        "id": "edge_north_foundry_metro",
+        "from": "st_north_loop_arena",
+        "to": "st_foundry_gate",
+        "transitType": "metro",
+        "baseDurationMins": 7,
+        "reliability": 0.92,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.08,
+          "weekdayEveningPeak": 1.12,
+          "sunnyWeekendAfternoon": 1.04,
+          "rainyWeekendAfternoon": 1.06,
+          "eventDispersal": 1.18
+        },
+        "riskNotes": [
+          "北部进入文创区稳定，但演出夜出站人流会上升。"
+        ],
+        "modeSuitability": [
+          "朋友局",
+          "运动后转场"
+        ]
+      },
+      {
+        "id": "edge_foundry_neon_metro",
+        "from": "st_foundry_gate",
+        "to": "st_neon_crossing",
+        "transitType": "metro",
+        "baseDurationMins": 5,
+        "reliability": 0.94,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.08,
+          "weekdayEveningPeak": 1.12,
+          "sunnyWeekendAfternoon": 1.04,
+          "rainyWeekendAfternoon": 1.06,
+          "eventDispersal": 1.18
+        },
+        "riskNotes": [
+          "晚间活动散场时进站排队增加。"
+        ],
+        "modeSuitability": [
+          "不冷场",
+          "夜生活"
+        ]
+      },
+      {
+        "id": "edge_neon_halo_metro",
+        "from": "st_neon_crossing",
+        "to": "st_halo_center",
+        "transitType": "metro",
+        "baseDurationMins": 6,
+        "reliability": 0.95,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.08,
+          "weekdayEveningPeak": 1.12,
+          "sunnyWeekendAfternoon": 1.04,
+          "rainyWeekendAfternoon": 1.06,
+          "eventDispersal": 1.18
+        },
+        "riskNotes": [
+          "周末晚间车厢拥挤但可靠性仍高。"
+        ],
+        "modeSuitability": [
+          "雨天",
+          "预算敏感"
+        ]
+      },
+      {
+        "id": "edge_halo_east_metro",
+        "from": "st_halo_center",
+        "to": "st_east_gate_terminal",
+        "transitType": "metro",
+        "baseDurationMins": 8,
+        "reliability": 0.96,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.08,
+          "weekdayEveningPeak": 1.12,
+          "sunnyWeekendAfternoon": 1.04,
+          "rainyWeekendAfternoon": 1.06,
+          "eventDispersal": 1.18
+        },
+        "riskNotes": [
+          "节假日换乘人流高。"
+        ],
+        "modeSuitability": [
+          "外地朋友",
+          "带行李"
+        ]
+      },
+      {
+        "id": "edge_green_quiet_metro",
+        "from": "st_green_quay",
+        "to": "st_quiet_court",
+        "transitType": "metro",
+        "baseDurationMins": 8,
+        "reliability": 0.91,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.15,
+          "weekdayEveningPeak": 1.2,
+          "sunnyWeekendAfternoon": 1.18,
+          "rainyWeekendAfternoon": 1.75,
+          "eventDispersal": 1.25
+        },
+        "riskNotes": [
+          "雨天从生态区返程步行接驳变慢。"
+        ],
+        "modeSuitability": [
+          "亲子",
+          "低能量"
+        ]
+      },
+      {
+        "id": "edge_quiet_halo_metro",
+        "from": "st_north_pavilion",
+        "to": "st_halo_center",
+        "transitType": "metro",
+        "baseDurationMins": 7,
+        "reliability": 0.93,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.08,
+          "weekdayEveningPeak": 1.12,
+          "sunnyWeekendAfternoon": 1.04,
+          "rainyWeekendAfternoon": 1.06,
+          "eventDispersal": 1.18
+        },
+        "riskNotes": [
+          "家庭客流在周末午后上升。"
+        ],
+        "modeSuitability": [
+          "长辈",
+          "亲子"
+        ]
+      },
+      {
+        "id": "edge_forge_foundry_metro",
+        "from": "st_forge_commons",
+        "to": "st_foundry_gate",
+        "transitType": "metro",
+        "baseDurationMins": 9,
+        "reliability": 0.9,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.12,
+          "weekdayEveningPeak": 1.18,
+          "sunnyWeekendAfternoon": 1.08,
+          "rainyWeekendAfternoon": 1.14,
+          "eventDispersal": 1.22
+        },
+        "riskNotes": [
+          "工作日通勤时段更稳，周末吸引力较低。"
+        ],
+        "modeSuitability": [
+          "工作日",
+          "下班后"
+        ]
+      },
+      {
+        "id": "edge_foundry_halo_metro",
+        "from": "st_foundry_gate",
+        "to": "st_halo_center",
+        "transitType": "metro",
+        "baseDurationMins": 7,
+        "reliability": 0.94,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.08,
+          "weekdayEveningPeak": 1.12,
+          "sunnyWeekendAfternoon": 1.04,
+          "rainyWeekendAfternoon": 1.06,
+          "eventDispersal": 1.18
+        },
+        "riskNotes": [
+          "演出散场后进站排队增加。"
+        ],
+        "modeSuitability": [
+          "朋友局",
+          "雨天转场"
+        ]
+      },
+      {
+        "id": "edge_foundry_neon_walking",
+        "from": "dist_foundry_quarter",
+        "to": "dist_neon_lane",
+        "transitType": "walking",
+        "baseDurationMins": 18,
+        "reliability": 0.76,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.12,
+          "weekdayEveningPeak": 1.18,
+          "sunnyWeekendAfternoon": 1.25,
+          "rainyWeekendAfternoon": 1.45,
+          "eventDispersal": 1.55
+        },
+        "riskNotes": [
+          "街巷步行友好，但周末夜间拥挤明显。"
+        ],
+        "modeSuitability": [
+          "朋友局",
+          "低预算"
+        ]
+      },
+      {
+        "id": "edge_neon_halo_walking",
+        "from": "dist_neon_lane",
+        "to": "dist_halo_district",
+        "transitType": "walking",
+        "baseDurationMins": 24,
+        "reliability": 0.72,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.12,
+          "weekdayEveningPeak": 1.18,
+          "sunnyWeekendAfternoon": 1.32,
+          "rainyWeekendAfternoon": 1.5,
+          "eventDispersal": 1.35
+        },
+        "riskNotes": [
+          "饭点和夜间步行人流密集。"
+        ],
+        "modeSuitability": [
+          "饭后续摊"
+        ]
+      },
+      {
+        "id": "edge_halo_internal_walking",
+        "from": "dist_halo_district",
+        "to": "st_halo_center",
+        "transitType": "walking",
+        "baseDurationMins": 6,
+        "reliability": 0.93,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.08,
+          "weekdayEveningPeak": 1.12,
+          "sunnyWeekendAfternoon": 1.04,
+          "rainyWeekendAfternoon": 0.95,
+          "eventDispersal": 1.18
+        },
+        "riskNotes": [
+          "室内连廊降低雨天阻尼。"
+        ],
+        "modeSuitability": [
+          "雨天不踩雷",
+          "低能量"
+        ]
+      },
+      {
+        "id": "edge_green_internal_walking",
+        "from": "dist_green_harbor",
+        "to": "st_green_quay",
+        "transitType": "walking",
+        "baseDurationMins": 14,
+        "reliability": 0.68,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.15,
+          "weekdayEveningPeak": 1.2,
+          "sunnyWeekendAfternoon": 1.18,
+          "rainyWeekendAfternoon": 1.75,
+          "eventDispersal": 1.25
+        },
+        "riskNotes": [
+          "户外慢行受雨天影响大。"
+        ],
+        "modeSuitability": [
+          "晴天亲子",
+          "自然教育"
+        ]
+      },
+      {
+        "id": "edge_foundry_taxi",
+        "from": "dist_foundry_quarter",
+        "to": "st_foundry_gate",
+        "transitType": "taxi",
+        "baseDurationMins": 8,
+        "reliability": 0.58,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.25,
+          "weekdayEveningPeak": 1.45,
+          "sunnyWeekendAfternoon": 1.35,
+          "rainyWeekendAfternoon": 1.8,
+          "eventDispersal": 2.3
+        },
+        "riskNotes": [
+          "停车困难，演出散场打车系数最高。"
+        ],
+        "modeSuitability": [
+          "不建议自驾"
+        ]
+      },
+      {
+        "id": "edge_neon_taxi",
+        "from": "dist_neon_lane",
+        "to": "st_neon_crossing",
+        "transitType": "taxi",
+        "baseDurationMins": 7,
+        "reliability": 0.62,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.12,
+          "weekdayEveningPeak": 1.18,
+          "sunnyWeekendAfternoon": 1.45,
+          "rainyWeekendAfternoon": 1.65,
+          "eventDispersal": 1.75
+        },
+        "riskNotes": [
+          "周末夜间小街口上车点拥挤。"
+        ],
+        "modeSuitability": [
+          "临时短接驳"
+        ]
+      },
+      {
+        "id": "edge_halo_taxi",
+        "from": "dist_halo_district",
+        "to": "st_halo_center",
+        "transitType": "taxi",
+        "baseDurationMins": 10,
+        "reliability": 0.63,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.12,
+          "weekdayEveningPeak": 1.18,
+          "sunnyWeekendAfternoon": 1.08,
+          "rainyWeekendAfternoon": 1.62,
+          "eventDispersal": 1.4
+        },
+        "riskNotes": [
+          "雨天进入商圈地面车流拥堵。"
+        ],
+        "modeSuitability": [
+          "不赶时间"
+        ]
+      },
+      {
+        "id": "edge_east_taxi",
+        "from": "dist_east_gate_hub",
+        "to": "st_east_gate_terminal",
+        "transitType": "taxi",
+        "baseDurationMins": 9,
+        "reliability": 0.56,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.35,
+          "weekdayEveningPeak": 1.55,
+          "sunnyWeekendAfternoon": 1.45,
+          "rainyWeekendAfternoon": 1.75,
+          "eventDispersal": 2.05
+        },
+        "riskNotes": [
+          "节假日到达层和接驳区拥堵高。"
+        ],
+        "modeSuitability": [
+          "行李多但需预留 buffer"
+        ]
+      },
+      {
+        "id": "edge_forge_taxi",
+        "from": "dist_forge_park",
+        "to": "st_forge_commons",
+        "transitType": "taxi",
+        "baseDurationMins": 10,
+        "reliability": 0.78,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.12,
+          "weekdayEveningPeak": 1.18,
+          "sunnyWeekendAfternoon": 0.95,
+          "rainyWeekendAfternoon": 1.14,
+          "eventDispersal": 1.22
+        },
+        "riskNotes": [
+          "道路宽，周末车流压力低但目的地吸引力弱。"
+        ],
+        "modeSuitability": [
+          "工作日午休",
+          "附近用户"
+        ]
+      },
+      {
+        "id": "edge_quiet_mixed",
+        "from": "dist_quiet_north",
+        "to": "st_quiet_court",
+        "transitType": "mixed",
+        "baseDurationMins": 11,
+        "reliability": 0.82,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.12,
+          "weekdayEveningPeak": 1.18,
+          "sunnyWeekendAfternoon": 1.08,
+          "rainyWeekendAfternoon": 1.14,
+          "eventDispersal": 1.22
+        },
+        "riskNotes": [
+          "慢节奏家庭区，短接驳舒适。"
+        ],
+        "modeSuitability": [
+          "长辈",
+          "亲子"
+        ]
+      },
+      {
+        "id": "edge_north_mixed",
+        "from": "dist_north_loop",
+        "to": "st_north_loop_arena",
+        "transitType": "mixed",
+        "baseDurationMins": 12,
+        "reliability": 0.8,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.12,
+          "weekdayEveningPeak": 1.18,
+          "sunnyWeekendAfternoon": 1.22,
+          "rainyWeekendAfternoon": 1.14,
+          "eventDispersal": 1.22
+        },
+        "riskNotes": [
+          "周末运动场馆周边预约和客流上升。"
+        ],
+        "modeSuitability": [
+          "运动需求",
+          "熟人局"
+        ]
+      },
+      {
+        "id": "edge_halo_green_mixed",
+        "from": "dist_halo_district",
+        "to": "dist_green_harbor",
+        "transitType": "mixed",
+        "baseDurationMins": 28,
+        "reliability": 0.74,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.15,
+          "weekdayEveningPeak": 1.2,
+          "sunnyWeekendAfternoon": 1.18,
+          "rainyWeekendAfternoon": 1.75,
+          "eventDispersal": 1.25
+        },
+        "riskNotes": [
+          "生态外圈雨天和亲子高峰阻尼明显。"
+        ],
+        "modeSuitability": [
+          "晴天半日"
+        ]
+      },
+      {
+        "id": "edge_halo_forge_mixed",
+        "from": "dist_halo_district",
+        "to": "dist_forge_park",
+        "transitType": "mixed",
+        "baseDurationMins": 26,
+        "reliability": 0.78,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.12,
+          "weekdayEveningPeak": 1.18,
+          "sunnyWeekendAfternoon": 1,
+          "rainyWeekendAfternoon": 1.14,
+          "eventDispersal": 1.22
+        },
+        "riskNotes": [
+          "周末娱乐吸引力弱，工作日更适配。"
+        ],
+        "modeSuitability": [
+          "工作日",
+          "下班后"
+        ]
+      },
+      {
+        "id": "edge_east_halo_mixed",
+        "from": "dist_east_gate_hub",
+        "to": "dist_halo_district",
+        "transitType": "mixed",
+        "baseDurationMins": 16,
+        "reliability": 0.86,
+        "dynamicMultipliers": {
+          "weekdayMorningPeak": 1.35,
+          "weekdayEveningPeak": 1.55,
+          "sunnyWeekendAfternoon": 1.45,
+          "rainyWeekendAfternoon": 1.75,
+          "eventDispersal": 2.05
+        },
+        "riskNotes": [
+          "门户客流波动大，轨道优于出租。"
+        ],
+        "modeSuitability": [
+          "外地朋友衔接"
+        ]
+      }
+    ]
+  },
+  "summary": {
+    "poiCount": 278,
+    "roadCount": 10,
+    "stationCount": 12,
+    "topologyNodeCount": 20,
+    "topologyEdgeCount": 22
+  }
+}

@@ -1,0 +1,2060 @@
+[
+  {
+    "id": "sample-1-东郊记忆",
+    "rowNumber": 2,
+    "serialNumber": "1",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "展览/文化艺术/工业风打卡",
+    "sampleName": "东郊记忆",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "realTags": [
+      "工业遗存",
+      "文化艺术",
+      "展览",
+      "拍照出片",
+      "活动密集"
+    ],
+    "positiveKeywords": [
+      "工业风",
+      "好出片",
+      "活动多",
+      "园区大",
+      "年轻人多"
+    ],
+    "negativeKeywords": [
+      "周末人多",
+      "停车紧张",
+      "热门展演需提前看档期"
+    ],
+    "timeTrafficReservationInfo": "园区全年开放；地铁8号线东郊记忆站可达；大活动建议先看官方活动排期",
+    "confidence": "高",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "amap.com/place/B001C8O6UD",
+    "sourceNote": "主报告；证据[3]"
+  },
+  {
+    "id": "sample-2-东八区影视文创园D区",
+    "rowNumber": 3,
+    "serialNumber": "2",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "展览/文化艺术/工业风打卡",
+    "sampleName": "东八区影视文创园D区",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "realTags": [
+      "影视文创",
+      "路演活动",
+      "工业更新",
+      "创意办公"
+    ],
+    "positiveKeywords": [
+      "新园区",
+      "影视氛围",
+      "活动上新",
+      "园区感强"
+    ],
+    "negativeKeywords": [
+      "公开用户评价较少",
+      "现场商业成熟度待观察"
+    ],
+    "timeTrafficReservationInfo": "可定位文德路295号；适合联动东郊记忆顺路采样",
+    "confidence": "中",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "map.baidu.com/place/5b1b9adad5bb38986d20b91b",
+    "sourceNote": "主报告；证据[4]"
+  },
+  {
+    "id": "sample-3-MAO-Livehouse成都",
+    "rowNumber": 4,
+    "serialNumber": "3",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "Livehouse/酒吧/演出赛事",
+    "sampleName": "MAO Livehouse成都",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "主玩法",
+      "社交娱乐"
+    ],
+    "realTags": [
+      "演出赛事",
+      "独立音乐",
+      "夜生活",
+      "青年文化"
+    ],
+    "positiveKeywords": [
+      "演出多",
+      "乐队场次密集",
+      "青年客群集中"
+    ],
+    "negativeKeywords": [
+      "热门场次需抢票",
+      "散场较晚",
+      "周边打车高峰明显"
+    ],
+    "timeTrafficReservationInfo": "常见演出晚场；地址为成华区杉板桥中路万科天荟城市广场1层1号；购票通常走演出平台",
+    "confidence": "高",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json",
+    "sourceUrl": "cd.bendibao.com/xiuxian/202326/153601.shtm",
+    "sourceNote": "主报告；证据[5]"
+  },
+  {
+    "id": "sample-4-福馆-Full-House成都店",
+    "rowNumber": 5,
+    "serialNumber": "4",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "Livehouse/酒吧/演出赛事",
+    "sampleName": "福馆 Full House（成都店）",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "主玩法",
+      "社交娱乐"
+    ],
+    "realTags": [
+      "演出赛事",
+      "酒吧氛围",
+      "乐队巡演",
+      "夜生活"
+    ],
+    "positiveKeywords": [
+      "演出密集",
+      "离东郊记忆近",
+      "夜场氛围强"
+    ],
+    "negativeKeywords": [
+      "散场晚",
+      "热门演出需提前订票",
+      "周边停车一般"
+    ],
+    "timeTrafficReservationInfo": "常见晚间演出；导航可搜东郊记忆北大门或建设南路4号附近",
+    "confidence": "中",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json",
+    "sourceUrl": "m.map.360.cn/m/search/detail/pid%3D1f19641e6c7b45db",
+    "sourceNote": "主报告；证据[6]"
+  },
+  {
+    "id": "sample-5-忆咖啡",
+    "rowNumber": 6,
+    "serialNumber": "5",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "咖啡/创意市集/DIY/文创店",
+    "sampleName": "忆咖啡",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "realTags": [
+      "咖啡",
+      "复古车厢",
+      "拍照出片",
+      "东郊配套"
+    ],
+    "positiveKeywords": [
+      "绿皮车厢",
+      "复古文艺",
+      "服务不错",
+      "拍照有感觉"
+    ],
+    "negativeKeywords": [
+      "傍晚后客流增加",
+      "想拍空景建议早点去"
+    ],
+    "timeTrafficReservationInfo": "位于东郊记忆园区内；适合白天、傍晚两个时段采样比较氛围差异",
+    "confidence": "中",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json; seed_scenarios.json",
+    "sourceUrl": "hk.trip.com/restaurant/china/chengdu/detail/restaurant-34536058",
+    "sourceNote": "主报告；证据[7]"
+  },
+  {
+    "id": "sample-6-7号创意集盒",
+    "rowNumber": 7,
+    "serialNumber": "6",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "咖啡/创意市集/DIY/文创店",
+    "sampleName": "7号创意集盒",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "主玩法",
+      "承接节点"
+    ],
+    "realTags": [
+      "文创",
+      "创意办公",
+      "活动空间",
+      "东郊新组团"
+    ],
+    "positiveKeywords": [
+      "新空间",
+      "创意感强",
+      "适合逛展",
+      "活动"
+    ],
+    "negativeKeywords": [
+      "零售与 DIY 信息公开有限",
+      "更适合按活动排期去"
+    ],
+    "timeTrafficReservationInfo": "在东郊记忆片区内，建议结合官方活动或思享会/市集排期采样",
+    "confidence": "中",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json",
+    "sourceUrl": "sohu.com/a/615213953_120022543",
+    "sourceNote": "主报告；证据[8]"
+  },
+  {
+    "id": "sample-7-建设路小吃街",
+    "rowNumber": 8,
+    "serialNumber": "7",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "小吃/火锅串串/烧烤/甜品",
+    "sampleName": "建设路小吃街",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "realTags": [
+      "小吃",
+      "夜宵",
+      "烟火气",
+      "游客高频打卡"
+    ],
+    "positiveKeywords": [
+      "小吃密集",
+      "选择多",
+      "晚上热闹",
+      "氛围好"
+    ],
+    "negativeKeywords": [
+      "人多拥挤",
+      "部分摊位需排队",
+      "保管财物"
+    ],
+    "timeTrafficReservationInfo": "建议晚间去；可乘地铁6号线建设北路站步行到达",
+    "confidence": "中",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "hk.trip.com/moments/detail/chengdu-104-122501170",
+    "sourceNote": "主报告；证据[9]"
+  },
+  {
+    "id": "sample-8-徐亮胖哥烤蹄建设路店",
+    "rowNumber": 9,
+    "serialNumber": "8",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "小吃/火锅串串/烧烤/甜品",
+    "sampleName": "徐亮胖哥烤蹄（建设路店）",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "realTags": [
+      "烤蹄",
+      "烧烤",
+      "建设路老网红",
+      "边走边吃"
+    ],
+    "positiveKeywords": [
+      "把把烧香",
+      "佐料到位",
+      "刚出炉香"
+    ],
+    "negativeKeywords": [
+      "高峰排队",
+      "猪皮放凉后咬不动",
+      "口感波动"
+    ],
+    "timeTrafficReservationInfo": "建设巷1号附近；参考营业时间 11:30-22:30；高峰时段排队明显",
+    "confidence": "中",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json; seed_scenarios.json",
+    "sourceUrl": "tw.trip.com/restaurant/china/chengdu/detail/xuliangkaoti-jianshelu-25092000",
+    "sourceNote": "主报告；证据[10]"
+  },
+  {
+    "id": "sample-9-海乐星量贩KTVSM广场店",
+    "rowNumber": 10,
+    "serialNumber": "9",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "KTV/密室/桌游/电竞/电玩",
+    "sampleName": "海乐星量贩KTV（SM广场店）",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "主玩法",
+      "社交娱乐"
+    ],
+    "realTags": [
+      "KTV",
+      "聚会",
+      "学生党",
+      "商场配套"
+    ],
+    "positiveKeywords": [
+      "SM广场内",
+      "位置好找",
+      "适合多人聚会"
+    ],
+    "negativeKeywords": [
+      "公开真实点评抓取有限",
+      "高峰包厢需提前问"
+    ],
+    "timeTrafficReservationInfo": "位于 SM 广场 4 楼；团购与晚场档期建议提前确认",
+    "confidence": "中",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "chengdu.m.yexiyou.com/ktv/search_1_228_304___641_1",
+    "sourceNote": "主报告；证据[11]"
+  },
+  {
+    "id": "sample-10-G2街区成都成华SM广场店",
+    "rowNumber": 11,
+    "serialNumber": "10",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "KTV/密室/桌游/电竞/电玩",
+    "sampleName": "G2街区成都成华SM广场店",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "主玩法",
+      "社交娱乐"
+    ],
+    "realTags": [
+      "电玩游戏",
+      "音游",
+      "街机",
+      "青年娱乐"
+    ],
+    "positiveKeywords": [
+      "音游设备",
+      "商场内",
+      "适合短时娱乐"
+    ],
+    "negativeKeywords": [
+      "高峰机位可能紧张",
+      "公开评论有限"
+    ],
+    "timeTrafficReservationInfo": "位于 SM 广场三楼；适合和逛商场、看电影串联",
+    "confidence": "中",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "wc.wahlap.net/chunithm/location/index.html",
+    "sourceNote": "主报告；证据[12]"
+  },
+  {
+    "id": "sample-11-成都成华SM广场",
+    "rowNumber": 12,
+    "serialNumber": "11",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "商场/电影院/综合体餐饮",
+    "sampleName": "成都成华SM广场",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "realTags": [
+      "商场",
+      "综合体餐饮",
+      "日常逛街",
+      "连锁集中"
+    ],
+    "positiveKeywords": [
+      "商场成熟",
+      "吃喝看电影方便",
+      "配套全"
+    ],
+    "negativeKeywords": [
+      "周末客流大",
+      "热门餐饮等位"
+    ],
+    "timeTrafficReservationInfo": "地址成都市成华区二环路东二段29号；公交、打车都方便",
+    "confidence": "高",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "gs.ctrip.com/html5/you/shops/104/1373765.html",
+    "sourceNote": "主报告；证据[13]"
+  },
+  {
+    "id": "sample-12-万达影城SM广场店",
+    "rowNumber": 13,
+    "serialNumber": "12",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "商场/电影院/综合体餐饮",
+    "sampleName": "万达影城（SM广场店）",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "realTags": [
+      "电影院",
+      "商场娱乐",
+      "情侣",
+      "朋友局",
+      "雨天备选"
+    ],
+    "positiveKeywords": [
+      "商场内一站式",
+      "看完可继续吃喝逛"
+    ],
+    "negativeKeywords": [
+      "直接公开用户评价抓取有限",
+      "热门档期需提前选座"
+    ],
+    "timeTrafficReservationInfo": "位于建设路商圈，建议按当日片单提前线上选座",
+    "confidence": "低",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "lianjia.com",
+    "sourceNote": "主报告；证据[14]"
+  },
+  {
+    "id": "sample-13-M-Stand成都万象城店",
+    "rowNumber": 14,
+    "serialNumber": "13",
+    "district": "万象城—双庆路",
+    "primaryCategory": "商场餐饮/高品质餐厅/甜品咖啡",
+    "sampleName": "M Stand（成都万象城店）",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "realTags": [
+      "咖啡",
+      "轻社交",
+      "商场甜品",
+      "出片"
+    ],
+    "positiveKeywords": [
+      "精品咖啡",
+      "一店一设计",
+      "早开门",
+      "轻松坐坐"
+    ],
+    "negativeKeywords": [
+      "公开差评抓取不足",
+      "周末热门时段可能满座"
+    ],
+    "timeTrafficReservationInfo": "地址双庆路8号万象城A馆；参考营业时间07:30起",
+    "confidence": "中",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "hk.trip.com/restaurant/china/chengdu/detail/restaurant-134874578",
+    "sourceNote": "主报告；证据[15]"
+  },
+  {
+    "id": "sample-14-兰正韩韩国料理万象城店",
+    "rowNumber": 15,
+    "serialNumber": "14",
+    "district": "万象城—双庆路",
+    "primaryCategory": "商场餐饮/高品质餐厅/甜品咖啡",
+    "sampleName": "兰正韩·韩国料理（万象城店）",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "realTags": [
+      "正餐",
+      "商场餐饮",
+      "韩餐",
+      "约会聚餐"
+    ],
+    "positiveKeywords": [
+      "商场餐厅",
+      "定位明确",
+      "适合聚餐"
+    ],
+    "negativeKeywords": [
+      "公开评价抓取不足"
+    ],
+    "timeTrafficReservationInfo": "地址为万象城A馆5楼L530号附5号；高峰建议线上排队",
+    "confidence": "中",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "amap.com/place/B0IKDLF898",
+    "sourceNote": "主报告；证据[16]"
+  },
+  {
+    "id": "sample-15-冰纷万象滑冰场",
+    "rowNumber": 16,
+    "serialNumber": "15",
+    "district": "万象城—双庆路",
+    "primaryCategory": "电影院/商场娱乐/快闪展",
+    "sampleName": "冰纷万象滑冰场",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "主玩法",
+      "运动活力"
+    ],
+    "realTags": [
+      "滑冰",
+      "亲子",
+      "运动娱乐",
+      "约会"
+    ],
+    "positiveKeywords": [
+      "真冰场",
+      "面积大",
+      "课程多",
+      "适合孩子和新手"
+    ],
+    "negativeKeywords": [
+      "周末高峰人多",
+      "热门时段建议避开"
+    ],
+    "timeTrafficReservationInfo": "位于万象城A馆5楼；建议先看当天场次",
+    "confidence": "高",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "gs.ctrip.com/html5/you/sight/chengdu104/123857243.html",
+    "sourceNote": "主报告；证据[17]"
+  },
+  {
+    "id": "sample-16-百老汇影城万象城店",
+    "rowNumber": 17,
+    "serialNumber": "16",
+    "district": "万象城—双庆路",
+    "primaryCategory": "电影院/商场娱乐/快闪展",
+    "sampleName": "百老汇影城（万象城店）",
+    "sampleType": "服务增强样本",
+    "sampleAttributes": [
+      "履约",
+      "交通",
+      "休息服务"
+    ],
+    "realTags": [
+      "电影院",
+      "IMAX",
+      "激光",
+      "商场娱乐",
+      "停车联动"
+    ],
+    "positiveKeywords": [
+      "影城成熟",
+      "可停车",
+      "有休息区"
+    ],
+    "negativeKeywords": [
+      "热门片场需提前选座"
+    ],
+    "timeTrafficReservationInfo": "地址双庆路8号华润万象城商场C区4层；商场停车首2小时免费，凭票有抵扣规则",
+    "confidence": "高",
+    "seedTarget": "seed_poi_templates.json; seed_traffic_rules.json; seed_scenarios.json",
+    "sourceUrl": "m.dongfangfuli.com/cinema/detail/876?city=57",
+    "sourceNote": "主报告；证据[18]"
+  },
+  {
+    "id": "sample-17-MELAND-CLUB成都万象城店",
+    "rowNumber": 18,
+    "serialNumber": "17",
+    "district": "万象城—双庆路",
+    "primaryCategory": "按摩足疗/亲子活动/轻逛服务",
+    "sampleName": "MELAND CLUB（成都万象城店）",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "realTags": [
+      "儿童乐园",
+      "亲子活动",
+      "室内遛娃",
+      "高品质亲子"
+    ],
+    "positiveKeywords": [
+      "适合遛娃一整天",
+      "滑梯长",
+      "沙池区",
+      "安全防撞"
+    ],
+    "negativeKeywords": [
+      "公开差评抓取不足",
+      "热门假日建议提前到"
+    ],
+    "timeTrafficReservationInfo": "位于万象城F3；建议停留2-4小时",
+    "confidence": "中",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "my.trip.com/travel-guide/attraction/chengdu/chengdu-meland-club-135694982",
+    "sourceNote": "主报告；证据[19]"
+  },
+  {
+    "id": "sample-18-成都万象城C馆6楼户外乐园",
+    "rowNumber": 19,
+    "serialNumber": "18",
+    "district": "万象城—双庆路",
+    "primaryCategory": "按摩足疗/亲子活动/轻逛服务",
+    "sampleName": "成都万象城C馆6楼户外乐园",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "realTags": [
+      "免费遛娃",
+      "户外乐园",
+      "轻松休闲",
+      "商场配套"
+    ],
+    "positiveKeywords": [
+      "免费",
+      "项目温和",
+      "适合小宝",
+      "泡泡池",
+      "秋千",
+      "滑梯"
+    ],
+    "negativeKeywords": [
+      "泡泡机可能维护",
+      "亲子客流高时需等位"
+    ],
+    "timeTrafficReservationInfo": "位于成都万象城C馆6楼户外；免费入场，个别互动设备单独付费",
+    "confidence": "中",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "hk.trip.com/moments/detail/chengdu-104-120980322",
+    "sourceNote": "主报告；证据[20]"
+  },
+  {
+    "id": "sample-19-成都大熊猫繁育研究基地",
+    "rowNumber": 20,
+    "serialNumber": "19",
+    "district": "熊猫基地—北湖",
+    "primaryCategory": "熊猫基地/亲子游/儿童乐园/自然教育",
+    "sampleName": "成都大熊猫繁育研究基地",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "主玩法",
+      "亲子家庭"
+    ],
+    "realTags": [
+      "熊猫基地",
+      "亲子游",
+      "自然教育",
+      "成华超级IP"
+    ],
+    "positiveKeywords": [
+      "看熊猫",
+      "科普属性强",
+      "园区大",
+      "自然环境好"
+    ],
+    "negativeKeywords": [
+      "需实名预约",
+      "南门高峰拥堵",
+      "建议早去"
+    ],
+    "timeTrafficReservationInfo": "夏季 7:30-18:00，17:00 停止入园；建议优先西门公共交通入园",
+    "confidence": "高",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json",
+    "sourceUrl": "panda.org.cn/cn",
+    "sourceNote": "主报告；证据[21]"
+  },
+  {
+    "id": "sample-20-成都北湖洛嘉森乐园",
+    "rowNumber": 21,
+    "serialNumber": "20",
+    "district": "熊猫基地—北湖",
+    "primaryCategory": "熊猫基地/亲子游/儿童乐园/自然教育",
+    "sampleName": "成都北湖洛嘉森乐园",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "主玩法",
+      "亲子家庭"
+    ],
+    "realTags": [
+      "儿童乐园",
+      "亲子",
+      "熊猫IP",
+      "恐龙IP",
+      "户外放电"
+    ],
+    "positiveKeywords": [
+      "恐龙主题",
+      "玩法多",
+      "滑梯",
+      "绳网",
+      "卡丁车",
+      "萌宠"
+    ],
+    "negativeKeywords": [
+      "玩水项目建议带换洗衣物",
+      "不买票不能进游乐区"
+    ],
+    "timeTrafficReservationInfo": "地址湖山路与蜀龙路交叉口东北200米；常见开放时段10:00-17:30或晚场延长",
+    "confidence": "中",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json",
+    "sourceUrl": "hk.trip.com/moments/poi-chengdu-beihu-luojia-forest-park-144908622",
+    "sourceNote": "主报告；证据[22]"
+  },
+  {
+    "id": "sample-21-北湖生态公园",
+    "rowNumber": 22,
+    "serialNumber": "21",
+    "district": "熊猫基地—北湖",
+    "primaryCategory": "北湖公园/露营采摘/湖畔休闲/骑行",
+    "sampleName": "北湖生态公园",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "realTags": [
+      "湖畔休闲",
+      "露营",
+      "骑行",
+      "免费公园",
+      "家庭户外"
+    ],
+    "positiveKeywords": [
+      "免费",
+      "湖景",
+      "野餐",
+      "骑行",
+      "宠物友好"
+    ],
+    "negativeKeywords": [
+      "帐篷只限指定露营区",
+      "周末停车紧张"
+    ],
+    "timeTrafficReservationInfo": "免费开放；地址青龙路与湖景一路交叉口南侧150米；可自驾也可公交接驳",
+    "confidence": "高",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "my.trip.com/travel-guide/attraction/chengdu/beihu-park-57328310",
+    "sourceNote": "主报告；证据[23]"
+  },
+  {
+    "id": "sample-22-熊猫绿道北湖生态公园段",
+    "rowNumber": 23,
+    "serialNumber": "22",
+    "district": "熊猫基地—北湖",
+    "primaryCategory": "北湖公园/露营采摘/湖畔休闲/骑行",
+    "sampleName": "熊猫绿道（北湖生态公园段）",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "主玩法",
+      "亲子家庭"
+    ],
+    "realTags": [
+      "骑行",
+      "散步",
+      "绿道",
+      "湖景",
+      "轻运动"
+    ],
+    "positiveKeywords": [
+      "环湖骑行",
+      "吹风舒服",
+      "轻运动友好"
+    ],
+    "negativeKeywords": [
+      "夏天日晒强",
+      "节假日停车位紧张"
+    ],
+    "timeTrafficReservationInfo": "可与北湖生态公园联动；适合早晚骑行，阴天体验更佳",
+    "confidence": "中",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "thepaper.cn/newsDetail_forward_7728490",
+    "sourceNote": "主报告；证据[24]"
+  },
+  {
+    "id": "sample-23-竹韵餐厅熊猫基地",
+    "rowNumber": 24,
+    "serialNumber": "23",
+    "district": "熊猫基地—北湖",
+    "primaryCategory": "家庭餐厅/游客餐饮/停车交通服务",
+    "sampleName": "竹韵餐厅（熊猫基地）",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "主玩法",
+      "亲子家庭"
+    ],
+    "realTags": [
+      "家庭餐厅",
+      "景区餐饮",
+      "竹文化",
+      "休息补给"
+    ],
+    "positiveKeywords": [
+      "天鹅湖畔",
+      "竹文化",
+      "可容纳多人",
+      "适合家庭"
+    ],
+    "negativeKeywords": [
+      "高峰用餐可能集中",
+      "景区餐饮价格通常高于街边"
+    ],
+    "timeTrafficReservationInfo": "位于熊猫基地天鹅湖畔东南侧；午餐高峰建议错峰",
+    "confidence": "高",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json; seed_scenarios.json",
+    "sourceUrl": "m.panda.org.cn/cn/service/foodandshop",
+    "sourceNote": "主报告；证据[25]"
+  },
+  {
+    "id": "sample-24-熊猫基地观光车服务",
+    "rowNumber": 25,
+    "serialNumber": "24",
+    "district": "熊猫基地—北湖",
+    "primaryCategory": "家庭餐厅/游客餐饮/停车交通服务",
+    "sampleName": "熊猫基地观光车服务",
+    "sampleType": "服务增强样本",
+    "sampleAttributes": [
+      "主玩法",
+      "亲子家庭"
+    ],
+    "realTags": [
+      "交通服务",
+      "接驳",
+      "省体力",
+      "亲子友好"
+    ],
+    "positiveKeywords": [
+      "省脚力",
+      "票务清晰",
+      "亲子友好"
+    ],
+    "negativeKeywords": [
+      "热门时段排队",
+      "自费项目"
+    ],
+    "timeTrafficReservationInfo": "夏季 7:30-17:30 售票/18:00 停运；冬季 8:00-17:00 售票/17:30 停运；票价30元/人",
+    "confidence": "高",
+    "seedTarget": "seed_poi_templates.json; seed_traffic_rules.json; seed_scenarios.json",
+    "sourceUrl": "m.panda.org.cn/cn/service/sightseeingbus",
+    "sourceNote": "主报告；证据[26]"
+  },
+  {
+    "id": "sample-25-成都动物园",
+    "rowNumber": 26,
+    "serialNumber": "25",
+    "district": "昭觉寺—动物园",
+    "primaryCategory": "动物园/儿童活动/亲子教育",
+    "sampleName": "成都动物园",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "主玩法",
+      "亲子家庭"
+    ],
+    "realTags": [
+      "动物园",
+      "亲子",
+      "儿童活动",
+      "周末遛娃"
+    ],
+    "positiveKeywords": [
+      "近市区",
+      "带娃方便",
+      "动物种类多",
+      "性价比高"
+    ],
+    "negativeKeywords": [
+      "假期限流",
+      "热门展区拥挤",
+      "建议早去"
+    ],
+    "timeTrafficReservationInfo": "官方攻略显示夏季8:00-17:30、冬季8:30-17:30；五一等假期可能有限流安排",
+    "confidence": "高",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json",
+    "sourceUrl": "cdzoo.com.cn",
+    "sourceNote": "主报告；证据[27]"
+  },
+  {
+    "id": "sample-26-成都动物园-海豹馆",
+    "rowNumber": 27,
+    "serialNumber": "26",
+    "district": "昭觉寺—动物园",
+    "primaryCategory": "动物园/儿童活动/亲子教育",
+    "sampleName": "成都动物园-海豹馆",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "主玩法",
+      "亲子家庭"
+    ],
+    "realTags": [
+      "海豹馆",
+      "儿童喜爱",
+      "亲子打卡",
+      "动物互动观察"
+    ],
+    "positiveKeywords": [
+      "孩子爱看",
+      "适合亲子停留"
+    ],
+    "negativeKeywords": [
+      "热门馆内停留人多",
+      "公开评论有限"
+    ],
+    "timeTrafficReservationInfo": "位于动物园内昭明路与荆泰一路交叉口东280米附近",
+    "confidence": "中",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json",
+    "sourceUrl": "amap.com/place/B0FFL2PUA0",
+    "sourceNote": "主报告；证据[28]"
+  },
+  {
+    "id": "sample-27-昭觉寺",
+    "rowNumber": 28,
+    "serialNumber": "27",
+    "district": "昭觉寺—动物园",
+    "primaryCategory": "昭觉寺/寺庙文化/传统文化体验",
+    "sampleName": "昭觉寺",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "realTags": [
+      "寺庙文化",
+      "川西第一禅林",
+      "传统文化",
+      "茶禅一味"
+    ],
+    "positiveKeywords": [
+      "清净",
+      "历史感",
+      "香火旺",
+      "传统中轴空间"
+    ],
+    "negativeKeywords": [
+      "16:30停止入场",
+      "节假日香客多"
+    ],
+    "timeTrafficReservationInfo": "地址昭青路333号；百度地图显示开放约08:00-16:30，昭觉寺南路地铁站可达",
+    "confidence": "高",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json; seed_scenarios.json",
+    "sourceUrl": "map.baidu.com/mobile/webapp/search/search/qt=s%26wd=%E6%98%AD%E8%A7%89%E5%AF%BA",
+    "sourceNote": "主报告；证据[29]"
+  },
+  {
+    "id": "sample-28-昭觉寺素斋",
+    "rowNumber": 29,
+    "serialNumber": "28",
+    "district": "昭觉寺—动物园",
+    "primaryCategory": "昭觉寺/寺庙文化/传统文化体验",
+    "sampleName": "昭觉寺素斋",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "realTags": [
+      "素斋",
+      "寺院文化",
+      "传统饮食",
+      "文化体验"
+    ],
+    "positiveKeywords": [
+      "寺内用餐",
+      "素食体验",
+      "文化感强"
+    ],
+    "negativeKeywords": [
+      "公开评论较少",
+      "高峰期可能需要等位"
+    ],
+    "timeTrafficReservationInfo": "位于昭青路333号昭觉寺内；Trip 显示常见10:00起营业",
+    "confidence": "中",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json; seed_scenarios.json",
+    "sourceUrl": "tw.trip.com/restaurant/china/chengdu/detail/zhaojuesisuzhai-11387363",
+    "sourceNote": "主报告；证据[30]"
+  },
+  {
+    "id": "sample-29-泛悦Mall城市广场",
+    "rowNumber": 30,
+    "serialNumber": "29",
+    "district": "昭觉寺—动物园",
+    "primaryCategory": "泛悦MALL/家庭餐厅/茶馆/轻松休息点",
+    "sampleName": "泛悦Mall·城市广场",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "realTags": [
+      "家庭商场",
+      "国潮",
+      "青年",
+      "亲子业态",
+      "昭觉寺商圈核心"
+    ],
+    "positiveKeywords": [
+      "体量大",
+      "首店多",
+      "家庭+青年双客群",
+      "国潮感"
+    ],
+    "negativeKeywords": [
+      "片区商业仍在迭代",
+      "具体品牌更新快"
+    ],
+    "timeTrafficReservationInfo": "位于昭觉寺南路160号，地铁昭觉寺南路站附近",
+    "confidence": "中",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "map.baidu.com/place/d58ca92146d12aab3f9a5e4b",
+    "sourceNote": "主报告；证据[31]"
+  },
+  {
+    "id": "sample-30-笑傲江湖茶府昭觉寺南路店",
+    "rowNumber": 31,
+    "serialNumber": "30",
+    "district": "昭觉寺—动物园",
+    "primaryCategory": "泛悦MALL/家庭餐厅/茶馆/轻松休息点",
+    "sampleName": "笑傲江湖茶府（昭觉寺南路店）",
+    "sampleType": "服务增强样本",
+    "sampleAttributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "realTags": [
+      "茶馆",
+      "朋友聊天",
+      "棋牌",
+      "轻松休息"
+    ],
+    "positiveKeywords": [
+      "本地茶馆",
+      "休闲",
+      "适合坐坐"
+    ],
+    "negativeKeywords": [
+      "公开点评内容较少"
+    ],
+    "timeTrafficReservationInfo": "地址昭觉寺南路119号附1号，可电话咨询包间与营业时间",
+    "confidence": "中",
+    "seedTarget": "seed_poi_templates.json; seed_traffic_rules.json; seed_scenarios.json",
+    "sourceUrl": "map.baidu.com/place/5b19923546d4e192a8f729fa",
+    "sourceNote": "主报告；证据[32]"
+  },
+  {
+    "id": "sample-31-乐刻运动健身王府井Discovery店",
+    "rowNumber": 32,
+    "serialNumber": "31",
+    "district": "驷马桥—府青路—蓉北",
+    "primaryCategory": "游泳馆/健身中心/体育场馆/球类运动",
+    "sampleName": "乐刻运动健身（王府井Discovery店）",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "主玩法",
+      "运动活力"
+    ],
+    "realTags": [
+      "24小时健身",
+      "社区运动",
+      "夜间消费",
+      "器械训练"
+    ],
+    "positiveKeywords": [
+      "24小时",
+      "智能化",
+      "性价比",
+      "社区化运营"
+    ],
+    "negativeKeywords": [
+      "晚高峰器械紧张",
+      "团课需看排班"
+    ],
+    "timeTrafficReservationInfo": "位于王府井Discovery购物中心2楼",
+    "confidence": "中",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json",
+    "sourceUrl": "huodong.com/venue/detail/eyyab",
+    "sourceNote": "主报告；证据[33]"
+  },
+  {
+    "id": "sample-32-振大优体恒温游泳健身佳兆业珑玺",
+    "rowNumber": 33,
+    "serialNumber": "32",
+    "district": "驷马桥—府青路—蓉北",
+    "primaryCategory": "游泳馆/健身中心/体育场馆/球类运动",
+    "sampleName": "振大优体恒温游泳健身（佳兆业珑玺）",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "主玩法",
+      "运动活力"
+    ],
+    "realTags": [
+      "恒温泳池",
+      "健身",
+      "社区运动",
+      "亲子游泳"
+    ],
+    "positiveKeywords": [
+      "恒温",
+      "泳道标准",
+      "更衣淋浴齐",
+      "适合全年"
+    ],
+    "negativeKeywords": [
+      "18:00-21:00高峰限流",
+      "需自带泳帽"
+    ],
+    "timeTrafficReservationInfo": "常规9:00-22:00；建议周末和晚高峰提前预约",
+    "confidence": "中",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json",
+    "sourceUrl": "huodong.com/venue/detail/eyyKY",
+    "sourceNote": "主报告；证据[34]"
+  },
+  {
+    "id": "sample-33-大鼻子儿童乐园成都王府井Discovery店",
+    "rowNumber": 34,
+    "serialNumber": "33",
+    "district": "驷马桥—府青路—蓉北",
+    "primaryCategory": "儿童乐园/亲子娱乐/家庭休闲",
+    "sampleName": "大鼻子儿童乐园（成都王府井Discovery店）",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "realTags": [
+      "儿童乐园",
+      "亲子娱乐",
+      "商场配套",
+      "周末遛娃"
+    ],
+    "positiveKeywords": [
+      "商场内",
+      "适合低龄儿童",
+      "方便顺带吃饭购物"
+    ],
+    "negativeKeywords": [
+      "公开评论有限",
+      "节假日可能较闹"
+    ],
+    "timeTrafficReservationInfo": "位于成都王府井Discovery F1；适合半天亲子行程",
+    "confidence": "低",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "m.anjuke.com/cd/loupan/532043/fujin-0605",
+    "sourceNote": "主报告；证据[35]"
+  },
+  {
+    "id": "sample-34-王府井Discovery",
+    "rowNumber": 35,
+    "serialNumber": "34",
+    "district": "驷马桥—府青路—蓉北",
+    "primaryCategory": "儿童乐园/亲子娱乐/家庭休闲",
+    "sampleName": "王府井Discovery",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "realTags": [
+      "家庭休闲",
+      "年轻态",
+      "潮流街区",
+      "逛吃逛玩"
+    ],
+    "positiveKeywords": [
+      "Z世代地标",
+      "街区感",
+      "娱乐业态多",
+      "主题活动多"
+    ],
+    "negativeKeywords": [
+      "定位偏年轻",
+      "部分家庭客对品牌匹配度评价分化"
+    ],
+    "timeTrafficReservationInfo": "地址成华区二环路北四段33号；适合下午到晚间逛街+聚会",
+    "confidence": "中",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "tonre.com.cn/newsinfo/562665065686237184.html",
+    "sourceNote": "主报告；证据[36]"
+  },
+  {
+    "id": "sample-35-KS-Party-KKTV王府井Discovery店",
+    "rowNumber": 36,
+    "serialNumber": "35",
+    "district": "驷马桥—府青路—蓉北",
+    "primaryCategory": "综合商场/小吃街/KTV/电玩/棋牌/日常聚会",
+    "sampleName": "K.S-Party K·KTV（王府井Discovery店）",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "主玩法",
+      "社交娱乐"
+    ],
+    "realTags": [
+      "KTV",
+      "朋友聚会",
+      "夜生活",
+      "商场娱乐"
+    ],
+    "positiveKeywords": [
+      "包厢聚会",
+      "位置在商场",
+      "适合下班放松"
+    ],
+    "negativeKeywords": [
+      "热门夜场可能满房",
+      "建议提前团购或预订"
+    ],
+    "timeTrafficReservationInfo": "位于王府井Discovery F4；晚间档更热门",
+    "confidence": "中",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "map.baidu.com/place/c9e6ed749dc559836f47608e",
+    "sourceNote": "主报告；证据[37]"
+  },
+  {
+    "id": "sample-36-肆坊美食街",
+    "rowNumber": 37,
+    "serialNumber": "36",
+    "district": "驷马桥—府青路—蓉北",
+    "primaryCategory": "综合商场/小吃街/KTV/电玩/棋牌/日常聚会",
+    "sampleName": "肆坊美食街",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "主玩法",
+      "社交娱乐"
+    ],
+    "realTags": [
+      "小吃街",
+      "火锅串串",
+      "茶馆",
+      "酒吧",
+      "夜生活"
+    ],
+    "positiveKeywords": [
+      "火锅串串多",
+      "茶馆酒吧齐",
+      "烟火气",
+      "夜生活"
+    ],
+    "negativeKeywords": [
+      "口味偏重",
+      "停车与高峰客流需留意"
+    ],
+    "timeTrafficReservationInfo": "与王府井Discovery片区联动，适合晚餐到夜宵时段采样",
+    "confidence": "中",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "tonre.com.cn/newsinfo/562665065686237184.html",
+    "sourceNote": "主报告；证据[38]"
+  },
+  {
+    "id": "sample-37-瑞幸咖啡钢铁领域店",
+    "rowNumber": 38,
+    "serialNumber": "37",
+    "district": "龙潭寺—产业区",
+    "primaryCategory": "园区轻食/咖啡/商务简餐",
+    "sampleName": "瑞幸咖啡（钢铁领域店）",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "realTags": [
+      "咖啡",
+      "办公楼",
+      "产业园配套",
+      "外带为主"
+    ],
+    "positiveKeywords": [
+      "价格便宜",
+      "上班路上顺手买",
+      "办公楼下方便"
+    ],
+    "negativeKeywords": [
+      "门店偏外带",
+      "驻留感弱"
+    ],
+    "timeTrafficReservationInfo": "地址为龙潭工业园成宏路18号钢铁领域A座一层大堂",
+    "confidence": "中",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "tw.trip.com/restaurant/china/chengdu/detail/restaurant-57248745",
+    "sourceNote": "主报告；证据[40]"
+  },
+  {
+    "id": "sample-38-小高乒乓球馆龙潭寺店",
+    "rowNumber": 39,
+    "serialNumber": "38",
+    "district": "龙潭寺—产业区",
+    "primaryCategory": "健身/羽毛球/运动场馆",
+    "sampleName": "小高乒乓球馆（龙潭寺店）",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "主玩法",
+      "运动活力"
+    ],
+    "realTags": [
+      "乒乓球",
+      "社区运动",
+      "下班锻炼",
+      "约球"
+    ],
+    "positiveKeywords": [
+      "社区近",
+      "打球方便",
+      "本地常用场"
+    ],
+    "negativeKeywords": [
+      "公开详细评论不多",
+      "高峰约场需提前问"
+    ],
+    "timeTrafficReservationInfo": "位于龙港路36号3栋4楼；适合工作日晚间采样",
+    "confidence": "高",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json",
+    "sourceUrl": "amap.com/place/B0FFHO7C0U",
+    "sourceNote": "主报告；证据[41]"
+  },
+  {
+    "id": "sample-39-羽动力羽毛球馆",
+    "rowNumber": 40,
+    "serialNumber": "39",
+    "district": "龙潭寺—产业区",
+    "primaryCategory": "健身/羽毛球/运动场馆",
+    "sampleName": "羽动力·羽毛球馆",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "主玩法",
+      "运动活力"
+    ],
+    "realTags": [
+      "羽毛球",
+      "下班运动",
+      "团体约场",
+      "室内场馆"
+    ],
+    "positiveKeywords": [
+      "层高好",
+      "防眩灯",
+      "木地板+地胶",
+      "更衣室"
+    ],
+    "negativeKeywords": [
+      "空调另收费",
+      "淋浴另收费"
+    ],
+    "timeTrafficReservationInfo": "建议提前约场；适合下班后与周末白天采样",
+    "confidence": "中",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json",
+    "sourceUrl": "mumingerlai.net/venue/badminton/cheng-du/0199e37c9a457fcd925e412629be30ff.html",
+    "sourceNote": "主报告；证据[42]"
+  },
+  {
+    "id": "sample-40-天月茶生活",
+    "rowNumber": 41,
+    "serialNumber": "40",
+    "district": "龙潭寺—产业区",
+    "primaryCategory": "按摩足疗/茶馆/下班后放松/社区服务",
+    "sampleName": "天月茶生活",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "realTags": [
+      "茶馆",
+      "下班放松",
+      "棋牌",
+      "社区社交"
+    ],
+    "positiveKeywords": [
+      "清幽",
+      "茶+棋牌",
+      "适合朋友聚会",
+      "商务轻社交"
+    ],
+    "negativeKeywords": [
+      "高峰停车紧张",
+      "收费需到店确认"
+    ],
+    "timeTrafficReservationInfo": "位于华翰路86号；地铁8号线龙潭立交站步行约12分钟",
+    "confidence": "中",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json; seed_scenarios.json",
+    "sourceUrl": "huodong.com/venue/detail/ey8LQ",
+    "sourceNote": "主报告；证据[43]"
+  },
+  {
+    "id": "sample-41-麻小川棋牌屋龙潭店",
+    "rowNumber": 42,
+    "serialNumber": "41",
+    "district": "龙潭寺—产业区",
+    "primaryCategory": "按摩足疗/茶馆/下班后放松/社区服务",
+    "sampleName": "麻小川棋牌屋（龙潭店）",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "realTags": [
+      "棋牌室",
+      "茶艺",
+      "朋友局",
+      "商务洽谈",
+      "下班放松"
+    ],
+    "positiveKeywords": [
+      "新中式",
+      "独立茶室",
+      "环境清幽",
+      "社区放松"
+    ],
+    "negativeKeywords": [
+      "公开点评不多",
+      "需要现场确认包间和价格"
+    ],
+    "timeTrafficReservationInfo": "位于富润生活广场F6；适合晚间和周末组局",
+    "confidence": "中",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json; seed_scenarios.json",
+    "sourceUrl": "huodong.com/venue/detail/eyGYx",
+    "sourceNote": "主报告；证据[44]"
+  },
+  {
+    "id": "sample-42-凯德广场魅力城",
+    "rowNumber": 43,
+    "serialNumber": "42",
+    "district": "东客站—保和",
+    "primaryCategory": "凯德/商场餐饮/电影院/超市型消费",
+    "sampleName": "凯德广场·魅力城",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "realTags": [
+      "商场",
+      "东站配套",
+      "家庭消费",
+      "社区商业"
+    ],
+    "positiveKeywords": [
+      "一站式",
+      "离东站近",
+      "餐饮休闲齐",
+      "家庭需求强"
+    ],
+    "negativeKeywords": [
+      "周末人多",
+      "与东站高峰叠加时停车拥堵"
+    ],
+    "timeTrafficReservationInfo": "地址万科路1/9号附近；靠近东三环和东客站，适合转车间隙消费",
+    "confidence": "高",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "capitaland.com/cn/zh/shop/malls-listing/capitamallmeilicheng.html",
+    "sourceNote": "主报告；证据[45]"
+  },
+  {
+    "id": "sample-43-卢米埃影城凯德广场魅力城店",
+    "rowNumber": 44,
+    "serialNumber": "43",
+    "district": "东客站—保和",
+    "primaryCategory": "凯德/商场餐饮/电影院/超市型消费",
+    "sampleName": "卢米埃影城（凯德广场魅力城店）",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "realTags": [
+      "电影院",
+      "东站周边娱乐",
+      "商场配套",
+      "雨天备选"
+    ],
+    "positiveKeywords": [
+      "激光厅",
+      "商场内方便",
+      "可线上选座"
+    ],
+    "negativeKeywords": [
+      "热门档期排片满",
+      "节假日上座率高"
+    ],
+    "timeTrafficReservationInfo": "位于万科路9号凯德广场魅力城4层；可先线上购票",
+    "confidence": "高",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "amap.com/place/B0FFF36MUI",
+    "sourceNote": "主报告；证据[46]"
+  },
+  {
+    "id": "sample-44-成都东站24小时智能寄存柜",
+    "rowNumber": 45,
+    "serialNumber": "44",
+    "district": "东客站—保和",
+    "primaryCategory": "寄存/酒店休息/打车点/交通服务",
+    "sampleName": "成都东站24小时智能寄存柜",
+    "sampleType": "服务增强样本",
+    "sampleAttributes": [
+      "履约",
+      "交通",
+      "休息服务"
+    ],
+    "realTags": [
+      "行李寄存",
+      "24小时",
+      "东站刚需",
+      "换乘服务"
+    ],
+    "positiveKeywords": [
+      "24小时",
+      "东广场",
+      "到达层可达",
+      "换乘友好"
+    ],
+    "negativeKeywords": [
+      "高峰可能满柜",
+      "需找空柜"
+    ],
+    "timeTrafficReservationInfo": "东客站负一层落客通道设置智能寄存柜，可从地铁出口或高铁到达层往东广场方向寻找",
+    "confidence": "高",
+    "seedTarget": "seed_poi_templates.json; seed_traffic_rules.json; seed_scenarios.json",
+    "sourceUrl": "sichuan.scol.com.cn/ggxw/202507/83093344.html",
+    "sourceNote": "主报告；证据[47]"
+  },
+  {
+    "id": "sample-45-答案Answer设计师高空观景酒店成都东站凯德广场店",
+    "rowNumber": 46,
+    "serialNumber": "45",
+    "district": "东客站—保和",
+    "primaryCategory": "寄存/酒店休息/打车点/交通服务",
+    "sampleName": "答案｜Answer设计师高空观景酒店（成都东站凯德广场店）",
+    "sampleType": "服务增强样本",
+    "sampleAttributes": [
+      "履约",
+      "交通",
+      "休息服务"
+    ],
+    "realTags": [
+      "酒店休息",
+      "东站过渡住宿",
+      "高空观景",
+      "商旅"
+    ],
+    "positiveKeywords": [
+      "离东站近",
+      "夜景好",
+      "前台服务好",
+      "楼下吃饭方便"
+    ],
+    "negativeKeywords": [
+      "多酒店共用电梯",
+      "部分房型体验有差异"
+    ],
+    "timeTrafficReservationInfo": "成华区万科路19号1幢附50号；适合晚到早走或中转短住",
+    "confidence": "中",
+    "seedTarget": "seed_poi_templates.json; seed_traffic_rules.json; seed_scenarios.json",
+    "sourceUrl": "m.ctrip.com/html5/hotel/hoteldetail/108963429.html",
+    "sourceNote": "主报告；证据[48]"
+  },
+  {
+    "id": "sample-46-悠游堂魅力凯德广场店",
+    "rowNumber": 47,
+    "serialNumber": "46",
+    "district": "东客站—保和",
+    "primaryCategory": "社区餐厅/咖啡/儿童娱乐/健身运动",
+    "sampleName": "悠游堂（魅力凯德广场店）",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "realTags": [
+      "儿童娱乐",
+      "商场亲子",
+      "社区遛娃",
+      "室内乐园"
+    ],
+    "positiveKeywords": [
+      "商场三楼",
+      "带娃方便",
+      "与餐饮联动强"
+    ],
+    "negativeKeywords": [
+      "公开评论较少",
+      "节假日可能较挤"
+    ],
+    "timeTrafficReservationInfo": "地址万科路9号凯德广场3层；适合短时带娃放电",
+    "confidence": "低",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "dianping.com/shop/11555069/photos/album",
+    "sourceNote": "主报告；证据[49]"
+  },
+  {
+    "id": "sample-47-乡村基凯德广场店",
+    "rowNumber": 48,
+    "serialNumber": "47",
+    "district": "东客站—保和",
+    "primaryCategory": "社区餐厅/咖啡/儿童娱乐/健身运动",
+    "sampleName": "乡村基（凯德广场店）",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "主玩法",
+      "亲子家庭"
+    ],
+    "realTags": [
+      "社区餐厅",
+      "快餐",
+      "东站刚需",
+      "亲子餐厅标签"
+    ],
+    "positiveKeywords": [
+      "7:30开门",
+      "价格友好",
+      "自助选菜",
+      "米饭续加"
+    ],
+    "negativeKeywords": [
+      "高峰排队",
+      "典型快餐环境不强社交"
+    ],
+    "timeTrafficReservationInfo": "位于万科路9号凯德广场B1层；营业约7:30-21:30；适合赶车前后快速解决一餐",
+    "confidence": "中",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json; seed_scenarios.json",
+    "sourceUrl": "baike.baidu.hk/item/%E9%84%89%E6%9D%91%E5%9F%BA%EF%BC%88%E5%87%B1%E5%BE%B7%E5%BB%A3%E5%A0%B4%E5%BA%97%EF%BC%89/14257169",
+    "sourceNote": "主报告；证据[50]"
+  },
+  {
+    "id": "sample-48-浪美术馆",
+    "rowNumber": 49,
+    "serialNumber": "48",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "展览/文化艺术/工业风打卡",
+    "sampleName": "浪美术馆",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "主玩法",
+      "亲子家庭",
+      "补充",
+      "替换候选"
+    ],
+    "realTags": [
+      "艺术馆",
+      "室内",
+      "适合情侣",
+      "亲子"
+    ],
+    "positiveKeywords": [
+      "预约方便",
+      "适合停车",
+      "亲子友好",
+      "沉浸感",
+      "艺术盛宴"
+    ],
+    "negativeKeywords": [
+      "体验时间较短",
+      "性价比低"
+    ],
+    "timeTrafficReservationInfo": "营业时间11:00-18:00，可当日预订门票、停车方便",
+    "confidence": "待二次核验",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "sample-49-东郊记忆成都国际时尚产业园",
+    "rowNumber": 50,
+    "serialNumber": "49",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "展览/文化艺术/工业风打卡",
+    "sampleName": "东郊记忆·成都国际时尚产业园",
+    "sampleType": "人工补充样本",
+    "sampleAttributes": [
+      "片区",
+      "商圈",
+      "路线容器",
+      "补充",
+      "替换候选"
+    ],
+    "realTags": [
+      "工业风",
+      "适合拍照",
+      "潮流",
+      "适合情侣",
+      "餐饮店铺多",
+      "潮流店铺多",
+      "文创店铺多",
+      "室外"
+    ],
+    "positiveKeywords": [
+      "特色工业风",
+      "园区很大",
+      "潮流前线",
+      "交通方便",
+      "宠物友好",
+      "艺术氛围浓厚"
+    ],
+    "negativeKeywords": [
+      "游客多",
+      "过于商业化",
+      "停车费贵",
+      "节假日排队久"
+    ],
+    "timeTrafficReservationInfo": "无需门票、有停车场、近地铁口",
+    "confidence": "待二次核验",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "sample-50-东区超现场演艺空间",
+    "rowNumber": 51,
+    "serialNumber": "50",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "展览/文化艺术/工业风打卡",
+    "sampleName": "东区超现场演艺空间",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "主玩法",
+      "社交娱乐",
+      "补充",
+      "替换候选"
+    ],
+    "realTags": [
+      "工业风场馆",
+      "音乐演出",
+      "电竞赛事",
+      "室内"
+    ],
+    "positiveKeywords": [
+      "环境很好",
+      "音响效果好",
+      "体验很棒",
+      "交通便利",
+      "人气旺"
+    ],
+    "negativeKeywords": [
+      "现场管理混乱",
+      "座位不舒服"
+    ],
+    "timeTrafficReservationInfo": "提需前购票，需提前了解演出时间、交通方便",
+    "confidence": "待二次核验",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "sample-51-梦田音乐Livehouse",
+    "rowNumber": 52,
+    "serialNumber": "51",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "Livehouse/酒吧/演出赛事",
+    "sampleName": "梦田音乐Livehouse",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "主玩法",
+      "社交娱乐",
+      "补充",
+      "替换候选"
+    ],
+    "realTags": [
+      "酒吧",
+      "朋友聚会",
+      "室内"
+    ],
+    "positiveKeywords": [
+      "环境好",
+      "氛围很好",
+      "服务热情",
+      "性价比高",
+      "有现场表演"
+    ],
+    "negativeKeywords": [
+      "音响差",
+      "小吃味道一般",
+      "烟味重"
+    ],
+    "timeTrafficReservationInfo": "营业时间20:00-次日4:00，交通便利",
+    "confidence": "待二次核验",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "sample-52-董小姐和马丁咖啡馆",
+    "rowNumber": 53,
+    "serialNumber": "52",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "咖啡/创意市集/DIY/文创店",
+    "sampleName": "董小姐和马丁咖啡馆",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "承接节点",
+      "餐饮休息",
+      "补充",
+      "替换候选"
+    ],
+    "realTags": [
+      "咖啡馆",
+      "朋友聚会",
+      "放松",
+      "庭院茶铺",
+      "室外",
+      "适合拍照",
+      "慢节奏"
+    ],
+    "positiveKeywords": [
+      "位置好",
+      "绿树环绕环境舒适",
+      "氛围感强",
+      "饮品与甜点味道好"
+    ],
+    "negativeKeywords": [
+      "节假日人多"
+    ],
+    "timeTrafficReservationInfo": "营业时间10:00-20:00，无停车位",
+    "confidence": "待二次核验",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json; seed_scenarios.json",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "sample-53-春日美食集市",
+    "rowNumber": 54,
+    "serialNumber": "53",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "咖啡/创意市集/DIY/文创店",
+    "sampleName": "春日美食集市",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "主玩法",
+      "亲子家庭",
+      "补充",
+      "替换候选"
+    ],
+    "realTags": [
+      "集市",
+      "闲逛",
+      "户外",
+      "亲子",
+      "休闲",
+      "情侣约会",
+      "宠物友好"
+    ],
+    "positiveKeywords": [
+      "热闹",
+      "有趣",
+      "氛围好"
+    ],
+    "negativeKeywords": [
+      "停车不方便"
+    ],
+    "timeTrafficReservationInfo": "3月23日-3月29日， 11:00-21:00",
+    "confidence": "待二次核验",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "sample-54-建设路小吃街",
+    "rowNumber": 55,
+    "serialNumber": "54",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "小吃/火锅串串/烧烤/甜品",
+    "sampleName": "建设路小吃街",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "片区",
+      "商圈",
+      "路线容器",
+      "补充",
+      "替换候选"
+    ],
+    "realTags": [
+      "美食",
+      "户外场所",
+      "烟火气"
+    ],
+    "positiveKeywords": [
+      "热闹",
+      "美味",
+      "物美价廉"
+    ],
+    "negativeKeywords": [
+      "节假日人多",
+      "交通不便",
+      "节假日拥挤"
+    ],
+    "timeTrafficReservationInfo": "无需预约",
+    "confidence": "待二次核验",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "sample-55-蜀大侠火锅",
+    "rowNumber": 56,
+    "serialNumber": "55",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "小吃/火锅串串/烧烤/甜品",
+    "sampleName": "蜀大侠火锅",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "承接节点",
+      "餐饮休息",
+      "补充",
+      "替换候选"
+    ],
+    "realTags": [
+      "美食",
+      "饮食",
+      "聚餐"
+    ],
+    "positiveKeywords": [
+      "食材新鲜",
+      "装修精美",
+      "味道好"
+    ],
+    "negativeKeywords": [
+      "上菜速度慢",
+      "收费贵"
+    ],
+    "timeTrafficReservationInfo": "营业时间10:00-2:00，可停车",
+    "confidence": "待二次核验",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json; seed_scenarios.json",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "sample-56-TF密室逃脱",
+    "rowNumber": 57,
+    "serialNumber": "56",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "KTV/密室/桌游/电竞/电玩",
+    "sampleName": "TF密室逃脱",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "主玩法",
+      "社交娱乐",
+      "补充",
+      "替换候选"
+    ],
+    "realTags": [
+      "室内",
+      "朋友聚会",
+      "娱乐",
+      "沉浸互动剧",
+      "微恐"
+    ],
+    "positiveKeywords": [
+      "代入感强",
+      "刺激好玩",
+      "服务热情"
+    ],
+    "negativeKeywords": [
+      "关卡难",
+      "性价比低"
+    ],
+    "timeTrafficReservationInfo": "营业时间10:00-23:00、交通方便",
+    "confidence": "待二次核验",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "sample-57-无忧桌游吧",
+    "rowNumber": 58,
+    "serialNumber": "57",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "KTV/密室/桌游/电竞/电玩",
+    "sampleName": "无忧桌游吧",
+    "sampleType": "强POI样本",
+    "sampleAttributes": [
+      "主玩法",
+      "社交娱乐",
+      "补充",
+      "替换候选"
+    ],
+    "realTags": [
+      "室内",
+      "娱乐",
+      "朋友聚会",
+      "休闲"
+    ],
+    "positiveKeywords": [
+      "氛围好",
+      "服务热情",
+      "游戏品种多",
+      "店铺干净"
+    ],
+    "negativeKeywords": [
+      "无"
+    ],
+    "timeTrafficReservationInfo": "营业时间12:00-24:00，需提前预约，付费停车，交通方便",
+    "confidence": "待二次核验",
+    "seedTarget": "seed_poi_templates.json; seed_review_rules.json",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "sample-58-印象城商场",
+    "rowNumber": 59,
+    "serialNumber": "58",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "商场/电影院/综合体餐饮",
+    "sampleName": "印象城（商场）",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "片区",
+      "商圈",
+      "路线容器",
+      "补充",
+      "替换候选"
+    ],
+    "realTags": [
+      "室内",
+      "生活",
+      "购物",
+      "娱乐",
+      "餐饮"
+    ],
+    "positiveKeywords": [
+      "商品丰富",
+      "人气旺"
+    ],
+    "negativeKeywords": [
+      "无"
+    ],
+    "timeTrafficReservationInfo": "10:00-22:00、可停车、交通方便",
+    "confidence": "待二次核验",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "sample-59-万象城商场",
+    "rowNumber": 60,
+    "serialNumber": "59",
+    "district": "万象城—双庆路",
+    "primaryCategory": "商场餐饮/高品质餐厅/甜品咖啡",
+    "sampleName": "万象城（商场）",
+    "sampleType": "场景样本",
+    "sampleAttributes": [
+      "片区",
+      "商圈",
+      "路线容器",
+      "补充",
+      "替换候选"
+    ],
+    "realTags": [
+      "生活",
+      "购物",
+      "娱乐",
+      "餐饮",
+      "高端",
+      "亲子",
+      "宠物友好"
+    ],
+    "positiveKeywords": [
+      "商品丰富",
+      "人气旺",
+      "活动多",
+      "热闹"
+    ],
+    "negativeKeywords": [
+      "无"
+    ],
+    "timeTrafficReservationInfo": "10:00-22:00、可停车、交通方便",
+    "confidence": "待二次核验",
+    "seedTarget": "seed_districts.json; seed_scenarios.json; seed_review_rules.json; seed_poi_templates.json",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  }
+]

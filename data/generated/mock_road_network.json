@@ -1,0 +1,316 @@
+[
+  {
+    "id": "road-asteria-ring",
+    "name": "Asteria Ring",
+    "chineseName": "星港环线",
+    "type": "ring",
+    "fromDistrict": "北环区",
+    "toDistrict": "铸光区",
+    "pathPoints": [
+      {
+        "x": 360,
+        "y": 200
+      },
+      {
+        "x": 680,
+        "y": 200
+      },
+      {
+        "x": 1000,
+        "y": 200
+      },
+      {
+        "x": 1120,
+        "y": 320
+      },
+      {
+        "x": 1120,
+        "y": 500
+      },
+      {
+        "x": 840,
+        "y": 500
+      },
+      {
+        "x": 520,
+        "y": 660
+      },
+      {
+        "x": 340,
+        "y": 520
+      },
+      {
+        "x": 340,
+        "y": 400
+      },
+      {
+        "x": 360,
+        "y": 200
+      }
+    ],
+    "congestionBase": "medium",
+    "peakMultiplier": 1.35,
+    "notes": "城市主要环向骨架，连接北部生活、商业核心、门户、产业和文创片区。"
+  },
+  {
+    "id": "road-meridian-way",
+    "name": "Meridian Way",
+    "chineseName": "子午大道",
+    "type": "arterial",
+    "fromDistrict": "铸光区",
+    "toDistrict": "东门枢纽",
+    "pathPoints": [
+      {
+        "x": 340,
+        "y": 430
+      },
+      {
+        "x": 580,
+        "y": 430
+      },
+      {
+        "x": 840,
+        "y": 430
+      },
+      {
+        "x": 1040,
+        "y": 430
+      },
+      {
+        "x": 1120,
+        "y": 510
+      }
+    ],
+    "congestionBase": "medium",
+    "peakMultiplier": 1.28,
+    "notes": "东西向主轴，串联文创、青年娱乐、商业核心和门户。"
+  },
+  {
+    "id": "road-harbor-link",
+    "name": "Harbor Link",
+    "chineseName": "港湾联络线",
+    "type": "collector",
+    "fromDistrict": "绿港区",
+    "toDistrict": "环屿商圈",
+    "pathPoints": [
+      {
+        "x": 1000,
+        "y": 200
+      },
+      {
+        "x": 680,
+        "y": 200
+      },
+      {
+        "x": 600,
+        "y": 280
+      },
+      {
+        "x": 740,
+        "y": 420
+      },
+      {
+        "x": 840,
+        "y": 420
+      }
+    ],
+    "congestionBase": "medium",
+    "peakMultiplier": 1.22,
+    "notes": "生态外圈与家庭生活区进入商业核心的南北联络。"
+  },
+  {
+    "id": "road-forge-connector",
+    "name": "Forge Connector",
+    "chineseName": "创研联络线",
+    "type": "connector",
+    "fromDistrict": "创研区",
+    "toDistrict": "环屿商圈",
+    "pathPoints": [
+      {
+        "x": 360,
+        "y": 640
+      },
+      {
+        "x": 340,
+        "y": 520
+      },
+      {
+        "x": 340,
+        "y": 400
+      },
+      {
+        "x": 840,
+        "y": 420
+      }
+    ],
+    "congestionBase": "low",
+    "peakMultiplier": 1.18,
+    "notes": "产业园、文创区与商业核心之间的工作日通勤和下班后连接。"
+  },
+  {
+    "id": "road-halo-walk-loop",
+    "name": "Halo Walk Loop",
+    "chineseName": "环屿慢行环",
+    "type": "pedestrian",
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "环屿商圈",
+    "pathPoints": [
+      {
+        "x": 760,
+        "y": 360
+      },
+      {
+        "x": 920,
+        "y": 360
+      },
+      {
+        "x": 940,
+        "y": 480
+      },
+      {
+        "x": 760,
+        "y": 480
+      },
+      {
+        "x": 760,
+        "y": 360
+      }
+    ],
+    "congestionBase": "high",
+    "peakMultiplier": 1.5,
+    "notes": "商业核心内部慢行环，雨天可作为室内外过渡路径。"
+  },
+  {
+    "id": "road-east-gate-access",
+    "name": "East Gate Access",
+    "chineseName": "东门接驳道",
+    "type": "connector",
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "环屿商圈",
+    "pathPoints": [
+      {
+        "x": 1120,
+        "y": 500
+      },
+      {
+        "x": 1040,
+        "y": 420
+      },
+      {
+        "x": 840,
+        "y": 420
+      }
+    ],
+    "congestionBase": "high",
+    "peakMultiplier": 1.55,
+    "notes": "门户到商业核心和主环路的接驳线，节假日车流波动大。"
+  },
+  {
+    "id": "road-lantern-street",
+    "name": "Lantern Street",
+    "chineseName": "灯巷街",
+    "type": "collector",
+    "fromDistrict": "霓巷区",
+    "toDistrict": "铸光区",
+    "pathPoints": [
+      {
+        "x": 580,
+        "y": 440
+      },
+      {
+        "x": 460,
+        "y": 440
+      },
+      {
+        "x": 340,
+        "y": 440
+      }
+    ],
+    "congestionBase": "medium",
+    "peakMultiplier": 1.3,
+    "notes": "夜食街区与文创片区之间的步行友好生活街。"
+  },
+  {
+    "id": "road-north-loop-corridor",
+    "name": "North Loop Corridor",
+    "chineseName": "北环生活廊",
+    "type": "collector",
+    "fromDistrict": "北环区",
+    "toDistrict": "静北区",
+    "pathPoints": [
+      {
+        "x": 360,
+        "y": 240
+      },
+      {
+        "x": 520,
+        "y": 240
+      },
+      {
+        "x": 680,
+        "y": 240
+      }
+    ],
+    "congestionBase": "low",
+    "peakMultiplier": 1.18,
+    "notes": "北部社区生活和家庭出行走廊。"
+  },
+  {
+    "id": "road-greenway-loop",
+    "name": "Greenway Loop",
+    "chineseName": "绿港慢行环",
+    "type": "pedestrian",
+    "fromDistrict": "绿港区",
+    "toDistrict": "绿港区",
+    "pathPoints": [
+      {
+        "x": 900,
+        "y": 160
+      },
+      {
+        "x": 1080,
+        "y": 160
+      },
+      {
+        "x": 1080,
+        "y": 280
+      },
+      {
+        "x": 900,
+        "y": 280
+      },
+      {
+        "x": 900,
+        "y": 160
+      }
+    ],
+    "congestionBase": "low",
+    "peakMultiplier": 1.1,
+    "notes": "生态外圈骑行与慢行路径，雨天体验下降。"
+  },
+  {
+    "id": "road-aurora-avenue",
+    "name": "Aurora Avenue",
+    "chineseName": "曦光大道",
+    "type": "arterial",
+    "fromDistrict": "北环区",
+    "toDistrict": "环屿商圈",
+    "pathPoints": [
+      {
+        "x": 360,
+        "y": 200
+      },
+      {
+        "x": 520,
+        "y": 360
+      },
+      {
+        "x": 840,
+        "y": 420
+      }
+    ],
+    "congestionBase": "medium",
+    "peakMultiplier": 1.25,
+    "notes": "北部生活区进入商业核心的放射走廊。"
+  }
+]

@@ -1,0 +1,3778 @@
+[
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "铸光区",
+    "mode": "metro",
+    "estimatedMinutes": 15,
+    "reliability": "low",
+    "notes": "同区不建议专门进站，步行或短接驳更自然。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "铸光区",
+    "mode": "taxi",
+    "estimatedMinutes": 8,
+    "reliability": "high",
+    "notes": "同区短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "铸光区",
+    "mode": "walking",
+    "estimatedMinutes": 10,
+    "reliability": "high",
+    "notes": "同区短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "铸光区",
+    "mode": "mixed",
+    "estimatedMinutes": 11,
+    "reliability": "high",
+    "notes": "同区短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "霓巷区",
+    "mode": "metro",
+    "estimatedMinutes": 20,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_neon_lane_metro"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "霓巷区",
+    "mode": "taxi",
+    "estimatedMinutes": 12,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_neon_lane_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "霓巷区",
+    "mode": "walking",
+    "estimatedMinutes": 20,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_neon_lane_walking"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "霓巷区",
+    "mode": "mixed",
+    "estimatedMinutes": 20,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_neon_lane_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "环屿商圈",
+    "mode": "metro",
+    "estimatedMinutes": 16,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_halo_district_metro"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "环屿商圈",
+    "mode": "taxi",
+    "estimatedMinutes": 20,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_halo_district_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "环屿商圈",
+    "mode": "walking",
+    "estimatedMinutes": 30,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_halo_district_walking"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "环屿商圈",
+    "mode": "mixed",
+    "estimatedMinutes": 24,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_halo_district_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "绿港区",
+    "mode": "metro",
+    "estimatedMinutes": 38,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_green_harbor_metro"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "绿港区",
+    "mode": "taxi",
+    "estimatedMinutes": 52,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_green_harbor_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "绿港区",
+    "mode": "walking",
+    "estimatedMinutes": 113,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_green_harbor_walking"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "绿港区",
+    "mode": "mixed",
+    "estimatedMinutes": 45,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_green_harbor_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "静北区",
+    "mode": "metro",
+    "estimatedMinutes": 22,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_quiet_north_metro"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "静北区",
+    "mode": "taxi",
+    "estimatedMinutes": 30,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_quiet_north_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "静北区",
+    "mode": "walking",
+    "estimatedMinutes": 65,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_quiet_north_walking"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "静北区",
+    "mode": "mixed",
+    "estimatedMinutes": 26,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_quiet_north_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "北环区",
+    "mode": "metro",
+    "estimatedMinutes": 24,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_north_loop_metro"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "北环区",
+    "mode": "taxi",
+    "estimatedMinutes": 19,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_north_loop_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "北环区",
+    "mode": "walking",
+    "estimatedMinutes": 19,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_north_loop_walking"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "北环区",
+    "mode": "mixed",
+    "estimatedMinutes": 22,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_north_loop_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "创研区",
+    "mode": "metro",
+    "estimatedMinutes": 16,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_forge_park_metro"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "创研区",
+    "mode": "taxi",
+    "estimatedMinutes": 20,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_forge_park_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "创研区",
+    "mode": "walking",
+    "estimatedMinutes": 29,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_forge_park_walking"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "创研区",
+    "mode": "mixed",
+    "estimatedMinutes": 15,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_forge_park_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "东门枢纽",
+    "mode": "metro",
+    "estimatedMinutes": 43,
+    "reliability": "high",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_east_gate_hub_metro"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "东门枢纽",
+    "mode": "taxi",
+    "estimatedMinutes": 60,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_east_gate_hub_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "东门枢纽",
+    "mode": "walking",
+    "estimatedMinutes": 129,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_east_gate_hub_walking"
+    ]
+  },
+  {
+    "fromDistrict": "铸光区",
+    "toDistrict": "东门枢纽",
+    "mode": "mixed",
+    "estimatedMinutes": 52,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_foundry_quarter_east_gate_hub_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "铸光区",
+    "mode": "metro",
+    "estimatedMinutes": 19,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_foundry_quarter_metro"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "铸光区",
+    "mode": "taxi",
+    "estimatedMinutes": 21,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_foundry_quarter_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "铸光区",
+    "mode": "walking",
+    "estimatedMinutes": 33,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_foundry_quarter_walking"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "铸光区",
+    "mode": "mixed",
+    "estimatedMinutes": 22,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_foundry_quarter_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "霓巷区",
+    "mode": "metro",
+    "estimatedMinutes": 12,
+    "reliability": "low",
+    "notes": "同区不建议专门进站，步行或短接驳更自然。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "霓巷区",
+    "mode": "taxi",
+    "estimatedMinutes": 7,
+    "reliability": "high",
+    "notes": "同区短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "霓巷区",
+    "mode": "walking",
+    "estimatedMinutes": 13,
+    "reliability": "high",
+    "notes": "同区短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "霓巷区",
+    "mode": "mixed",
+    "estimatedMinutes": 13,
+    "reliability": "high",
+    "notes": "同区短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "环屿商圈",
+    "mode": "metro",
+    "estimatedMinutes": 14,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_neon_lane_halo_district_metro"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "环屿商圈",
+    "mode": "taxi",
+    "estimatedMinutes": 18,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_neon_lane_halo_district_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "环屿商圈",
+    "mode": "walking",
+    "estimatedMinutes": 21,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_neon_lane_halo_district_walking"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "环屿商圈",
+    "mode": "mixed",
+    "estimatedMinutes": 20,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_neon_lane_halo_district_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "绿港区",
+    "mode": "metro",
+    "estimatedMinutes": 25,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_neon_lane_green_harbor_metro"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "绿港区",
+    "mode": "taxi",
+    "estimatedMinutes": 35,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_neon_lane_green_harbor_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "绿港区",
+    "mode": "walking",
+    "estimatedMinutes": 76,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_neon_lane_green_harbor_walking"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "绿港区",
+    "mode": "mixed",
+    "estimatedMinutes": 30,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_neon_lane_green_harbor_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "静北区",
+    "mode": "metro",
+    "estimatedMinutes": 12,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_quiet_north_metro"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "静北区",
+    "mode": "taxi",
+    "estimatedMinutes": 17,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_quiet_north_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "静北区",
+    "mode": "walking",
+    "estimatedMinutes": 37,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_quiet_north_walking"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "静北区",
+    "mode": "mixed",
+    "estimatedMinutes": 15,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_quiet_north_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "北环区",
+    "mode": "metro",
+    "estimatedMinutes": 24,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_north_loop_metro"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "北环区",
+    "mode": "taxi",
+    "estimatedMinutes": 15,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_north_loop_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "北环区",
+    "mode": "walking",
+    "estimatedMinutes": 28,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_north_loop_walking"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "北环区",
+    "mode": "mixed",
+    "estimatedMinutes": 13,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_north_loop_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "创研区",
+    "mode": "metro",
+    "estimatedMinutes": 18,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_forge_park_metro"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "创研区",
+    "mode": "taxi",
+    "estimatedMinutes": 25,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_forge_park_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "创研区",
+    "mode": "walking",
+    "estimatedMinutes": 54,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_forge_park_walking"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "创研区",
+    "mode": "mixed",
+    "estimatedMinutes": 22,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_forge_park_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "东门枢纽",
+    "mode": "metro",
+    "estimatedMinutes": 30,
+    "reliability": "high",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_east_gate_hub_metro"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "东门枢纽",
+    "mode": "taxi",
+    "estimatedMinutes": 41,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_east_gate_hub_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "东门枢纽",
+    "mode": "walking",
+    "estimatedMinutes": 90,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_east_gate_hub_walking"
+    ]
+  },
+  {
+    "fromDistrict": "霓巷区",
+    "toDistrict": "东门枢纽",
+    "mode": "mixed",
+    "estimatedMinutes": 36,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_neon_lane_east_gate_hub_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "铸光区",
+    "mode": "metro",
+    "estimatedMinutes": 24,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_foundry_quarter_metro"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "铸光区",
+    "mode": "taxi",
+    "estimatedMinutes": 14,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_foundry_quarter_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "铸光区",
+    "mode": "walking",
+    "estimatedMinutes": 29,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_foundry_quarter_walking"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "铸光区",
+    "mode": "mixed",
+    "estimatedMinutes": 20,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_foundry_quarter_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "霓巷区",
+    "mode": "metro",
+    "estimatedMinutes": 24,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_neon_lane_metro"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "霓巷区",
+    "mode": "taxi",
+    "estimatedMinutes": 10,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_neon_lane_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "霓巷区",
+    "mode": "walking",
+    "estimatedMinutes": 24,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_neon_lane_walking"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "霓巷区",
+    "mode": "mixed",
+    "estimatedMinutes": 23,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_neon_lane_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "环屿商圈",
+    "mode": "metro",
+    "estimatedMinutes": 14,
+    "reliability": "low",
+    "notes": "同区不建议专门进站，步行或短接驳更自然。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "环屿商圈",
+    "mode": "taxi",
+    "estimatedMinutes": 9,
+    "reliability": "high",
+    "notes": "同区短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "环屿商圈",
+    "mode": "walking",
+    "estimatedMinutes": 11,
+    "reliability": "high",
+    "notes": "同区短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "环屿商圈",
+    "mode": "mixed",
+    "estimatedMinutes": 10,
+    "reliability": "high",
+    "notes": "同区短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "绿港区",
+    "mode": "metro",
+    "estimatedMinutes": 17,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_halo_district_green_harbor_metro"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "绿港区",
+    "mode": "taxi",
+    "estimatedMinutes": 12,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_halo_district_green_harbor_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "绿港区",
+    "mode": "walking",
+    "estimatedMinutes": 34,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_halo_district_green_harbor_walking"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "绿港区",
+    "mode": "mixed",
+    "estimatedMinutes": 14,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_halo_district_green_harbor_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "静北区",
+    "mode": "metro",
+    "estimatedMinutes": 15,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_quiet_north_metro"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "静北区",
+    "mode": "taxi",
+    "estimatedMinutes": 14,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_quiet_north_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "静北区",
+    "mode": "walking",
+    "estimatedMinutes": 28,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_quiet_north_walking"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "静北区",
+    "mode": "mixed",
+    "estimatedMinutes": 15,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_quiet_north_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "北环区",
+    "mode": "metro",
+    "estimatedMinutes": 29,
+    "reliability": "high",
+    "notes": "跨区优先轨道或混合出行。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_north_loop_metro"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "北环区",
+    "mode": "taxi",
+    "estimatedMinutes": 41,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_north_loop_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "北环区",
+    "mode": "walking",
+    "estimatedMinutes": 88,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_north_loop_walking"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "北环区",
+    "mode": "mixed",
+    "estimatedMinutes": 35,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_north_loop_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "创研区",
+    "mode": "metro",
+    "estimatedMinutes": 17,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_forge_park_metro"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "创研区",
+    "mode": "taxi",
+    "estimatedMinutes": 19,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_forge_park_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "创研区",
+    "mode": "walking",
+    "estimatedMinutes": 19,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_forge_park_walking"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "创研区",
+    "mode": "mixed",
+    "estimatedMinutes": 16,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_forge_park_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "东门枢纽",
+    "mode": "metro",
+    "estimatedMinutes": 18,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_east_gate_hub_metro"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "东门枢纽",
+    "mode": "taxi",
+    "estimatedMinutes": 12,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_east_gate_hub_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "东门枢纽",
+    "mode": "walking",
+    "estimatedMinutes": 19,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_east_gate_hub_walking"
+    ]
+  },
+  {
+    "fromDistrict": "环屿商圈",
+    "toDistrict": "东门枢纽",
+    "mode": "mixed",
+    "estimatedMinutes": 14,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_halo_district_east_gate_hub_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "铸光区",
+    "mode": "metro",
+    "estimatedMinutes": 38,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_foundry_quarter_metro"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "铸光区",
+    "mode": "taxi",
+    "estimatedMinutes": 52,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_foundry_quarter_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "铸光区",
+    "mode": "walking",
+    "estimatedMinutes": 113,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_foundry_quarter_walking"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "铸光区",
+    "mode": "mixed",
+    "estimatedMinutes": 45,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_foundry_quarter_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "霓巷区",
+    "mode": "metro",
+    "estimatedMinutes": 25,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_neon_lane_metro"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "霓巷区",
+    "mode": "taxi",
+    "estimatedMinutes": 35,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_neon_lane_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "霓巷区",
+    "mode": "walking",
+    "estimatedMinutes": 76,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_neon_lane_walking"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "霓巷区",
+    "mode": "mixed",
+    "estimatedMinutes": 30,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_neon_lane_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "环屿商圈",
+    "mode": "metro",
+    "estimatedMinutes": 24,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_halo_district_metro"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "环屿商圈",
+    "mode": "taxi",
+    "estimatedMinutes": 12,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_halo_district_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "环屿商圈",
+    "mode": "walking",
+    "estimatedMinutes": 29,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_halo_district_walking"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "环屿商圈",
+    "mode": "mixed",
+    "estimatedMinutes": 13,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_halo_district_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "绿港区",
+    "mode": "metro",
+    "estimatedMinutes": 15,
+    "reliability": "low",
+    "notes": "同区不建议专门进站，步行或短接驳更自然。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "绿港区",
+    "mode": "taxi",
+    "estimatedMinutes": 10,
+    "reliability": "high",
+    "notes": "同区短距离转场。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "绿港区",
+    "mode": "walking",
+    "estimatedMinutes": 10,
+    "reliability": "high",
+    "notes": "同区短距离转场。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "绿港区",
+    "mode": "mixed",
+    "estimatedMinutes": 14,
+    "reliability": "high",
+    "notes": "同区短距离转场。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "静北区",
+    "mode": "metro",
+    "estimatedMinutes": 23,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_quiet_north_metro"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "静北区",
+    "mode": "taxi",
+    "estimatedMinutes": 16,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_quiet_north_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "静北区",
+    "mode": "walking",
+    "estimatedMinutes": 32,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_quiet_north_walking"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "静北区",
+    "mode": "mixed",
+    "estimatedMinutes": 12,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_quiet_north_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "北环区",
+    "mode": "metro",
+    "estimatedMinutes": 35,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_north_loop_metro"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "北环区",
+    "mode": "taxi",
+    "estimatedMinutes": 48,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_north_loop_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "北环区",
+    "mode": "walking",
+    "estimatedMinutes": 105,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_north_loop_walking"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "北环区",
+    "mode": "mixed",
+    "estimatedMinutes": 42,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_north_loop_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "创研区",
+    "mode": "metro",
+    "estimatedMinutes": 42,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_forge_park_metro"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "创研区",
+    "mode": "taxi",
+    "estimatedMinutes": 59,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_forge_park_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "创研区",
+    "mode": "walking",
+    "estimatedMinutes": 127,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 生态外圈雨天体验降权。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_forge_park_walking"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "创研区",
+    "mode": "mixed",
+    "estimatedMinutes": 51,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_forge_park_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "东门枢纽",
+    "mode": "metro",
+    "estimatedMinutes": 13,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_east_gate_hub_metro"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "东门枢纽",
+    "mode": "taxi",
+    "estimatedMinutes": 21,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_east_gate_hub_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "东门枢纽",
+    "mode": "walking",
+    "estimatedMinutes": 31,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_east_gate_hub_walking"
+    ]
+  },
+  {
+    "fromDistrict": "绿港区",
+    "toDistrict": "东门枢纽",
+    "mode": "mixed",
+    "estimatedMinutes": 12,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_green_harbor_east_gate_hub_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "铸光区",
+    "mode": "metro",
+    "estimatedMinutes": 22,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_foundry_quarter_metro"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "铸光区",
+    "mode": "taxi",
+    "estimatedMinutes": 30,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_foundry_quarter_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "铸光区",
+    "mode": "walking",
+    "estimatedMinutes": 65,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_foundry_quarter_walking"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "铸光区",
+    "mode": "mixed",
+    "estimatedMinutes": 26,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_foundry_quarter_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "霓巷区",
+    "mode": "metro",
+    "estimatedMinutes": 12,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_neon_lane_metro"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "霓巷区",
+    "mode": "taxi",
+    "estimatedMinutes": 17,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_neon_lane_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "霓巷区",
+    "mode": "walking",
+    "estimatedMinutes": 37,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_neon_lane_walking"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "霓巷区",
+    "mode": "mixed",
+    "estimatedMinutes": 15,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_neon_lane_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "环屿商圈",
+    "mode": "metro",
+    "estimatedMinutes": 20,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_quiet_north_halo_district_metro"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "环屿商圈",
+    "mode": "taxi",
+    "estimatedMinutes": 18,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_quiet_north_halo_district_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "环屿商圈",
+    "mode": "walking",
+    "estimatedMinutes": 20,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_quiet_north_halo_district_walking"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "环屿商圈",
+    "mode": "mixed",
+    "estimatedMinutes": 23,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_quiet_north_halo_district_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "绿港区",
+    "mode": "metro",
+    "estimatedMinutes": 18,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_quiet_north_green_harbor_metro"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "绿港区",
+    "mode": "taxi",
+    "estimatedMinutes": 14,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_quiet_north_green_harbor_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "绿港区",
+    "mode": "walking",
+    "estimatedMinutes": 24,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_quiet_north_green_harbor_walking"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "绿港区",
+    "mode": "mixed",
+    "estimatedMinutes": 16,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_quiet_north_green_harbor_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "静北区",
+    "mode": "metro",
+    "estimatedMinutes": 10,
+    "reliability": "low",
+    "notes": "同区不建议专门进站，步行或短接驳更自然。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "静北区",
+    "mode": "taxi",
+    "estimatedMinutes": 7,
+    "reliability": "high",
+    "notes": "同区短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "静北区",
+    "mode": "walking",
+    "estimatedMinutes": 13,
+    "reliability": "high",
+    "notes": "同区短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "静北区",
+    "mode": "mixed",
+    "estimatedMinutes": 12,
+    "reliability": "high",
+    "notes": "同区短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "北环区",
+    "mode": "metro",
+    "estimatedMinutes": 12,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_north_loop_metro"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "北环区",
+    "mode": "taxi",
+    "estimatedMinutes": 21,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_north_loop_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "北环区",
+    "mode": "walking",
+    "estimatedMinutes": 22,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_north_loop_walking"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "北环区",
+    "mode": "mixed",
+    "estimatedMinutes": 17,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_north_loop_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "创研区",
+    "mode": "metro",
+    "estimatedMinutes": 30,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_forge_park_metro"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "创研区",
+    "mode": "taxi",
+    "estimatedMinutes": 42,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_forge_park_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "创研区",
+    "mode": "walking",
+    "estimatedMinutes": 91,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_forge_park_walking"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "创研区",
+    "mode": "mixed",
+    "estimatedMinutes": 36,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_forge_park_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "东门枢纽",
+    "mode": "metro",
+    "estimatedMinutes": 30,
+    "reliability": "high",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_east_gate_hub_metro"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "东门枢纽",
+    "mode": "taxi",
+    "estimatedMinutes": 41,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_east_gate_hub_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "东门枢纽",
+    "mode": "walking",
+    "estimatedMinutes": 89,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_east_gate_hub_walking"
+    ]
+  },
+  {
+    "fromDistrict": "静北区",
+    "toDistrict": "东门枢纽",
+    "mode": "mixed",
+    "estimatedMinutes": 36,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_quiet_north_east_gate_hub_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "铸光区",
+    "mode": "metro",
+    "estimatedMinutes": 23,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_foundry_quarter_metro"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "铸光区",
+    "mode": "taxi",
+    "estimatedMinutes": 20,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_foundry_quarter_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "铸光区",
+    "mode": "walking",
+    "estimatedMinutes": 34,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_foundry_quarter_walking"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "铸光区",
+    "mode": "mixed",
+    "estimatedMinutes": 21,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_foundry_quarter_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "霓巷区",
+    "mode": "metro",
+    "estimatedMinutes": 22,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_neon_lane_metro"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "霓巷区",
+    "mode": "taxi",
+    "estimatedMinutes": 18,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_neon_lane_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "霓巷区",
+    "mode": "walking",
+    "estimatedMinutes": 27,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_neon_lane_walking"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "霓巷区",
+    "mode": "mixed",
+    "estimatedMinutes": 13,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_neon_lane_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "环屿商圈",
+    "mode": "metro",
+    "estimatedMinutes": 29,
+    "reliability": "high",
+    "notes": "跨区优先轨道或混合出行。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_north_loop_halo_district_metro"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "环屿商圈",
+    "mode": "taxi",
+    "estimatedMinutes": 41,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_north_loop_halo_district_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "环屿商圈",
+    "mode": "walking",
+    "estimatedMinutes": 88,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_north_loop_halo_district_walking"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "环屿商圈",
+    "mode": "mixed",
+    "estimatedMinutes": 35,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_north_loop_halo_district_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "绿港区",
+    "mode": "metro",
+    "estimatedMinutes": 35,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_north_loop_green_harbor_metro"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "绿港区",
+    "mode": "taxi",
+    "estimatedMinutes": 48,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_north_loop_green_harbor_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "绿港区",
+    "mode": "walking",
+    "estimatedMinutes": 105,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_north_loop_green_harbor_walking"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "绿港区",
+    "mode": "mixed",
+    "estimatedMinutes": 42,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_north_loop_green_harbor_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "静北区",
+    "mode": "metro",
+    "estimatedMinutes": 21,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_quiet_north_metro"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "静北区",
+    "mode": "taxi",
+    "estimatedMinutes": 13,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_quiet_north_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "静北区",
+    "mode": "walking",
+    "estimatedMinutes": 31,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_quiet_north_walking"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "静北区",
+    "mode": "mixed",
+    "estimatedMinutes": 22,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_quiet_north_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "北环区",
+    "mode": "metro",
+    "estimatedMinutes": 15,
+    "reliability": "low",
+    "notes": "同区不建议专门进站，步行或短接驳更自然。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "北环区",
+    "mode": "taxi",
+    "estimatedMinutes": 8,
+    "reliability": "high",
+    "notes": "同区短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "北环区",
+    "mode": "walking",
+    "estimatedMinutes": 9,
+    "reliability": "high",
+    "notes": "同区短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "北环区",
+    "mode": "mixed",
+    "estimatedMinutes": 15,
+    "reliability": "high",
+    "notes": "同区短距离转场。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "创研区",
+    "mode": "metro",
+    "estimatedMinutes": 25,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_forge_park_metro"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "创研区",
+    "mode": "taxi",
+    "estimatedMinutes": 35,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_forge_park_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "创研区",
+    "mode": "walking",
+    "estimatedMinutes": 76,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_forge_park_walking"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "创研区",
+    "mode": "mixed",
+    "estimatedMinutes": 30,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_forge_park_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "东门枢纽",
+    "mode": "metro",
+    "estimatedMinutes": 45,
+    "reliability": "high",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_east_gate_hub_metro"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "东门枢纽",
+    "mode": "taxi",
+    "estimatedMinutes": 62,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_east_gate_hub_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "东门枢纽",
+    "mode": "walking",
+    "estimatedMinutes": 135,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_east_gate_hub_walking"
+    ]
+  },
+  {
+    "fromDistrict": "北环区",
+    "toDistrict": "东门枢纽",
+    "mode": "mixed",
+    "estimatedMinutes": 54,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_north_loop_east_gate_hub_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "铸光区",
+    "mode": "metro",
+    "estimatedMinutes": 15,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_foundry_quarter_metro"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "铸光区",
+    "mode": "taxi",
+    "estimatedMinutes": 18,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_foundry_quarter_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "铸光区",
+    "mode": "walking",
+    "estimatedMinutes": 22,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_foundry_quarter_walking"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "铸光区",
+    "mode": "mixed",
+    "estimatedMinutes": 22,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_foundry_quarter_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "霓巷区",
+    "mode": "metro",
+    "estimatedMinutes": 18,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_neon_lane_metro"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "霓巷区",
+    "mode": "taxi",
+    "estimatedMinutes": 25,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_neon_lane_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "霓巷区",
+    "mode": "walking",
+    "estimatedMinutes": 54,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_neon_lane_walking"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "霓巷区",
+    "mode": "mixed",
+    "estimatedMinutes": 22,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_neon_lane_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "环屿商圈",
+    "mode": "metro",
+    "estimatedMinutes": 17,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_forge_park_halo_district_metro"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "环屿商圈",
+    "mode": "taxi",
+    "estimatedMinutes": 20,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_forge_park_halo_district_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "环屿商圈",
+    "mode": "walking",
+    "estimatedMinutes": 23,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_forge_park_halo_district_walking"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "环屿商圈",
+    "mode": "mixed",
+    "estimatedMinutes": 23,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_forge_park_halo_district_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "绿港区",
+    "mode": "metro",
+    "estimatedMinutes": 42,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_forge_park_green_harbor_metro"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "绿港区",
+    "mode": "taxi",
+    "estimatedMinutes": 59,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_forge_park_green_harbor_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "绿港区",
+    "mode": "walking",
+    "estimatedMinutes": 127,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 生态外圈雨天体验降权。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_forge_park_green_harbor_walking"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "绿港区",
+    "mode": "mixed",
+    "estimatedMinutes": 51,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 生态外圈雨天体验降权。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_forge_park_green_harbor_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "静北区",
+    "mode": "metro",
+    "estimatedMinutes": 30,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_quiet_north_metro"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "静北区",
+    "mode": "taxi",
+    "estimatedMinutes": 42,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_quiet_north_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "静北区",
+    "mode": "walking",
+    "estimatedMinutes": 91,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_quiet_north_walking"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "静北区",
+    "mode": "mixed",
+    "estimatedMinutes": 36,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_quiet_north_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "北环区",
+    "mode": "metro",
+    "estimatedMinutes": 25,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_north_loop_metro"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "北环区",
+    "mode": "taxi",
+    "estimatedMinutes": 35,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_north_loop_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "北环区",
+    "mode": "walking",
+    "estimatedMinutes": 76,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_north_loop_walking"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "北环区",
+    "mode": "mixed",
+    "estimatedMinutes": 30,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_north_loop_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "创研区",
+    "mode": "metro",
+    "estimatedMinutes": 11,
+    "reliability": "low",
+    "notes": "同区不建议专门进站，步行或短接驳更自然。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "创研区",
+    "mode": "taxi",
+    "estimatedMinutes": 9,
+    "reliability": "high",
+    "notes": "同区短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "创研区",
+    "mode": "walking",
+    "estimatedMinutes": 13,
+    "reliability": "high",
+    "notes": "同区短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "创研区",
+    "mode": "mixed",
+    "estimatedMinutes": 15,
+    "reliability": "high",
+    "notes": "同区短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "东门枢纽",
+    "mode": "metro",
+    "estimatedMinutes": 14,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_east_gate_hub_metro"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "东门枢纽",
+    "mode": "taxi",
+    "estimatedMinutes": 18,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_east_gate_hub_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "东门枢纽",
+    "mode": "walking",
+    "estimatedMinutes": 23,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_east_gate_hub_walking"
+    ]
+  },
+  {
+    "fromDistrict": "创研区",
+    "toDistrict": "东门枢纽",
+    "mode": "mixed",
+    "estimatedMinutes": 14,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_forge_park_east_gate_hub_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "铸光区",
+    "mode": "metro",
+    "estimatedMinutes": 43,
+    "reliability": "high",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_foundry_quarter_metro"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "铸光区",
+    "mode": "taxi",
+    "estimatedMinutes": 60,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_foundry_quarter_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "铸光区",
+    "mode": "walking",
+    "estimatedMinutes": 129,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_foundry_quarter_walking"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "铸光区",
+    "mode": "mixed",
+    "estimatedMinutes": 52,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_foundry_quarter_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "霓巷区",
+    "mode": "metro",
+    "estimatedMinutes": 30,
+    "reliability": "high",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_neon_lane_metro"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "霓巷区",
+    "mode": "taxi",
+    "estimatedMinutes": 41,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_neon_lane_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "霓巷区",
+    "mode": "walking",
+    "estimatedMinutes": 90,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_neon_lane_walking"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "霓巷区",
+    "mode": "mixed",
+    "estimatedMinutes": 36,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.22,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_neon_lane_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "环屿商圈",
+    "mode": "metro",
+    "estimatedMinutes": 13,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_halo_district_metro"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "环屿商圈",
+    "mode": "taxi",
+    "estimatedMinutes": 12,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_halo_district_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "环屿商圈",
+    "mode": "walking",
+    "estimatedMinutes": 28,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_halo_district_walking"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "环屿商圈",
+    "mode": "mixed",
+    "estimatedMinutes": 13,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 0.95,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_halo_district_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "绿港区",
+    "mode": "metro",
+    "estimatedMinutes": 19,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_green_harbor_metro"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "绿港区",
+    "mode": "taxi",
+    "estimatedMinutes": 11,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_green_harbor_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "绿港区",
+    "mode": "walking",
+    "estimatedMinutes": 26,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_green_harbor_walking"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "绿港区",
+    "mode": "mixed",
+    "estimatedMinutes": 20,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 生态外圈雨天体验降权。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.25,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.55,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_green_harbor_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "静北区",
+    "mode": "metro",
+    "estimatedMinutes": 30,
+    "reliability": "high",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_quiet_north_metro"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "静北区",
+    "mode": "taxi",
+    "estimatedMinutes": 41,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_quiet_north_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "静北区",
+    "mode": "walking",
+    "estimatedMinutes": 89,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_quiet_north_walking"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "静北区",
+    "mode": "mixed",
+    "estimatedMinutes": 36,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_quiet_north_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "北环区",
+    "mode": "metro",
+    "estimatedMinutes": 45,
+    "reliability": "high",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_north_loop_metro"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "北环区",
+    "mode": "taxi",
+    "estimatedMinutes": 62,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_north_loop_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "北环区",
+    "mode": "walking",
+    "estimatedMinutes": 135,
+    "reliability": "low",
+    "notes": "跨区不适合作为主模式，只建议短接驳。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_north_loop_walking"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "北环区",
+    "mode": "mixed",
+    "estimatedMinutes": 54,
+    "reliability": "medium",
+    "notes": "跨区优先轨道或混合出行。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_north_loop_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "创研区",
+    "mode": "metro",
+    "estimatedMinutes": 17,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_forge_park_metro"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "创研区",
+    "mode": "taxi",
+    "estimatedMinutes": 17,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_forge_park_taxi"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "创研区",
+    "mode": "walking",
+    "estimatedMinutes": 20,
+    "reliability": "medium",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_forge_park_walking"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "创研区",
+    "mode": "mixed",
+    "estimatedMinutes": 18,
+    "reliability": "high",
+    "notes": "相邻生活区，适合短距离转场。 创研区工作日可达性较高，周末娱乐吸引力较弱。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 0.95,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": [
+      "edge_east_gate_hub_forge_park_mixed"
+    ]
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "东门枢纽",
+    "mode": "metro",
+    "estimatedMinutes": 12,
+    "reliability": "low",
+    "notes": "同区不建议专门进站，步行或短接驳更自然。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "东门枢纽",
+    "mode": "taxi",
+    "estimatedMinutes": 9,
+    "reliability": "high",
+    "notes": "同区短距离转场。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "东门枢纽",
+    "mode": "walking",
+    "estimatedMinutes": 8,
+    "reliability": "high",
+    "notes": "同区短距离转场。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  },
+  {
+    "fromDistrict": "东门枢纽",
+    "toDistrict": "东门枢纽",
+    "mode": "mixed",
+    "estimatedMinutes": 13,
+    "reliability": "high",
+    "notes": "同区短距离转场。 门户区节假日接驳拥堵，轨道可靠性高于出租车。",
+    "weekdayModifier": 1,
+    "weekendModifier": 1.1,
+    "eveningModifier": 1.05,
+    "rainyDayModifier": 1.1,
+    "topologyEdgeIds": []
+  }
+]

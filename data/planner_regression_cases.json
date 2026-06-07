@@ -1,0 +1,574 @@
+[
+  {
+    "id": "dental-hard-intent",
+    "query": "我下午想去看牙医",
+    "context": {
+      "timeWindow": "afternoon"
+    },
+    "mustInclude": {
+      "firstMainStopSubCategoryAnyOf": [
+        "牙科诊所",
+        "口腔诊所"
+      ]
+    },
+    "mustNot": {
+      "firstMainStopSubCategoryAnyOf": [
+        "电影院",
+        "餐厅",
+        "商场餐饮",
+        "KTV",
+        "桌游",
+        "网吧电竞"
+      ]
+    },
+    "riskShouldMentionAnyOf": [
+      "预约",
+      "等候",
+      "价格",
+      "耗时"
+    ]
+  },
+  {
+    "id": "solo-casual-no-multiplayer",
+    "query": "我一个人想随便找点事做",
+    "context": {
+      "groupSize": 1
+    },
+    "mustNot": {
+      "firstMainStopSubCategoryAnyOf": [
+        "烧烤野餐",
+        "KTV",
+        "麻将馆",
+        "棋牌室",
+        "剧本杀",
+        "密室沉浸",
+        "桌游"
+      ]
+    },
+    "shouldIncludePlayGroupAnyOf": [
+      "culture_entertainment",
+      "relax_healing",
+      "mall_safe_choice",
+      "outdoor_nature"
+    ]
+  },
+  {
+    "id": "solo-bbq-group-risk",
+    "query": "我一个人想去烧烤",
+    "context": {
+      "groupSize": 1
+    },
+    "mustNot": {
+      "firstMainStopSubCategoryAnyOf": [
+        "烧烤野餐"
+      ]
+    },
+    "riskShouldMentionAnyOf": [
+      "多人",
+      "套餐",
+      "单人",
+      "人数"
+    ]
+  },
+  {
+    "id": "pet-afternoon-friendly",
+    "query": "带狗出去玩一下午",
+    "context": {
+      "timeWindow": "afternoon",
+      "hasPet": true
+    },
+    "mustInclude": {
+      "firstMainStopPetFriendly": true,
+      "firstRouteModeMustNotAnyOf": [
+        "bus",
+        "metro"
+      ]
+    },
+    "riskShouldMentionAnyOf": [
+      "宠物",
+      "公共交通",
+      "打车",
+      "步行",
+      "自驾",
+      "允许宠物"
+    ]
+  },
+  {
+    "id": "pet-hospital-hard-intent",
+    "query": "带宠物去宠物医院",
+    "context": {
+      "hasPet": true
+    },
+    "mustInclude": {
+      "firstMainStopSubCategoryAnyOf": [
+        "宠物医院"
+      ],
+      "firstMainStopPetFriendly": true,
+      "firstRouteModeMustNotAnyOf": [
+        "bus",
+        "metro"
+      ]
+    },
+    "riskShouldMentionAnyOf": [
+      "宠物",
+      "公共交通",
+      "打车",
+      "步行",
+      "自驾"
+    ]
+  },
+  {
+    "id": "mahjong-hard-intent",
+    "query": "和朋友去打麻将，晚上回来",
+    "context": {
+      "timeWindow": "afternoon_to_evening"
+    },
+    "mustInclude": {
+      "planCountAtLeast": 1,
+      "firstMainStopSubCategoryAnyOf": [
+        "麻将馆",
+        "棋牌室"
+      ]
+    },
+    "mustNot": {
+      "firstMainStopSubCategoryAnyOf": [
+        "商场餐饮",
+        "家庭餐厅",
+        "餐厅",
+        "电影院",
+        "网吧电竞",
+        "桌游"
+      ]
+    },
+    "minDurationForSubCategoryAnyOf": {
+      "subCategories": [
+        "麻将馆",
+        "棋牌室"
+      ],
+      "minutes": 180
+    },
+    "riskShouldMentionAnyOf": [
+      "预约",
+      "人数",
+      "时长",
+      "包间",
+      "桌费",
+      "烟味"
+    ],
+    "stopsMustBeSortedByStartTime": true
+  },
+  {
+    "id": "outdoor-sport-friends-no-empty",
+    "query": "想和朋友去户外运动一下",
+    "context": {
+      "timeWindow": "afternoon"
+    },
+    "mustInclude": {
+      "firstMainStopPlayGroupAnyOf": [
+        "sports_active",
+        "outdoor_nature"
+      ],
+      "planCountAtLeast": 3,
+      "anyPlanPlayGroupAnyOf": [
+        "sports_active",
+        "outdoor_nature"
+      ],
+      "diverseFirstStopSubCategories": true
+    },
+    "mustNot": {
+      "mainStopPlayGroupAnyOf": [
+        "service_support"
+      ]
+    }
+  },
+  {
+    "id": "light-move-no-empty",
+    "query": "今天下午想出去动一动，别太累",
+    "context": {
+      "timeWindow": "afternoon"
+    },
+    "mustInclude": {
+      "firstMainStopPlayGroupAnyOf": [
+        "sports_active",
+        "outdoor_nature",
+        "mall_safe_choice"
+      ]
+    },
+    "mustNot": {
+      "mainStopPlayGroupAnyOf": [
+        "service_support"
+      ]
+    }
+  },
+  {
+    "id": "swimming-hard-intent",
+    "query": "下午想去游泳，别安排太累",
+    "context": {
+      "timeWindow": "afternoon"
+    },
+    "mustInclude": {
+      "firstMainStopSubCategoryAnyOf": [
+        "体育场馆"
+      ],
+      "firstMainStopNameContainsAnyOf": [
+        "游泳",
+        "泳池",
+        "游泳中心"
+      ]
+    },
+    "mustNot": {
+      "firstMainStopSubCategoryAnyOf": [
+        "商场餐饮",
+        "家庭餐厅",
+        "餐厅"
+      ],
+      "timeRangeRestaurant": [
+        "14:30-16:00"
+      ],
+      "firstMainStopNameContainsAnyOf": [
+        "食堂",
+        "食集",
+        "快行食堂",
+        "餐厅"
+      ]
+    },
+    "riskShouldMentionAnyOf": [
+      "泳衣",
+      "泳帽",
+      "换衣",
+      "冲澡",
+      "储物柜",
+      "预约"
+    ]
+  },
+  {
+    "id": "swimming-meal-then-leisure",
+    "query": "我下午要和朋友去游泳，准备吃了饭逛逛回来",
+    "context": {
+      "timeWindow": "afternoon"
+    },
+    "mustInclude": {
+      "firstMainStopSubCategoryAnyOf": [
+        "体育场馆"
+      ],
+      "firstMainStopNameContainsAnyOf": [
+        "游泳",
+        "泳池",
+        "游泳中心"
+      ],
+      "restaurantTimeRange": [
+        "17:00-19:00"
+      ],
+      "postMealActivityAfterMinutes": 1110,
+      "postMealActivityPlayGroupAnyOf": [
+        "mall_safe_choice",
+        "outdoor_nature",
+        "relax_healing",
+        "culture_entertainment"
+      ]
+    },
+    "mustNot": {
+      "firstMainStopSubCategoryAnyOf": [
+        "商场餐饮",
+        "家庭餐厅",
+        "餐厅"
+      ],
+      "firstMainStopNameContainsAnyOf": [
+        "食堂",
+        "食集",
+        "快行食堂",
+        "餐厅"
+      ]
+    },
+    "intentExpect": {
+      "afterMealAlreadyEaten": false,
+      "mealThenLeisureShouldArrangeMeal": true
+    }
+  },
+  {
+    "id": "friends-weekend-afternoon-evening",
+    "query": "今天周日，想和好朋友找个地方玩玩",
+    "context": {
+      "timeWindow": "afternoon"
+    },
+    "mustInclude": {
+      "restaurantTimeRange": [
+        "17:00-19:00"
+      ],
+      "postMealActivityAfterMinutes": 1095,
+      "postMealActivityPlayGroupAnyOf": [
+        "mall_safe_choice",
+        "relax_healing",
+        "outdoor_nature",
+        "culture_entertainment",
+        "social_entertainment"
+      ]
+    },
+    "mustNot": {
+      "firstMainStopSubCategoryAnyOf": [
+        "商场餐饮",
+        "家庭餐厅",
+        "餐厅"
+      ],
+      "firstMainStopNameContainsAnyOf": [
+        "食堂",
+        "食集",
+        "快行食堂",
+        "餐厅"
+      ],
+      "timeRangeRestaurant": [
+        "14:30-16:00"
+      ],
+      "mainStopPlayGroupAnyOf": [
+        "family_kids",
+        "service_support"
+      ]
+    }
+  },
+  {
+    "id": "after-dinner-walk",
+    "query": "吃了晚饭准备逛逛",
+    "context": {
+      "timeWindow": "evening"
+    },
+    "startAfterMinutes": 1140,
+    "mustNot": {
+      "firstMainStopSubCategoryAnyOf": [
+        "商场餐饮",
+        "家庭餐厅",
+        "餐厅"
+      ],
+      "timeRangeRestaurant": [
+        "17:00-19:00"
+      ],
+      "firstMainStopNameContainsAnyOf": [
+        "食堂",
+        "食集",
+        "快行食堂",
+        "餐厅"
+      ]
+    },
+    "shouldIncludePlayGroupAnyOf": [
+      "mall_safe_choice",
+      "outdoor_nature",
+      "relax_healing"
+    ],
+    "intentExpect": {
+      "afterMealAlreadyEaten": true,
+      "mealThenLeisureShouldArrangeMeal": false
+    }
+  },
+  {
+    "id": "after-dinner-mall-walk",
+    "query": "晚饭后想去商场随便逛逛",
+    "context": {
+      "timeWindow": "evening"
+    },
+    "startAfterMinutes": 1140,
+    "mustInclude": {
+      "firstMainStopSubCategoryAnyOf": [
+        "商场轻逛",
+        "轻购物",
+        "商场娱乐项目"
+      ]
+    },
+    "mustNot": {
+      "firstMainStopSubCategoryAnyOf": [
+        "商场餐饮",
+        "家庭餐厅",
+        "餐厅"
+      ],
+      "timeRangeRestaurant": [
+        "17:00-19:00"
+      ],
+      "firstMainStopNameContainsAnyOf": [
+        "食堂",
+        "食集",
+        "快行食堂",
+        "餐厅"
+      ]
+    }
+  },
+  {
+    "id": "dinner-time-meal-priority",
+    "query": "晚上和朋友出去玩，顺便吃点东西",
+    "context": {
+      "timeWindow": "evening"
+    },
+    "mustInclude": {
+      "restaurantTimeRange": [
+        "17:00-19:00"
+      ]
+    }
+  },
+  {
+    "id": "no-restaurant-afternoon",
+    "query": "下午两点半想随便逛逛，不想吃饭",
+    "context": {
+      "timeWindow": "afternoon"
+    },
+    "mustNot": {
+      "firstMainStopSubCategoryAnyOf": [
+        "商场餐饮",
+        "家庭餐厅",
+        "餐厅"
+      ],
+      "timeRangeRestaurant": [
+        "14:30-16:00"
+      ],
+      "firstMainStopNameContainsAnyOf": [
+        "食堂",
+        "食集",
+        "快行食堂",
+        "餐厅"
+      ]
+    }
+  },
+  {
+    "id": "cinema-duration",
+    "query": "想看电影",
+    "context": {},
+    "mustInclude": {
+      "subCategoryAnyOf": [
+        "电影院"
+      ]
+    },
+    "minDurationBySubCategory": {
+      "电影院": 150
+    }
+  },
+  {
+    "id": "elder-family-outdoor-good-weather",
+    "query": "明天天气好，准备带父母去户外活动一下，早上出发，晚上吃了饭回来",
+    "context": {
+      "timeWindow": "morning"
+    },
+    "mustInclude": {
+      "firstMainStopPlayGroupAnyOf": [
+        "outdoor_nature"
+      ],
+      "subCategoryAnyOf": [
+        "公园",
+        "公园草坪",
+        "露营采摘",
+        "生态活动",
+        "轻徒步/散步路线",
+        "自然观察",
+        "烧烤野餐",
+        "湖边散步路线",
+        "生态农场",
+        "采摘园"
+      ],
+      "restaurantTimeRange": [
+        "11:30-13:30",
+        "17:00-19:00"
+      ]
+    },
+    "mustNot": {
+      "firstMainStopSubCategoryAnyOf": [
+        "KTV",
+        "网吧电竞",
+        "剧本杀",
+        "密室沉浸",
+        "体育场馆",
+        "羽毛球馆",
+        "球类运动",
+        "攀岩/飞盘/轻运动"
+      ],
+      "mainStopPlayGroupAnyOf": [
+        "service_support"
+      ],
+      "noConsecutiveOutdoorWithoutMealOrRest": true
+    },
+    "shouldIncludePlayGroupAnyOf": [
+      "outdoor_nature"
+    ],
+    "riskShouldMentionAnyOf": [
+      "厕所",
+      "停车",
+      "遮阴",
+      "休息",
+      "天气",
+      "长辈"
+    ],
+    "intentExpect": {
+      "outdoorActivityIsOutdoorLeisure": true,
+      "outdoorShouldIncludeDinner": true,
+      "outdoorCompanionsAnyOf": [
+        "elder",
+        "family"
+      ]
+    }
+  },
+  {
+    "id": "elder-park-morning-lunch",
+    "query": "上午带爸妈去公园走走，中午找个地方吃饭",
+    "context": {
+      "timeWindow": "morning"
+    },
+    "mustInclude": {
+      "firstMainStopPlayGroupAnyOf": [
+        "outdoor_nature"
+      ],
+      "restaurantTimeRange": [
+        "11:30-13:30"
+      ]
+    },
+    "mustNot": {
+      "firstMainStopSubCategoryAnyOf": [
+        "KTV",
+        "网吧电竞",
+        "剧本杀",
+        "密室沉浸"
+      ],
+      "mainStopPlayGroupAnyOf": [
+        "service_support"
+      ],
+      "noConsecutiveOutdoorWithoutMealOrRest": true
+    },
+    "riskShouldMentionAnyOf": [
+      "厕所",
+      "停车",
+      "遮阴",
+      "休息",
+      "长辈"
+    ]
+  },
+  {
+    "id": "swimming-after-meal-light-walk",
+    "query": "下午想去游泳，游完吃饭再逛逛",
+    "context": {
+      "timeWindow": "afternoon"
+    },
+    "mustInclude": {
+      "firstMainStopSubCategoryAnyOf": [
+        "体育场馆"
+      ],
+      "firstMainStopNameContainsAnyOf": [
+        "游泳",
+        "泳池",
+        "游泳中心"
+      ],
+      "restaurantTimeRange": [
+        "17:00-19:00"
+      ],
+      "postMealActivityAfterMinutes": 1110,
+      "postMealActivityPlayGroupAnyOf": [
+        "mall_safe_choice",
+        "outdoor_nature",
+        "relax_healing",
+        "culture_entertainment"
+      ]
+    },
+    "mustNot": {
+      "firstMainStopSubCategoryAnyOf": [
+        "商场餐饮",
+        "家庭餐厅",
+        "餐厅"
+      ],
+      "timeRangeRestaurant": [
+        "14:30-16:00"
+      ]
+    }
+  }
+]

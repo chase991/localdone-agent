@@ -1,0 +1,273 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #172033;
+  background: #f5f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+@keyframes fluidDrift {
+  0% { transform: translate3d(-2%, -1%, 0) scale(1); }
+  35% { transform: translate3d(3%, 2%, 0) scale(1.05); }
+  70% { transform: translate3d(-1%, 4%, 0) scale(0.98); }
+  100% { transform: translate3d(-2%, -1%, 0) scale(1); }
+}
+
+@keyframes floatNode {
+  0%, 100% { transform: translate3d(0, 0, 0); opacity: 0.72; }
+  50% { transform: translate3d(0, -8px, 0); opacity: 1; }
+}
+
+
+@keyframes softParticleFloat {
+  0%, 100% {
+    opacity: 0.24;
+    translate: 0 0;
+    scale: 1;
+  }
+  38% {
+    opacity: 0.62;
+    translate: 10px -14px;
+    scale: 1.18;
+  }
+  72% {
+    opacity: 0.36;
+    translate: -8px 10px;
+    scale: 0.92;
+  }
+}
+
+.soft-particle {
+  box-shadow: 0 0 22px currentColor;
+  animation: softParticleFloat 14s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes routePulse {
+  0%, 100% { filter: drop-shadow(0 0 4px rgba(96, 165, 250, 0.22)); opacity: 0.94; }
+  50% { filter: drop-shadow(0 0 18px rgba(96, 165, 250, 0.42)); opacity: 0.96; }
+}
+
+.fluid-aurora {
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 18% 18%, rgba(191, 219, 254, 0.72), transparent 32%),
+    radial-gradient(circle at 80% 12%, rgba(221, 214, 254, 0.56), transparent 30%),
+    radial-gradient(circle at 74% 78%, rgba(167, 243, 208, 0.58), transparent 34%),
+    radial-gradient(circle at 20% 86%, rgba(254, 215, 170, 0.48), transparent 28%),
+    linear-gradient(135deg, #fffaf1 0%, #f3f8ff 46%, #eefdf6 100%);
+  filter: saturate(1.02);
+}
+
+.fluid-aurora::before,
+.fluid-aurora::after {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  border-radius: 9999px;
+  filter: blur(80px);
+  opacity: 0.68;
+  animation: fluidDrift 18s ease-in-out infinite;
+}
+
+.fluid-aurora::before {
+  background: radial-gradient(circle at 35% 40%, rgba(147, 197, 253, 0.58), transparent 34%), radial-gradient(circle at 70% 45%, rgba(196, 181, 253, 0.42), transparent 30%);
+}
+
+.fluid-aurora::after {
+  background: radial-gradient(circle at 45% 72%, rgba(167, 243, 208, 0.46), transparent 30%), radial-gradient(circle at 20% 60%, rgba(254, 215, 170, 0.35), transparent 28%);
+  animation-delay: -7s;
+}
+
+.fluid-blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(54px);
+  opacity: 0.58;
+  animation: fluidDrift 16s ease-in-out infinite;
+  will-change: transform;
+}
+
+.glass-panel {
+  border: 1px solid rgba(255, 255, 255, 0.62);
+  background: rgba(255, 255, 255, 0.58);
+  backdrop-filter: blur(22px);
+}
+
+.living-city-card:hover .route-glow,
+.route-glow {
+  animation: routePulse 4.8s ease-in-out infinite;
+}
+
+.floating-node {
+  animation: floatNode 5.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fluid-aurora::before,
+  .fluid-aurora::after,
+  .fluid-blob,
+  .soft-particle,
+  .floating-node,
+  .route-glow,
+  .living-city-card:hover .route-glow {
+    animation: none !important;
+  }
+}
+
+
+.light-particle-core {
+  background:
+    radial-gradient(circle at 50% 42%, rgba(56, 189, 248, 0.58), transparent 30%),
+    radial-gradient(circle at 64% 35%, rgba(167, 139, 250, 0.48), transparent 26%),
+    radial-gradient(circle at 38% 58%, rgba(45, 212, 191, 0.36), transparent 32%),
+    radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.58), transparent 48%);
+  opacity: 1;
+}
+
+.light-particle-node-field {
+  background-image:
+    radial-gradient(circle, rgba(56, 189, 248, 0.28) 0 1px, transparent 1.8px),
+    radial-gradient(circle, rgba(167, 139, 250, 0.22) 0 1px, transparent 1.8px);
+  background-position: 0 0, 44px 36px;
+  background-size: 92px 92px, 116px 116px;
+  mask-image: radial-gradient(circle at 50% 45%, black 0%, transparent 72%);
+  opacity: 0.46;
+}
+
+.light-particle {
+  background: currentColor;
+  box-shadow: 0 0 22px currentColor, 0 0 44px rgba(56, 189, 248, 0.32), 0 0 70px rgba(167, 139, 250, 0.18);
+  opacity: var(--particle-low, 0.22);
+  will-change: transform, opacity;
+  animation:
+    lightParticleDrift var(--particle-duration, 12s) ease-in-out infinite,
+    lightParticlePulse calc(var(--particle-duration, 12s) * 0.72) ease-in-out infinite;
+  animation-delay:
+    var(--particle-delay, 0s),
+    calc(var(--particle-delay, 0s) - 2s);
+}
+
+.light-particle--far {
+  filter: blur(0.8px);
+  box-shadow: 0 0 14px currentColor, 0 0 28px rgba(56, 189, 248, 0.24);
+}
+
+.light-particle--mid {
+  filter: blur(1.2px);
+  box-shadow: 0 0 24px currentColor, 0 0 46px rgba(45, 212, 191, 0.34);
+}
+
+.light-particle--near {
+  filter: blur(3px);
+  box-shadow: 0 0 42px currentColor, 0 0 78px rgba(167, 139, 250, 0.42);
+}
+
+.light-data-beam {
+  width: var(--beam-width, 58%);
+  height: 1px;
+  border-radius: 9999px;
+  background:
+    linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.78), rgba(167, 139, 250, 0.68), transparent);
+  filter: blur(0.45px);
+  opacity: 0;
+  transform: translate3d(-6%, 0, 0) rotate(var(--beam-angle, -18deg));
+  transform-origin: left center;
+  will-change: transform, opacity;
+  animation: lightBeamTravel var(--beam-duration, 15s) ease-in-out infinite;
+  animation-delay: var(--beam-delay, 0s);
+}
+
+.light-data-beam::after {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: 48%;
+  width: 5px;
+  height: 5px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 0 22px rgba(56, 189, 248, 0.95), 0 0 38px rgba(167, 139, 250, 0.55);
+}
+
+@keyframes lightParticleDrift {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.9);
+  }
+  42% {
+    transform: translate3d(var(--particle-x, 18px), var(--particle-y, -18px), 0) scale(1.16);
+  }
+  74% {
+    transform: translate3d(var(--particle-x2, -10px), var(--particle-y2, 8px), 0) scale(0.98);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(0.9);
+  }
+}
+
+@keyframes lightParticlePulse {
+  0%, 100% {
+    opacity: var(--particle-low, 0.18);
+  }
+  48% {
+    opacity: var(--particle-high, 0.68);
+  }
+}
+
+@keyframes lightBeamTravel {
+  0%, 100% {
+    opacity: 0.04;
+    transform: translate3d(-8%, 0, 0) rotate(var(--beam-angle, -18deg));
+  }
+  36% {
+    opacity: 0.68;
+    transform: translate3d(5%, -5px, 0) rotate(var(--beam-angle, -18deg));
+  }
+  68% {
+    opacity: 0.34;
+    transform: translate3d(12%, 4px, 0) rotate(var(--beam-angle, -18deg));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .light-particle,
+  .light-data-beam {
+    animation: none !important;
+  }
+
+  .light-particle:nth-of-type(n+30) {
+    display: none;
+  }
+
+  .light-particle-core {
+    opacity: 0.62;
+  }
+
+  .light-particle-node-field {
+    opacity: 0.16;
+  }
+
+  .light-data-beam {
+    opacity: 0.16;
+  }
+}

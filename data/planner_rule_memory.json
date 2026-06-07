@@ -1,0 +1,394 @@
+{
+  "rules": [
+    {
+      "id": "after-dinner-no-restaurant-first",
+      "status": "active",
+      "problem": "用户说吃了晚饭准备逛逛时，系统仍安排餐饮作为第一主活动",
+      "rule": "afterMealIntent.alreadyEaten=true 时，餐饮类不能作为 first main stop",
+      "targetModules": [
+        "MoodIntentAgent",
+        "PlanComposerAgent",
+        "planQualityGate"
+      ],
+      "severity": "blocker"
+    },
+    {
+      "id": "meal-time-priority",
+      "status": "active",
+      "problem": "饭点没有优先考虑吃饭",
+      "rule": "行程覆盖 17:00-19:00 且用户未表示已吃过时，餐饮应提高优先级",
+      "targetModules": [
+        "PlanEvaluatorAgent",
+        "PlanComposerAgent"
+      ],
+      "severity": "warning"
+    },
+    {
+      "id": "outdoor-leisure-first-for-elder-family",
+      "status": "active",
+      "problem": "用户明确说带父母户外活动时，系统可能用餐饮、商场或普通室外点替代狭义户外休闲",
+      "rule": "outdoorActivityIntent.isOutdoorLeisure=true 时，第一主活动必须是公园、露营、湖边、采摘、自然观察或轻徒步等狭义户外休闲点；带父母时需低强度并提醒遮阴、厕所、停车、休息或天气风险",
+      "targetModules": [
+        "MoodIntentAgent",
+        "PlanComposerAgent",
+        "PlanEvaluatorAgent",
+        "planQualityGate"
+      ],
+      "severity": "blocker"
+    },
+    {
+      "id": "meal-window-requires-meal-stop",
+      "status": "active",
+      "problem": "行程覆盖午餐或晚餐饭点时，系统可能漏掉对应餐饮 stop。",
+      "rule": "行程覆盖 11:30-13:30 或 17:00-19:00 且用户未表示已吃过/不吃饭时，必须安排对应 meal stop。",
+      "targetModules": [
+        "PlanComposerAgent",
+        "planQualityGate"
+      ],
+      "severity": "blocker"
+    },
+    {
+      "id": "elder-outdoor-needs-rest-between-activities",
+      "status": "active",
+      "problem": "带父母户外活动时，系统可能连续安排两个户外步行/生态活动。",
+      "rule": "elder/family 户外路线中，两个户外或长步行活动之间必须插入餐饮、茶馆、咖啡、商场轻逛或休息点。",
+      "targetModules": [
+        "PlanComposerAgent",
+        "planQualityGate"
+      ],
+      "severity": "blocker"
+    }
+  ],
+  "pendingRules": [
+    {
+      "failedCaseId": "runtime-plan_3",
+      "observedFailure": "MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖晚餐饭点 17:00-19:00，但 timeline 中没有晚餐、轻餐或家庭餐饮 stop。",
+      "suggestedRule": "Tighten planQualityGate or PlanComposer so blocker violations are repaired before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate",
+        "PlanComposerAgent"
+      ],
+      "severity": "blocker",
+      "id": "pending-runtime-plan_3-1",
+      "status": "pending",
+      "createdAt": "2026-06-05T14:02:55.322Z"
+    },
+    {
+      "failedCaseId": "runtime-plan_2",
+      "observedFailure": "MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖晚餐饭点 17:00-19:00，但 timeline 中没有晚餐、轻餐或家庭餐饮 stop。",
+      "suggestedRule": "Tighten planQualityGate or PlanComposer so blocker violations are repaired before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate",
+        "PlanComposerAgent"
+      ],
+      "severity": "blocker",
+      "id": "pending-runtime-plan_2-2",
+      "status": "pending",
+      "createdAt": "2026-06-05T14:02:55.322Z"
+    },
+    {
+      "failedCaseId": "runtime-plan_1",
+      "observedFailure": "MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖晚餐饭点 17:00-19:00，但 timeline 中没有晚餐、轻餐或家庭餐饮 stop。",
+      "suggestedRule": "Tighten planQualityGate or PlanComposer so blocker violations are repaired before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate",
+        "PlanComposerAgent"
+      ],
+      "severity": "blocker",
+      "id": "pending-runtime-plan_1-3",
+      "status": "pending",
+      "createdAt": "2026-06-05T14:02:56.758Z"
+    },
+    {
+      "failedCaseId": "runtime-plan_2",
+      "observedFailure": "MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖午餐饭点 11:30-13:30，但 timeline 中没有午餐、轻餐或家庭餐饮 stop。",
+      "suggestedRule": "Tighten planQualityGate or PlanComposer so blocker violations are repaired before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate",
+        "PlanComposerAgent"
+      ],
+      "severity": "blocker",
+      "id": "pending-runtime-plan_2-4",
+      "status": "pending",
+      "createdAt": "2026-06-05T14:39:30.751Z"
+    },
+    {
+      "failedCaseId": "runtime-plan_3",
+      "observedFailure": "MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖午餐饭点 11:30-13:30，但 timeline 中没有午餐、轻餐或家庭餐饮 stop。",
+      "suggestedRule": "Tighten planQualityGate or PlanComposer so blocker violations are repaired before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate",
+        "PlanComposerAgent"
+      ],
+      "severity": "blocker",
+      "id": "pending-runtime-plan_3-5",
+      "status": "pending",
+      "createdAt": "2026-06-05T14:39:30.751Z"
+    },
+    {
+      "failedCaseId": "runtime-plan_1",
+      "observedFailure": "MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖午餐饭点 11:30-13:30，但 timeline 中没有午餐、轻餐或家庭餐饮 stop。",
+      "suggestedRule": "Tighten planQualityGate or PlanComposer so blocker violations are repaired before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate",
+        "PlanComposerAgent"
+      ],
+      "severity": "blocker",
+      "id": "pending-runtime-plan_1-6",
+      "status": "pending",
+      "createdAt": "2026-06-05T14:39:30.751Z"
+    },
+    {
+      "failedCaseId": "runtime-plan_fallback_1",
+      "observedFailure": "MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖晚餐饭点 17:00-19:00，但 timeline 中没有晚餐、轻餐或家庭餐饮 stop。",
+      "suggestedRule": "Tighten planQualityGate or PlanComposer so blocker violations are repaired before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate",
+        "PlanComposerAgent"
+      ],
+      "severity": "blocker",
+      "id": "pending-runtime-plan_fallback_1-7",
+      "status": "pending",
+      "createdAt": "2026-06-05T15:09:50.037Z"
+    },
+    {
+      "failedCaseId": "runtime-plan_3",
+      "observedFailure": "MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖晚餐饭点 17:00-19:00，但 timeline 中没有晚餐、轻餐或家庭餐饮 stop。 | NON_MEAL_RESTAURANT_FIRST: 用户没有明确要求吃饭，且第一站不在饭点，正餐/商场餐饮/家庭餐厅不能作为第一主停靠点。 | NON_MEAL_RESTAURANT_FORBIDDEN_SLOT: 14:30-16:00 属于非饭点；用户没有明确要求吃饭时，正餐/商场餐饮/家庭餐厅不能作为主停靠点。 | MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖晚餐饭点 17:00-19:00，但 timeline 中没有晚餐、轻餐或家庭餐饮 stop。",
+      "suggestedRule": "Tighten planQualityGate or PlanComposer so blocker violations are repaired before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate",
+        "PlanComposerAgent"
+      ],
+      "severity": "blocker",
+      "id": "pending-runtime-plan_3-8",
+      "status": "pending",
+      "createdAt": "2026-06-05T15:11:11.497Z"
+    },
+    {
+      "failedCaseId": "light-move-no-empty",
+      "observedFailure": "first main stop playGroups expected one of sports_active / outdoor_nature / mall_safe_choice, got relax_healing",
+      "suggestedRule": "Add or tighten a deterministic rule for regression case \"light-move-no-empty\" so the returned first plan satisfies the case constraints before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate"
+      ],
+      "severity": "warning",
+      "id": "pending-light-move-no-empty-9",
+      "status": "pending",
+      "createdAt": "2026-06-05T15:11:21.622Z"
+    },
+    {
+      "failedCaseId": "runtime-plan_2",
+      "observedFailure": "MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖晚餐饭点 17:00-19:00，但 timeline 中没有晚餐、轻餐或家庭餐饮 stop。 | NON_MEAL_RESTAURANT_FIRST: 用户没有明确要求吃饭，且第一站不在饭点，正餐/商场餐饮/家庭餐厅不能作为第一主停靠点。 | NON_MEAL_RESTAURANT_FORBIDDEN_SLOT: 14:30-16:00 属于非饭点；用户没有明确要求吃饭时，正餐/商场餐饮/家庭餐厅不能作为主停靠点。 | MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖晚餐饭点 17:00-19:00，但 timeline 中没有晚餐、轻餐或家庭餐饮 stop。",
+      "suggestedRule": "Tighten planQualityGate or PlanComposer so blocker violations are repaired before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate",
+        "PlanComposerAgent"
+      ],
+      "severity": "blocker",
+      "id": "pending-runtime-plan_2-10",
+      "status": "pending",
+      "createdAt": "2026-06-06T08:16:18.064Z"
+    },
+    {
+      "failedCaseId": "runtime-plan_fallback_3",
+      "observedFailure": "MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖晚餐饭点 17:00-19:00，但 timeline 中没有晚餐、轻餐或家庭餐饮 stop。",
+      "suggestedRule": "Tighten planQualityGate or PlanComposer so blocker violations are repaired before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate",
+        "PlanComposerAgent"
+      ],
+      "severity": "blocker",
+      "id": "pending-runtime-plan_fallback_3-11",
+      "status": "pending",
+      "createdAt": "2026-06-06T08:16:18.085Z"
+    },
+    {
+      "failedCaseId": "runtime-plan_1",
+      "observedFailure": "MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖午餐饭点 11:30-13:30，但 timeline 中没有午餐、轻餐或家庭餐饮 stop。 | ELDER_CONSECUTIVE_OUTDOOR: 带父母或长辈时，不能连续安排两个户外/长步行活动，中间需要插入午餐、茶馆、咖啡、商场轻逛或休息点。",
+      "suggestedRule": "Tighten planQualityGate or PlanComposer so blocker violations are repaired before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate",
+        "PlanComposerAgent"
+      ],
+      "severity": "blocker",
+      "id": "pending-runtime-plan_1-12",
+      "status": "pending",
+      "createdAt": "2026-06-06T08:28:53.305Z"
+    },
+    {
+      "failedCaseId": "runtime-plan_2",
+      "observedFailure": "MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖午餐饭点 11:30-13:30，但 timeline 中没有午餐、轻餐或家庭餐饮 stop。 | ELDER_CONSECUTIVE_OUTDOOR: 带父母或长辈时，不能连续安排两个户外/长步行活动，中间需要插入午餐、茶馆、咖啡、商场轻逛或休息点。",
+      "suggestedRule": "Tighten planQualityGate or PlanComposer so blocker violations are repaired before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate",
+        "PlanComposerAgent"
+      ],
+      "severity": "blocker",
+      "id": "pending-runtime-plan_2-13",
+      "status": "pending",
+      "createdAt": "2026-06-06T08:28:53.305Z"
+    },
+    {
+      "failedCaseId": "runtime-plan_3",
+      "observedFailure": "MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖午餐饭点 11:30-13:30，但 timeline 中没有午餐、轻餐或家庭餐饮 stop。 | ELDER_CONSECUTIVE_OUTDOOR: 带父母或长辈时，不能连续安排两个户外/长步行活动，中间需要插入午餐、茶馆、咖啡、商场轻逛或休息点。",
+      "suggestedRule": "Tighten planQualityGate or PlanComposer so blocker violations are repaired before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate",
+        "PlanComposerAgent"
+      ],
+      "severity": "blocker",
+      "id": "pending-runtime-plan_3-14",
+      "status": "pending",
+      "createdAt": "2026-06-06T08:28:53.305Z"
+    },
+    {
+      "failedCaseId": "runtime-plan_fallback_1",
+      "observedFailure": "MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖午餐饭点 11:30-13:30，但 timeline 中没有午餐、轻餐或家庭餐饮 stop。",
+      "suggestedRule": "Tighten planQualityGate or PlanComposer so blocker violations are repaired before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate",
+        "PlanComposerAgent"
+      ],
+      "severity": "blocker",
+      "id": "pending-runtime-plan_fallback_1-15",
+      "status": "pending",
+      "createdAt": "2026-06-06T08:28:53.328Z"
+    },
+    {
+      "failedCaseId": "runtime-plan_fallback_2",
+      "observedFailure": "MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖午餐饭点 11:30-13:30，但 timeline 中没有午餐、轻餐或家庭餐饮 stop。",
+      "suggestedRule": "Tighten planQualityGate or PlanComposer so blocker violations are repaired before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate",
+        "PlanComposerAgent"
+      ],
+      "severity": "blocker",
+      "id": "pending-runtime-plan_fallback_2-16",
+      "status": "pending",
+      "createdAt": "2026-06-06T08:28:53.328Z"
+    },
+    {
+      "failedCaseId": "runtime-plan_fallback_3",
+      "observedFailure": "MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖午餐饭点 11:30-13:30，但 timeline 中没有午餐、轻餐或家庭餐饮 stop。 | ELDER_CONSECUTIVE_OUTDOOR: 带父母或长辈时，不能连续安排两个户外/长步行活动，中间需要插入午餐、茶馆、咖啡、商场轻逛或休息点。",
+      "suggestedRule": "Tighten planQualityGate or PlanComposer so blocker violations are repaired before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate",
+        "PlanComposerAgent"
+      ],
+      "severity": "blocker",
+      "id": "pending-runtime-plan_fallback_3-17",
+      "status": "pending",
+      "createdAt": "2026-06-06T08:28:53.328Z"
+    },
+    {
+      "failedCaseId": "elder-park-morning-lunch",
+      "observedFailure": "first main stop playGroups expected one of outdoor_nature, got relax_healing; restaurant should appear in meal time range 11:30-13:30; riskWarnings/riskTips should mention one of 厕所 / 停车 / 遮阴 / 休息 / 长辈",
+      "suggestedRule": "Add or tighten a deterministic rule for regression case \"elder-park-morning-lunch\" so the returned first plan satisfies the case constraints before /api/plan returns.",
+      "targetModules": [
+        "PlanComposer"
+      ],
+      "severity": "warning",
+      "id": "pending-elder-park-morning-lunch-18",
+      "status": "pending",
+      "createdAt": "2026-06-06T08:28:54.014Z"
+    },
+    {
+      "failedCaseId": "runtime-plan_fallback_2",
+      "observedFailure": "MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖午餐饭点 11:30-13:30，但 timeline 中没有午餐、轻餐或家庭餐饮 stop。 | MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖午餐饭点 11:30-13:30，但 timeline 中没有午餐、轻餐或家庭餐饮 stop。",
+      "suggestedRule": "Tighten planQualityGate or PlanComposer so blocker violations are repaired before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate",
+        "PlanComposerAgent"
+      ],
+      "severity": "blocker",
+      "id": "pending-runtime-plan_fallback_2-19",
+      "status": "pending",
+      "createdAt": "2026-06-06T08:31:22.358Z"
+    },
+    {
+      "failedCaseId": "runtime-plan_fallback_2",
+      "observedFailure": "MEAL_WINDOW_WITHOUT_MEAL: 行程覆盖晚餐饭点 17:00-19:00，但 timeline 中没有晚餐、轻餐或家庭餐饮 stop。",
+      "suggestedRule": "Tighten planQualityGate or PlanComposer so blocker violations are repaired before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate",
+        "PlanComposerAgent"
+      ],
+      "severity": "blocker",
+      "id": "pending-runtime-plan_fallback_2-20",
+      "status": "pending",
+      "createdAt": "2026-06-07T12:53:55.332Z"
+    },
+    {
+      "failedCaseId": "solo-bbq-group-risk",
+      "observedFailure": "riskWarnings/riskTips should mention one of 多人 / 套餐 / 单人 / 人数",
+      "suggestedRule": "Add or tighten a deterministic rule for regression case \"solo-bbq-group-risk\" so the returned first plan satisfies the case constraints before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate"
+      ],
+      "severity": "warning",
+      "id": "pending-solo-bbq-group-risk-21",
+      "status": "pending",
+      "createdAt": "2026-06-07T12:54:07.158Z"
+    },
+    {
+      "failedCaseId": "pet-afternoon-friendly",
+      "observedFailure": "first route mode must not be bus / metro, got metro",
+      "suggestedRule": "Add or tighten a deterministic rule for regression case \"pet-afternoon-friendly\" so the returned first plan satisfies the case constraints before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate"
+      ],
+      "severity": "warning",
+      "id": "pending-pet-afternoon-friendly-22",
+      "status": "pending",
+      "createdAt": "2026-06-07T12:54:07.158Z"
+    },
+    {
+      "failedCaseId": "pet-hospital-hard-intent",
+      "observedFailure": "first route mode must not be bus / metro, got metro",
+      "suggestedRule": "Add or tighten a deterministic rule for regression case \"pet-hospital-hard-intent\" so the returned first plan satisfies the case constraints before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate"
+      ],
+      "severity": "warning",
+      "id": "pending-pet-hospital-hard-intent-23",
+      "status": "pending",
+      "createdAt": "2026-06-07T12:54:07.158Z"
+    },
+    {
+      "failedCaseId": "pet-afternoon-friendly",
+      "observedFailure": "first main stop petFriendly expected true, got false",
+      "suggestedRule": "Add or tighten a deterministic rule for regression case \"pet-afternoon-friendly\" so the returned first plan satisfies the case constraints before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate"
+      ],
+      "severity": "warning",
+      "id": "pending-pet-afternoon-friendly-24",
+      "status": "pending",
+      "createdAt": "2026-06-07T12:54:57.982Z"
+    },
+    {
+      "failedCaseId": "pet-afternoon-friendly",
+      "observedFailure": "first main stop petFriendly expected true, got false; riskWarnings/riskTips should mention one of 宠物 / 公共交通 / 打车 / 步行 / 自驾 / 允许宠物",
+      "suggestedRule": "Add or tighten a deterministic rule for regression case \"pet-afternoon-friendly\" so the returned first plan satisfies the case constraints before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate"
+      ],
+      "severity": "warning",
+      "id": "pending-pet-afternoon-friendly-25",
+      "status": "pending",
+      "createdAt": "2026-06-07T12:56:38.203Z"
+    },
+    {
+      "failedCaseId": "pet-hospital-hard-intent",
+      "observedFailure": "riskWarnings/riskTips should mention one of 宠物 / 公共交通 / 打车 / 步行 / 自驾",
+      "suggestedRule": "Add or tighten a deterministic rule for regression case \"pet-hospital-hard-intent\" so the returned first plan satisfies the case constraints before /api/plan returns.",
+      "targetModules": [
+        "planQualityGate"
+      ],
+      "severity": "warning",
+      "id": "pending-pet-hospital-hard-intent-26",
+      "status": "pending",
+      "createdAt": "2026-06-07T12:56:38.204Z"
+    }
+  ]
+}

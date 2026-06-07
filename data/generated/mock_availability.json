@@ -1,0 +1,4369 @@
+[
+  {
+    "id": "mock-availability-mock-poi-foundry-quarter-01",
+    "poiId": "mock-poi-foundry-quarter-01",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03",
+      "mock-poi-foundry-quarter-04"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-foundry-quarter-02",
+    "poiId": "mock-poi-foundry-quarter-02",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": false,
+    "fallbackPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-03",
+      "mock-poi-foundry-quarter-04"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-foundry-quarter-03",
+    "poiId": "mock-poi-foundry-quarter-03",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-04"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-foundry-quarter-07",
+    "poiId": "mock-poi-foundry-quarter-07",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-foundry-quarter-08",
+    "poiId": "mock-poi-foundry-quarter-08",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-foundry-quarter-09",
+    "poiId": "mock-poi-foundry-quarter-09",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-foundry-quarter-13",
+    "poiId": "mock-poi-foundry-quarter-13",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": false,
+    "fallbackPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-neon-lane-07",
+    "poiId": "mock-poi-neon-lane-07",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-neon-lane-10",
+    "poiId": "mock-poi-neon-lane-10",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-green-harbor-01",
+    "poiId": "mock-poi-green-harbor-01",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": false,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03",
+      "mock-poi-green-harbor-04"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-green-harbor-02",
+    "poiId": "mock-poi-green-harbor-02",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": false,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-03",
+      "mock-poi-green-harbor-04"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-green-harbor-03",
+    "poiId": "mock-poi-green-harbor-03",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-04"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-green-harbor-04",
+    "poiId": "mock-poi-green-harbor-04",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": false,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-green-harbor-07",
+    "poiId": "mock-poi-green-harbor-07",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-green-harbor-08",
+    "poiId": "mock-poi-green-harbor-08",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": false,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-green-harbor-09",
+    "poiId": "mock-poi-green-harbor-09",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-green-harbor-10",
+    "poiId": "mock-poi-green-harbor-10",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": false,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-north-loop-01",
+    "poiId": "mock-poi-north-loop-01",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03",
+      "mock-poi-north-loop-04"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-north-loop-02",
+    "poiId": "mock-poi-north-loop-02",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-03",
+      "mock-poi-north-loop-04"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-north-loop-03",
+    "poiId": "mock-poi-north-loop-03",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-04"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-north-loop-04",
+    "poiId": "mock-poi-north-loop-04",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": false,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-north-loop-07",
+    "poiId": "mock-poi-north-loop-07",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": false,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-north-loop-08",
+    "poiId": "mock-poi-north-loop-08",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-north-loop-09",
+    "poiId": "mock-poi-north-loop-09",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-north-loop-10",
+    "poiId": "mock-poi-north-loop-10",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": false,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-east-gate-hub-02",
+    "poiId": "mock-poi-east-gate-hub-02",
+    "weekday": {
+      "afternoon": [
+        "13:30",
+        "15:30",
+        "17:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "20:00"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "工作日晚上",
+      "周末下午"
+    ],
+    "soldOutRisk": "medium",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-03",
+      "mock-poi-east-gate-hub-04"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-east-gate-hub-08",
+    "poiId": "mock-poi-east-gate-hub-08",
+    "weekday": {
+      "afternoon": [
+        "13:30",
+        "15:30",
+        "17:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "20:00"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "工作日晚上",
+      "周末下午"
+    ],
+    "soldOutRisk": "medium",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-essential-dental-01",
+    "poiId": "mock-poi-supp-essential-dental-01",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-halo-district-01",
+      "mock-poi-halo-district-02",
+      "mock-poi-halo-district-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-essential-dental-02",
+    "poiId": "mock-poi-supp-essential-dental-02",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-essential-clinic-01",
+    "poiId": "mock-poi-supp-essential-clinic-01",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-essential-clinic-02",
+    "poiId": "mock-poi-supp-essential-clinic-02",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-essential-hair-01",
+    "poiId": "mock-poi-supp-essential-hair-01",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-essential-nail-01",
+    "poiId": "mock-poi-supp-essential-nail-01",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-halo-district-01",
+      "mock-poi-halo-district-02",
+      "mock-poi-halo-district-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-essential-pet-hospital-01",
+    "poiId": "mock-poi-supp-essential-pet-hospital-01",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-essential-pet-hospital-02",
+    "poiId": "mock-poi-supp-essential-pet-hospital-02",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-essential-pet-groom-01",
+    "poiId": "mock-poi-supp-essential-pet-groom-01",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-essential-pet-cafe-01",
+    "poiId": "mock-poi-supp-essential-pet-cafe-01",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-social-ktv",
+    "poiId": "mock-poi-supp-social-ktv",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-social-boardgame",
+    "poiId": "mock-poi-supp-social-boardgame",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-social-esports",
+    "poiId": "mock-poi-supp-social-esports",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": false,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-social-immersive",
+    "poiId": "mock-poi-supp-social-immersive",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-social-mahjong-neon",
+    "poiId": "mock-poi-supp-social-mahjong-neon",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-social-mahjong-halo",
+    "poiId": "mock-poi-supp-social-mahjong-halo",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-social-chess-north",
+    "poiId": "mock-poi-supp-social-chess-north",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-social-chess-foundry",
+    "poiId": "mock-poi-supp-social-chess-foundry",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-culture-cinema",
+    "poiId": "mock-poi-supp-culture-cinema",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-halo-district-01",
+      "mock-poi-halo-district-02",
+      "mock-poi-halo-district-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-culture-artspace",
+    "poiId": "mock-poi-supp-culture-artspace",
+    "weekday": {
+      "afternoon": [
+        "13:30",
+        "15:30",
+        "17:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "20:00"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "工作日晚上",
+      "周末下午"
+    ],
+    "soldOutRisk": "medium",
+    "bookingRequired": false,
+    "fallbackPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-culture-theater",
+    "poiId": "mock-poi-supp-culture-theater",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-culture-bookstore",
+    "poiId": "mock-poi-supp-culture-bookstore",
+    "weekday": {
+      "afternoon": [
+        "13:30",
+        "15:30",
+        "17:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "20:00"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "工作日晚上",
+      "周末下午"
+    ],
+    "soldOutRisk": "medium",
+    "bookingRequired": false,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-relax-foot",
+    "poiId": "mock-poi-supp-relax-foot",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-halo-district-01",
+      "mock-poi-halo-district-02",
+      "mock-poi-halo-district-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-relax-pet",
+    "poiId": "mock-poi-supp-relax-pet",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-halo-district-01",
+      "mock-poi-halo-district-02",
+      "mock-poi-halo-district-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-sports-badminton",
+    "poiId": "mock-poi-supp-sports-badminton",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-sports-basketball",
+    "poiId": "mock-poi-supp-sports-basketball",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-sports-fitness",
+    "poiId": "mock-poi-supp-sports-fitness",
+    "weekday": {
+      "afternoon": [
+        "13:30",
+        "15:30",
+        "17:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "20:00"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "工作日晚上",
+      "周末下午"
+    ],
+    "soldOutRisk": "medium",
+    "bookingRequired": false,
+    "fallbackPoiIds": [
+      "mock-poi-forge-park-01",
+      "mock-poi-forge-park-02",
+      "mock-poi-forge-park-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-sports-climb",
+    "poiId": "mock-poi-supp-sports-climb",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-foundry-quarter-01",
+      "mock-poi-foundry-quarter-02",
+      "mock-poi-foundry-quarter-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-meal-hotpot-03",
+    "poiId": "mock-poi-supp-meal-hotpot-03",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-meal-hotpot-04",
+    "poiId": "mock-poi-supp-meal-hotpot-04",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-halo-district-01",
+      "mock-poi-halo-district-02",
+      "mock-poi-halo-district-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-meal-jiangzhe-09",
+    "poiId": "mock-poi-supp-meal-jiangzhe-09",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-meal-jiangzhe-10",
+    "poiId": "mock-poi-supp-meal-jiangzhe-10",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-halo-district-01",
+      "mock-poi-halo-district-02",
+      "mock-poi-halo-district-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-meal-western-11",
+    "poiId": "mock-poi-supp-meal-western-11",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-meal-japanese_korean-13",
+    "poiId": "mock-poi-supp-meal-japanese_korean-13",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-halo-district-01",
+      "mock-poi-halo-district-02",
+      "mock-poi-halo-district-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-meal-family-16",
+    "poiId": "mock-poi-supp-meal-family-16",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-meal-bbq_picnic-21",
+    "poiId": "mock-poi-supp-meal-bbq_picnic-21",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-meal-bbq_picnic-22",
+    "poiId": "mock-poi-supp-meal-bbq_picnic-22",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-outdoor-camp-01",
+    "poiId": "mock-poi-supp-outdoor-camp-01",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-outdoor-camp-02",
+    "poiId": "mock-poi-supp-outdoor-camp-02",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-outdoor-bbq-01",
+    "poiId": "mock-poi-supp-outdoor-bbq-01",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-outdoor-pick-01",
+    "poiId": "mock-poi-supp-outdoor-pick-01",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-outdoor-pick-02",
+    "poiId": "mock-poi-supp-outdoor-pick-02",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-outdoor-farm-01",
+    "poiId": "mock-poi-supp-outdoor-farm-01",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-green-harbor-01",
+      "mock-poi-green-harbor-02",
+      "mock-poi-green-harbor-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-supp-outdoor-farm-02",
+    "poiId": "mock-poi-supp-outdoor-farm-02",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-soc_ktv_1",
+    "poiId": "mock-poi-taxonomy-soc_ktv_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-soc_ktv_2",
+    "poiId": "mock-poi-taxonomy-soc_ktv_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-soc_网吧电竞_1",
+    "poiId": "mock-poi-taxonomy-soc_网吧电竞_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-soc_网吧电竞_2",
+    "poiId": "mock-poi-taxonomy-soc_网吧电竞_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-soc_剧本杀_1",
+    "poiId": "mock-poi-taxonomy-soc_剧本杀_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-soc_剧本杀_2",
+    "poiId": "mock-poi-taxonomy-soc_剧本杀_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-soc_密室沉浸_1",
+    "poiId": "mock-poi-taxonomy-soc_密室沉浸_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-soc_密室沉浸_2",
+    "poiId": "mock-poi-taxonomy-soc_密室沉浸_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-soc_桌游_1",
+    "poiId": "mock-poi-taxonomy-soc_桌游_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-soc_桌游_2",
+    "poiId": "mock-poi-taxonomy-soc_桌游_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-soc_小酒馆_夜生活_1",
+    "poiId": "mock-poi-taxonomy-soc_小酒馆_夜生活_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-soc_小酒馆_夜生活_2",
+    "poiId": "mock-poi-taxonomy-soc_小酒馆_夜生活_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-soc_商场娱乐项目_1",
+    "poiId": "mock-poi-taxonomy-soc_商场娱乐项目_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-soc_商场娱乐项目_2",
+    "poiId": "mock-poi-taxonomy-soc_商场娱乐项目_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "19:30",
+        "21:00"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-cul_电影院_1",
+    "poiId": "mock-poi-taxonomy-cul_电影院_1",
+    "weekday": {
+      "afternoon": [
+        "13:30",
+        "15:30",
+        "17:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "20:00"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "工作日晚上",
+      "周末下午"
+    ],
+    "soldOutRisk": "medium",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-cul_电影院_2",
+    "poiId": "mock-poi-taxonomy-cul_电影院_2",
+    "weekday": {
+      "afternoon": [
+        "13:30",
+        "15:30",
+        "17:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "20:00"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "工作日晚上",
+      "周末下午"
+    ],
+    "soldOutRisk": "medium",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-cul_演出赛事_1",
+    "poiId": "mock-poi-taxonomy-cul_演出赛事_1",
+    "weekday": {
+      "afternoon": [
+        "13:30",
+        "15:30",
+        "17:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "20:00"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "工作日晚上",
+      "周末下午"
+    ],
+    "soldOutRisk": "medium",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-cul_演出赛事_2",
+    "poiId": "mock-poi-taxonomy-cul_演出赛事_2",
+    "weekday": {
+      "afternoon": [
+        "13:30",
+        "15:30",
+        "17:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "20:00"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "工作日晚上",
+      "周末下午"
+    ],
+    "soldOutRisk": "medium",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-cul_文化艺术_1",
+    "poiId": "mock-poi-taxonomy-cul_文化艺术_1",
+    "weekday": {
+      "afternoon": [
+        "13:30",
+        "15:30",
+        "17:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "20:00"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "工作日晚上",
+      "周末下午"
+    ],
+    "soldOutRisk": "medium",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-cul_文化艺术_2",
+    "poiId": "mock-poi-taxonomy-cul_文化艺术_2",
+    "weekday": {
+      "afternoon": [
+        "13:30",
+        "15:30",
+        "17:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "20:00"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "工作日晚上",
+      "周末下午"
+    ],
+    "soldOutRisk": "medium",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-cul_展览_1",
+    "poiId": "mock-poi-taxonomy-cul_展览_1",
+    "weekday": {
+      "afternoon": [
+        "13:30",
+        "15:30",
+        "17:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "20:00"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "工作日晚上",
+      "周末下午"
+    ],
+    "soldOutRisk": "medium",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-cul_展览_2",
+    "poiId": "mock-poi-taxonomy-cul_展览_2",
+    "weekday": {
+      "afternoon": [
+        "13:30",
+        "15:30",
+        "17:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "20:00"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "工作日晚上",
+      "周末下午"
+    ],
+    "soldOutRisk": "medium",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-cul_书店活动_1",
+    "poiId": "mock-poi-taxonomy-cul_书店活动_1",
+    "weekday": {
+      "afternoon": [
+        "13:30",
+        "15:30",
+        "17:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "20:00"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "工作日晚上",
+      "周末下午"
+    ],
+    "soldOutRisk": "medium",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-cul_书店活动_2",
+    "poiId": "mock-poi-taxonomy-cul_书店活动_2",
+    "weekday": {
+      "afternoon": [
+        "13:30",
+        "15:30",
+        "17:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "20:00"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "工作日晚上",
+      "周末下午"
+    ],
+    "soldOutRisk": "medium",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-cul_小型剧场_1",
+    "poiId": "mock-poi-taxonomy-cul_小型剧场_1",
+    "weekday": {
+      "afternoon": [
+        "13:30",
+        "15:30",
+        "17:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "20:00"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "工作日晚上",
+      "周末下午"
+    ],
+    "soldOutRisk": "medium",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-cul_小型剧场_2",
+    "poiId": "mock-poi-taxonomy-cul_小型剧场_2",
+    "weekday": {
+      "afternoon": [
+        "13:30",
+        "15:30",
+        "17:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "20:00"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "工作日晚上",
+      "周末下午"
+    ],
+    "soldOutRisk": "medium",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-cul_艺术快闪_1",
+    "poiId": "mock-poi-taxonomy-cul_艺术快闪_1",
+    "weekday": {
+      "afternoon": [
+        "13:30",
+        "15:30",
+        "17:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "20:00"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "工作日晚上",
+      "周末下午"
+    ],
+    "soldOutRisk": "medium",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-cul_艺术快闪_2",
+    "poiId": "mock-poi-taxonomy-cul_艺术快闪_2",
+    "weekday": {
+      "afternoon": [
+        "13:30",
+        "15:30",
+        "17:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "20:00"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "工作日晚上",
+      "周末下午"
+    ],
+    "soldOutRisk": "medium",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-spo_健身中心_1",
+    "poiId": "mock-poi-taxonomy-spo_健身中心_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-spo_健身中心_2",
+    "poiId": "mock-poi-taxonomy-spo_健身中心_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-spo_羽毛球馆_1",
+    "poiId": "mock-poi-taxonomy-spo_羽毛球馆_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-spo_羽毛球馆_2",
+    "poiId": "mock-poi-taxonomy-spo_羽毛球馆_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-spo_体育场馆_1",
+    "poiId": "mock-poi-taxonomy-spo_体育场馆_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-spo_体育场馆_2",
+    "poiId": "mock-poi-taxonomy-spo_体育场馆_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-spo_球类运动_1",
+    "poiId": "mock-poi-taxonomy-spo_球类运动_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-spo_球类运动_2",
+    "poiId": "mock-poi-taxonomy-spo_球类运动_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-spo_攀岩_飞盘_轻运动_1",
+    "poiId": "mock-poi-taxonomy-spo_攀岩_飞盘_轻运动_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-spo_攀岩_飞盘_轻运动_2",
+    "poiId": "mock-poi-taxonomy-spo_攀岩_飞盘_轻运动_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-spo_户外运动_1",
+    "poiId": "mock-poi-taxonomy-spo_户外运动_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-spo_户外运动_2",
+    "poiId": "mock-poi-taxonomy-spo_户外运动_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-fam_儿童乐园_1",
+    "poiId": "mock-poi-taxonomy-fam_儿童乐园_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-fam_儿童乐园_2",
+    "poiId": "mock-poi-taxonomy-fam_儿童乐园_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-fam_萌宠互动_1",
+    "poiId": "mock-poi-taxonomy-fam_萌宠互动_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-fam_萌宠互动_2",
+    "poiId": "mock-poi-taxonomy-fam_萌宠互动_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-fam_亲子科学馆_1",
+    "poiId": "mock-poi-taxonomy-fam_亲子科学馆_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-fam_亲子科学馆_2",
+    "poiId": "mock-poi-taxonomy-fam_亲子科学馆_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-fam_亲子剧场_1",
+    "poiId": "mock-poi-taxonomy-fam_亲子剧场_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-fam_亲子剧场_2",
+    "poiId": "mock-poi-taxonomy-fam_亲子剧场_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-fam_露营采摘_1",
+    "poiId": "mock-poi-taxonomy-fam_露营采摘_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-fam_露营采摘_2",
+    "poiId": "mock-poi-taxonomy-fam_露营采摘_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-fam_商场亲子活动_1",
+    "poiId": "mock-poi-taxonomy-fam_商场亲子活动_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-east-gate-hub-01",
+      "mock-poi-east-gate-hub-02",
+      "mock-poi-east-gate-hub-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-fam_商场亲子活动_2",
+    "poiId": "mock-poi-taxonomy-fam_商场亲子活动_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-fam_文化艺术_diy_1",
+    "poiId": "mock-poi-taxonomy-fam_文化艺术_diy_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-neon-lane-01",
+      "mock-poi-neon-lane-02",
+      "mock-poi-neon-lane-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-fam_文化艺术_diy_2",
+    "poiId": "mock-poi-taxonomy-fam_文化艺术_diy_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-fam_动物_自然观察_1",
+    "poiId": "mock-poi-taxonomy-fam_动物_自然观察_1",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-quiet-north-01",
+      "mock-poi-quiet-north-02",
+      "mock-poi-quiet-north-03"
+    ]
+  },
+  {
+    "id": "mock-availability-mock-poi-taxonomy-fam_动物_自然观察_2",
+    "poiId": "mock-poi-taxonomy-fam_动物_自然观察_2",
+    "weekday": {
+      "afternoon": [
+        "14:00",
+        "16:00"
+      ],
+      "evening": [
+        "18:00",
+        "19:30",
+        "20:30"
+      ]
+    },
+    "weekend": {
+      "afternoon": [
+        "少量余位"
+      ],
+      "evening": [
+        "满座风险高"
+      ]
+    },
+    "availableSlots": [
+      "工作日下午",
+      "周日午后少量"
+    ],
+    "soldOutRisk": "high",
+    "bookingRequired": true,
+    "fallbackPoiIds": [
+      "mock-poi-north-loop-01",
+      "mock-poi-north-loop-02",
+      "mock-poi-north-loop-03"
+    ]
+  }
+]

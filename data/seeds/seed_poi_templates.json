@@ -1,0 +1,1425 @@
+[
+  {
+    "id": "poi-template-1-东郊记忆",
+    "sourceSampleId": "sample-1-东郊记忆",
+    "name": "东郊记忆",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "展览/文化艺术/工业风打卡",
+    "sampleType": "场景样本",
+    "attributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "tags": [
+      "工业遗存",
+      "文化艺术",
+      "展览",
+      "拍照出片",
+      "活动密集",
+      "展览/文化艺术/工业风打卡",
+      "场景样本"
+    ],
+    "confidence": "高",
+    "sourceUrl": "amap.com/place/B001C8O6UD",
+    "sourceNote": "主报告；证据[3]"
+  },
+  {
+    "id": "poi-template-2-东八区影视文创园D区",
+    "sourceSampleId": "sample-2-东八区影视文创园D区",
+    "name": "东八区影视文创园D区",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "展览/文化艺术/工业风打卡",
+    "sampleType": "场景样本",
+    "attributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "tags": [
+      "影视文创",
+      "路演活动",
+      "工业更新",
+      "创意办公",
+      "展览/文化艺术/工业风打卡",
+      "场景样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "map.baidu.com/place/5b1b9adad5bb38986d20b91b",
+    "sourceNote": "主报告；证据[4]"
+  },
+  {
+    "id": "poi-template-3-MAO-Livehouse成都",
+    "sourceSampleId": "sample-3-MAO-Livehouse成都",
+    "name": "MAO Livehouse成都",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "Livehouse/酒吧/演出赛事",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "主玩法",
+      "社交娱乐"
+    ],
+    "tags": [
+      "演出赛事",
+      "独立音乐",
+      "夜生活",
+      "青年文化",
+      "Livehouse/酒吧/演出赛事",
+      "强POI样本"
+    ],
+    "confidence": "高",
+    "sourceUrl": "cd.bendibao.com/xiuxian/202326/153601.shtm",
+    "sourceNote": "主报告；证据[5]"
+  },
+  {
+    "id": "poi-template-4-福馆-Full-House成都店",
+    "sourceSampleId": "sample-4-福馆-Full-House成都店",
+    "name": "福馆 Full House（成都店）",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "Livehouse/酒吧/演出赛事",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "主玩法",
+      "社交娱乐"
+    ],
+    "tags": [
+      "演出赛事",
+      "酒吧氛围",
+      "乐队巡演",
+      "夜生活",
+      "Livehouse/酒吧/演出赛事",
+      "强POI样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "m.map.360.cn/m/search/detail/pid%3D1f19641e6c7b45db",
+    "sourceNote": "主报告；证据[6]"
+  },
+  {
+    "id": "poi-template-5-忆咖啡",
+    "sourceSampleId": "sample-5-忆咖啡",
+    "name": "忆咖啡",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "咖啡/创意市集/DIY/文创店",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "tags": [
+      "咖啡",
+      "复古车厢",
+      "拍照出片",
+      "东郊配套",
+      "咖啡/创意市集/DIY/文创店",
+      "强POI样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "hk.trip.com/restaurant/china/chengdu/detail/restaurant-34536058",
+    "sourceNote": "主报告；证据[7]"
+  },
+  {
+    "id": "poi-template-6-7号创意集盒",
+    "sourceSampleId": "sample-6-7号创意集盒",
+    "name": "7号创意集盒",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "咖啡/创意市集/DIY/文创店",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "主玩法",
+      "承接节点"
+    ],
+    "tags": [
+      "文创",
+      "创意办公",
+      "活动空间",
+      "东郊新组团",
+      "咖啡/创意市集/DIY/文创店",
+      "强POI样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "sohu.com/a/615213953_120022543",
+    "sourceNote": "主报告；证据[8]"
+  },
+  {
+    "id": "poi-template-7-建设路小吃街",
+    "sourceSampleId": "sample-7-建设路小吃街",
+    "name": "建设路小吃街",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "小吃/火锅串串/烧烤/甜品",
+    "sampleType": "场景样本",
+    "attributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "tags": [
+      "小吃",
+      "夜宵",
+      "烟火气",
+      "游客高频打卡",
+      "小吃/火锅串串/烧烤/甜品",
+      "场景样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "hk.trip.com/moments/detail/chengdu-104-122501170",
+    "sourceNote": "主报告；证据[9]"
+  },
+  {
+    "id": "poi-template-8-徐亮胖哥烤蹄建设路店",
+    "sourceSampleId": "sample-8-徐亮胖哥烤蹄建设路店",
+    "name": "徐亮胖哥烤蹄（建设路店）",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "小吃/火锅串串/烧烤/甜品",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "tags": [
+      "烤蹄",
+      "烧烤",
+      "建设路老网红",
+      "边走边吃",
+      "小吃/火锅串串/烧烤/甜品",
+      "强POI样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "tw.trip.com/restaurant/china/chengdu/detail/xuliangkaoti-jianshelu-25092000",
+    "sourceNote": "主报告；证据[10]"
+  },
+  {
+    "id": "poi-template-9-海乐星量贩KTVSM广场店",
+    "sourceSampleId": "sample-9-海乐星量贩KTVSM广场店",
+    "name": "海乐星量贩KTV（SM广场店）",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "KTV/密室/桌游/电竞/电玩",
+    "sampleType": "场景样本",
+    "attributes": [
+      "主玩法",
+      "社交娱乐"
+    ],
+    "tags": [
+      "KTV",
+      "聚会",
+      "学生党",
+      "商场配套",
+      "KTV/密室/桌游/电竞/电玩",
+      "场景样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "chengdu.m.yexiyou.com/ktv/search_1_228_304___641_1",
+    "sourceNote": "主报告；证据[11]"
+  },
+  {
+    "id": "poi-template-10-G2街区成都成华SM广场店",
+    "sourceSampleId": "sample-10-G2街区成都成华SM广场店",
+    "name": "G2街区成都成华SM广场店",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "KTV/密室/桌游/电竞/电玩",
+    "sampleType": "场景样本",
+    "attributes": [
+      "主玩法",
+      "社交娱乐"
+    ],
+    "tags": [
+      "电玩游戏",
+      "音游",
+      "街机",
+      "青年娱乐",
+      "KTV/密室/桌游/电竞/电玩",
+      "场景样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "wc.wahlap.net/chunithm/location/index.html",
+    "sourceNote": "主报告；证据[12]"
+  },
+  {
+    "id": "poi-template-11-成都成华SM广场",
+    "sourceSampleId": "sample-11-成都成华SM广场",
+    "name": "成都成华SM广场",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "商场/电影院/综合体餐饮",
+    "sampleType": "场景样本",
+    "attributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "tags": [
+      "商场",
+      "综合体餐饮",
+      "日常逛街",
+      "连锁集中",
+      "商场/电影院/综合体餐饮",
+      "场景样本"
+    ],
+    "confidence": "高",
+    "sourceUrl": "gs.ctrip.com/html5/you/shops/104/1373765.html",
+    "sourceNote": "主报告；证据[13]"
+  },
+  {
+    "id": "poi-template-12-万达影城SM广场店",
+    "sourceSampleId": "sample-12-万达影城SM广场店",
+    "name": "万达影城（SM广场店）",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "商场/电影院/综合体餐饮",
+    "sampleType": "场景样本",
+    "attributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "tags": [
+      "电影院",
+      "商场娱乐",
+      "情侣",
+      "朋友局",
+      "雨天备选",
+      "商场/电影院/综合体餐饮",
+      "场景样本"
+    ],
+    "confidence": "低",
+    "sourceUrl": "lianjia.com",
+    "sourceNote": "主报告；证据[14]"
+  },
+  {
+    "id": "poi-template-13-M-Stand成都万象城店",
+    "sourceSampleId": "sample-13-M-Stand成都万象城店",
+    "name": "M Stand（成都万象城店）",
+    "district": "万象城—双庆路",
+    "primaryCategory": "商场餐饮/高品质餐厅/甜品咖啡",
+    "sampleType": "场景样本",
+    "attributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "tags": [
+      "咖啡",
+      "轻社交",
+      "商场甜品",
+      "出片",
+      "商场餐饮/高品质餐厅/甜品咖啡",
+      "场景样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "hk.trip.com/restaurant/china/chengdu/detail/restaurant-134874578",
+    "sourceNote": "主报告；证据[15]"
+  },
+  {
+    "id": "poi-template-14-兰正韩韩国料理万象城店",
+    "sourceSampleId": "sample-14-兰正韩韩国料理万象城店",
+    "name": "兰正韩·韩国料理（万象城店）",
+    "district": "万象城—双庆路",
+    "primaryCategory": "商场餐饮/高品质餐厅/甜品咖啡",
+    "sampleType": "场景样本",
+    "attributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "tags": [
+      "正餐",
+      "商场餐饮",
+      "韩餐",
+      "约会聚餐",
+      "商场餐饮/高品质餐厅/甜品咖啡",
+      "场景样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "amap.com/place/B0IKDLF898",
+    "sourceNote": "主报告；证据[16]"
+  },
+  {
+    "id": "poi-template-15-冰纷万象滑冰场",
+    "sourceSampleId": "sample-15-冰纷万象滑冰场",
+    "name": "冰纷万象滑冰场",
+    "district": "万象城—双庆路",
+    "primaryCategory": "电影院/商场娱乐/快闪展",
+    "sampleType": "场景样本",
+    "attributes": [
+      "主玩法",
+      "运动活力"
+    ],
+    "tags": [
+      "滑冰",
+      "亲子",
+      "运动娱乐",
+      "约会",
+      "电影院/商场娱乐/快闪展",
+      "场景样本"
+    ],
+    "confidence": "高",
+    "sourceUrl": "gs.ctrip.com/html5/you/sight/chengdu104/123857243.html",
+    "sourceNote": "主报告；证据[17]"
+  },
+  {
+    "id": "poi-template-16-百老汇影城万象城店",
+    "sourceSampleId": "sample-16-百老汇影城万象城店",
+    "name": "百老汇影城（万象城店）",
+    "district": "万象城—双庆路",
+    "primaryCategory": "电影院/商场娱乐/快闪展",
+    "sampleType": "服务增强样本",
+    "attributes": [
+      "履约",
+      "交通",
+      "休息服务"
+    ],
+    "tags": [
+      "电影院",
+      "IMAX",
+      "激光",
+      "商场娱乐",
+      "停车联动",
+      "电影院/商场娱乐/快闪展",
+      "服务增强样本"
+    ],
+    "confidence": "高",
+    "sourceUrl": "m.dongfangfuli.com/cinema/detail/876?city=57",
+    "sourceNote": "主报告；证据[18]"
+  },
+  {
+    "id": "poi-template-17-MELAND-CLUB成都万象城店",
+    "sourceSampleId": "sample-17-MELAND-CLUB成都万象城店",
+    "name": "MELAND CLUB（成都万象城店）",
+    "district": "万象城—双庆路",
+    "primaryCategory": "按摩足疗/亲子活动/轻逛服务",
+    "sampleType": "场景样本",
+    "attributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "tags": [
+      "儿童乐园",
+      "亲子活动",
+      "室内遛娃",
+      "高品质亲子",
+      "按摩足疗/亲子活动/轻逛服务",
+      "场景样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "my.trip.com/travel-guide/attraction/chengdu/chengdu-meland-club-135694982",
+    "sourceNote": "主报告；证据[19]"
+  },
+  {
+    "id": "poi-template-18-成都万象城C馆6楼户外乐园",
+    "sourceSampleId": "sample-18-成都万象城C馆6楼户外乐园",
+    "name": "成都万象城C馆6楼户外乐园",
+    "district": "万象城—双庆路",
+    "primaryCategory": "按摩足疗/亲子活动/轻逛服务",
+    "sampleType": "场景样本",
+    "attributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "tags": [
+      "免费遛娃",
+      "户外乐园",
+      "轻松休闲",
+      "商场配套",
+      "按摩足疗/亲子活动/轻逛服务",
+      "场景样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "hk.trip.com/moments/detail/chengdu-104-120980322",
+    "sourceNote": "主报告；证据[20]"
+  },
+  {
+    "id": "poi-template-19-成都大熊猫繁育研究基地",
+    "sourceSampleId": "sample-19-成都大熊猫繁育研究基地",
+    "name": "成都大熊猫繁育研究基地",
+    "district": "熊猫基地—北湖",
+    "primaryCategory": "熊猫基地/亲子游/儿童乐园/自然教育",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "主玩法",
+      "亲子家庭"
+    ],
+    "tags": [
+      "熊猫基地",
+      "亲子游",
+      "自然教育",
+      "成华超级IP",
+      "熊猫基地/亲子游/儿童乐园/自然教育",
+      "强POI样本"
+    ],
+    "confidence": "高",
+    "sourceUrl": "panda.org.cn/cn",
+    "sourceNote": "主报告；证据[21]"
+  },
+  {
+    "id": "poi-template-20-成都北湖洛嘉森乐园",
+    "sourceSampleId": "sample-20-成都北湖洛嘉森乐园",
+    "name": "成都北湖洛嘉森乐园",
+    "district": "熊猫基地—北湖",
+    "primaryCategory": "熊猫基地/亲子游/儿童乐园/自然教育",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "主玩法",
+      "亲子家庭"
+    ],
+    "tags": [
+      "儿童乐园",
+      "亲子",
+      "熊猫IP",
+      "恐龙IP",
+      "户外放电",
+      "熊猫基地/亲子游/儿童乐园/自然教育",
+      "强POI样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "hk.trip.com/moments/poi-chengdu-beihu-luojia-forest-park-144908622",
+    "sourceNote": "主报告；证据[22]"
+  },
+  {
+    "id": "poi-template-21-北湖生态公园",
+    "sourceSampleId": "sample-21-北湖生态公园",
+    "name": "北湖生态公园",
+    "district": "熊猫基地—北湖",
+    "primaryCategory": "北湖公园/露营采摘/湖畔休闲/骑行",
+    "sampleType": "场景样本",
+    "attributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "tags": [
+      "湖畔休闲",
+      "露营",
+      "骑行",
+      "免费公园",
+      "家庭户外",
+      "北湖公园/露营采摘/湖畔休闲/骑行",
+      "场景样本"
+    ],
+    "confidence": "高",
+    "sourceUrl": "my.trip.com/travel-guide/attraction/chengdu/beihu-park-57328310",
+    "sourceNote": "主报告；证据[23]"
+  },
+  {
+    "id": "poi-template-22-熊猫绿道北湖生态公园段",
+    "sourceSampleId": "sample-22-熊猫绿道北湖生态公园段",
+    "name": "熊猫绿道（北湖生态公园段）",
+    "district": "熊猫基地—北湖",
+    "primaryCategory": "北湖公园/露营采摘/湖畔休闲/骑行",
+    "sampleType": "场景样本",
+    "attributes": [
+      "主玩法",
+      "亲子家庭"
+    ],
+    "tags": [
+      "骑行",
+      "散步",
+      "绿道",
+      "湖景",
+      "轻运动",
+      "北湖公园/露营采摘/湖畔休闲/骑行",
+      "场景样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "thepaper.cn/newsDetail_forward_7728490",
+    "sourceNote": "主报告；证据[24]"
+  },
+  {
+    "id": "poi-template-23-竹韵餐厅熊猫基地",
+    "sourceSampleId": "sample-23-竹韵餐厅熊猫基地",
+    "name": "竹韵餐厅（熊猫基地）",
+    "district": "熊猫基地—北湖",
+    "primaryCategory": "家庭餐厅/游客餐饮/停车交通服务",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "主玩法",
+      "亲子家庭"
+    ],
+    "tags": [
+      "家庭餐厅",
+      "景区餐饮",
+      "竹文化",
+      "休息补给",
+      "家庭餐厅/游客餐饮/停车交通服务",
+      "强POI样本"
+    ],
+    "confidence": "高",
+    "sourceUrl": "m.panda.org.cn/cn/service/foodandshop",
+    "sourceNote": "主报告；证据[25]"
+  },
+  {
+    "id": "poi-template-24-熊猫基地观光车服务",
+    "sourceSampleId": "sample-24-熊猫基地观光车服务",
+    "name": "熊猫基地观光车服务",
+    "district": "熊猫基地—北湖",
+    "primaryCategory": "家庭餐厅/游客餐饮/停车交通服务",
+    "sampleType": "服务增强样本",
+    "attributes": [
+      "主玩法",
+      "亲子家庭"
+    ],
+    "tags": [
+      "交通服务",
+      "接驳",
+      "省体力",
+      "亲子友好",
+      "家庭餐厅/游客餐饮/停车交通服务",
+      "服务增强样本"
+    ],
+    "confidence": "高",
+    "sourceUrl": "m.panda.org.cn/cn/service/sightseeingbus",
+    "sourceNote": "主报告；证据[26]"
+  },
+  {
+    "id": "poi-template-25-成都动物园",
+    "sourceSampleId": "sample-25-成都动物园",
+    "name": "成都动物园",
+    "district": "昭觉寺—动物园",
+    "primaryCategory": "动物园/儿童活动/亲子教育",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "主玩法",
+      "亲子家庭"
+    ],
+    "tags": [
+      "动物园",
+      "亲子",
+      "儿童活动",
+      "周末遛娃",
+      "动物园/儿童活动/亲子教育",
+      "强POI样本"
+    ],
+    "confidence": "高",
+    "sourceUrl": "cdzoo.com.cn",
+    "sourceNote": "主报告；证据[27]"
+  },
+  {
+    "id": "poi-template-26-成都动物园-海豹馆",
+    "sourceSampleId": "sample-26-成都动物园-海豹馆",
+    "name": "成都动物园-海豹馆",
+    "district": "昭觉寺—动物园",
+    "primaryCategory": "动物园/儿童活动/亲子教育",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "主玩法",
+      "亲子家庭"
+    ],
+    "tags": [
+      "海豹馆",
+      "儿童喜爱",
+      "亲子打卡",
+      "动物互动观察",
+      "动物园/儿童活动/亲子教育",
+      "强POI样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "amap.com/place/B0FFL2PUA0",
+    "sourceNote": "主报告；证据[28]"
+  },
+  {
+    "id": "poi-template-27-昭觉寺",
+    "sourceSampleId": "sample-27-昭觉寺",
+    "name": "昭觉寺",
+    "district": "昭觉寺—动物园",
+    "primaryCategory": "昭觉寺/寺庙文化/传统文化体验",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "tags": [
+      "寺庙文化",
+      "川西第一禅林",
+      "传统文化",
+      "茶禅一味",
+      "昭觉寺/寺庙文化/传统文化体验",
+      "强POI样本"
+    ],
+    "confidence": "高",
+    "sourceUrl": "map.baidu.com/mobile/webapp/search/search/qt=s%26wd=%E6%98%AD%E8%A7%89%E5%AF%BA",
+    "sourceNote": "主报告；证据[29]"
+  },
+  {
+    "id": "poi-template-28-昭觉寺素斋",
+    "sourceSampleId": "sample-28-昭觉寺素斋",
+    "name": "昭觉寺素斋",
+    "district": "昭觉寺—动物园",
+    "primaryCategory": "昭觉寺/寺庙文化/传统文化体验",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "tags": [
+      "素斋",
+      "寺院文化",
+      "传统饮食",
+      "文化体验",
+      "昭觉寺/寺庙文化/传统文化体验",
+      "强POI样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "tw.trip.com/restaurant/china/chengdu/detail/zhaojuesisuzhai-11387363",
+    "sourceNote": "主报告；证据[30]"
+  },
+  {
+    "id": "poi-template-29-泛悦Mall城市广场",
+    "sourceSampleId": "sample-29-泛悦Mall城市广场",
+    "name": "泛悦Mall·城市广场",
+    "district": "昭觉寺—动物园",
+    "primaryCategory": "泛悦MALL/家庭餐厅/茶馆/轻松休息点",
+    "sampleType": "场景样本",
+    "attributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "tags": [
+      "家庭商场",
+      "国潮",
+      "青年",
+      "亲子业态",
+      "昭觉寺商圈核心",
+      "泛悦MALL/家庭餐厅/茶馆/轻松休息点",
+      "场景样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "map.baidu.com/place/d58ca92146d12aab3f9a5e4b",
+    "sourceNote": "主报告；证据[31]"
+  },
+  {
+    "id": "poi-template-30-笑傲江湖茶府昭觉寺南路店",
+    "sourceSampleId": "sample-30-笑傲江湖茶府昭觉寺南路店",
+    "name": "笑傲江湖茶府（昭觉寺南路店）",
+    "district": "昭觉寺—动物园",
+    "primaryCategory": "泛悦MALL/家庭餐厅/茶馆/轻松休息点",
+    "sampleType": "服务增强样本",
+    "attributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "tags": [
+      "茶馆",
+      "朋友聊天",
+      "棋牌",
+      "轻松休息",
+      "泛悦MALL/家庭餐厅/茶馆/轻松休息点",
+      "服务增强样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "map.baidu.com/place/5b19923546d4e192a8f729fa",
+    "sourceNote": "主报告；证据[32]"
+  },
+  {
+    "id": "poi-template-31-乐刻运动健身王府井Discovery店",
+    "sourceSampleId": "sample-31-乐刻运动健身王府井Discovery店",
+    "name": "乐刻运动健身（王府井Discovery店）",
+    "district": "驷马桥—府青路—蓉北",
+    "primaryCategory": "游泳馆/健身中心/体育场馆/球类运动",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "主玩法",
+      "运动活力"
+    ],
+    "tags": [
+      "24小时健身",
+      "社区运动",
+      "夜间消费",
+      "器械训练",
+      "游泳馆/健身中心/体育场馆/球类运动",
+      "强POI样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "huodong.com/venue/detail/eyyab",
+    "sourceNote": "主报告；证据[33]"
+  },
+  {
+    "id": "poi-template-32-振大优体恒温游泳健身佳兆业珑玺",
+    "sourceSampleId": "sample-32-振大优体恒温游泳健身佳兆业珑玺",
+    "name": "振大优体恒温游泳健身（佳兆业珑玺）",
+    "district": "驷马桥—府青路—蓉北",
+    "primaryCategory": "游泳馆/健身中心/体育场馆/球类运动",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "主玩法",
+      "运动活力"
+    ],
+    "tags": [
+      "恒温泳池",
+      "健身",
+      "社区运动",
+      "亲子游泳",
+      "游泳馆/健身中心/体育场馆/球类运动",
+      "强POI样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "huodong.com/venue/detail/eyyKY",
+    "sourceNote": "主报告；证据[34]"
+  },
+  {
+    "id": "poi-template-33-大鼻子儿童乐园成都王府井Discovery店",
+    "sourceSampleId": "sample-33-大鼻子儿童乐园成都王府井Discovery店",
+    "name": "大鼻子儿童乐园（成都王府井Discovery店）",
+    "district": "驷马桥—府青路—蓉北",
+    "primaryCategory": "儿童乐园/亲子娱乐/家庭休闲",
+    "sampleType": "场景样本",
+    "attributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "tags": [
+      "儿童乐园",
+      "亲子娱乐",
+      "商场配套",
+      "周末遛娃",
+      "儿童乐园/亲子娱乐/家庭休闲",
+      "场景样本"
+    ],
+    "confidence": "低",
+    "sourceUrl": "m.anjuke.com/cd/loupan/532043/fujin-0605",
+    "sourceNote": "主报告；证据[35]"
+  },
+  {
+    "id": "poi-template-34-王府井Discovery",
+    "sourceSampleId": "sample-34-王府井Discovery",
+    "name": "王府井Discovery",
+    "district": "驷马桥—府青路—蓉北",
+    "primaryCategory": "儿童乐园/亲子娱乐/家庭休闲",
+    "sampleType": "场景样本",
+    "attributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "tags": [
+      "家庭休闲",
+      "年轻态",
+      "潮流街区",
+      "逛吃逛玩",
+      "儿童乐园/亲子娱乐/家庭休闲",
+      "场景样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "tonre.com.cn/newsinfo/562665065686237184.html",
+    "sourceNote": "主报告；证据[36]"
+  },
+  {
+    "id": "poi-template-35-KS-Party-KKTV王府井Discovery店",
+    "sourceSampleId": "sample-35-KS-Party-KKTV王府井Discovery店",
+    "name": "K.S-Party K·KTV（王府井Discovery店）",
+    "district": "驷马桥—府青路—蓉北",
+    "primaryCategory": "综合商场/小吃街/KTV/电玩/棋牌/日常聚会",
+    "sampleType": "场景样本",
+    "attributes": [
+      "主玩法",
+      "社交娱乐"
+    ],
+    "tags": [
+      "KTV",
+      "朋友聚会",
+      "夜生活",
+      "商场娱乐",
+      "综合商场/小吃街/KTV/电玩/棋牌/日常聚会",
+      "场景样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "map.baidu.com/place/c9e6ed749dc559836f47608e",
+    "sourceNote": "主报告；证据[37]"
+  },
+  {
+    "id": "poi-template-36-肆坊美食街",
+    "sourceSampleId": "sample-36-肆坊美食街",
+    "name": "肆坊美食街",
+    "district": "驷马桥—府青路—蓉北",
+    "primaryCategory": "综合商场/小吃街/KTV/电玩/棋牌/日常聚会",
+    "sampleType": "场景样本",
+    "attributes": [
+      "主玩法",
+      "社交娱乐"
+    ],
+    "tags": [
+      "小吃街",
+      "火锅串串",
+      "茶馆",
+      "酒吧",
+      "夜生活",
+      "综合商场/小吃街/KTV/电玩/棋牌/日常聚会",
+      "场景样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "tonre.com.cn/newsinfo/562665065686237184.html",
+    "sourceNote": "主报告；证据[38]"
+  },
+  {
+    "id": "poi-template-37-瑞幸咖啡钢铁领域店",
+    "sourceSampleId": "sample-37-瑞幸咖啡钢铁领域店",
+    "name": "瑞幸咖啡（钢铁领域店）",
+    "district": "龙潭寺—产业区",
+    "primaryCategory": "园区轻食/咖啡/商务简餐",
+    "sampleType": "场景样本",
+    "attributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "tags": [
+      "咖啡",
+      "办公楼",
+      "产业园配套",
+      "外带为主",
+      "园区轻食/咖啡/商务简餐",
+      "场景样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "tw.trip.com/restaurant/china/chengdu/detail/restaurant-57248745",
+    "sourceNote": "主报告；证据[40]"
+  },
+  {
+    "id": "poi-template-38-小高乒乓球馆龙潭寺店",
+    "sourceSampleId": "sample-38-小高乒乓球馆龙潭寺店",
+    "name": "小高乒乓球馆（龙潭寺店）",
+    "district": "龙潭寺—产业区",
+    "primaryCategory": "健身/羽毛球/运动场馆",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "主玩法",
+      "运动活力"
+    ],
+    "tags": [
+      "乒乓球",
+      "社区运动",
+      "下班锻炼",
+      "约球",
+      "健身/羽毛球/运动场馆",
+      "强POI样本"
+    ],
+    "confidence": "高",
+    "sourceUrl": "amap.com/place/B0FFHO7C0U",
+    "sourceNote": "主报告；证据[41]"
+  },
+  {
+    "id": "poi-template-39-羽动力羽毛球馆",
+    "sourceSampleId": "sample-39-羽动力羽毛球馆",
+    "name": "羽动力·羽毛球馆",
+    "district": "龙潭寺—产业区",
+    "primaryCategory": "健身/羽毛球/运动场馆",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "主玩法",
+      "运动活力"
+    ],
+    "tags": [
+      "羽毛球",
+      "下班运动",
+      "团体约场",
+      "室内场馆",
+      "健身/羽毛球/运动场馆",
+      "强POI样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "mumingerlai.net/venue/badminton/cheng-du/0199e37c9a457fcd925e412629be30ff.html",
+    "sourceNote": "主报告；证据[42]"
+  },
+  {
+    "id": "poi-template-40-天月茶生活",
+    "sourceSampleId": "sample-40-天月茶生活",
+    "name": "天月茶生活",
+    "district": "龙潭寺—产业区",
+    "primaryCategory": "按摩足疗/茶馆/下班后放松/社区服务",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "tags": [
+      "茶馆",
+      "下班放松",
+      "棋牌",
+      "社区社交",
+      "按摩足疗/茶馆/下班后放松/社区服务",
+      "强POI样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "huodong.com/venue/detail/ey8LQ",
+    "sourceNote": "主报告；证据[43]"
+  },
+  {
+    "id": "poi-template-41-麻小川棋牌屋龙潭店",
+    "sourceSampleId": "sample-41-麻小川棋牌屋龙潭店",
+    "name": "麻小川棋牌屋（龙潭店）",
+    "district": "龙潭寺—产业区",
+    "primaryCategory": "按摩足疗/茶馆/下班后放松/社区服务",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "承接节点",
+      "餐饮休息"
+    ],
+    "tags": [
+      "棋牌室",
+      "茶艺",
+      "朋友局",
+      "商务洽谈",
+      "下班放松",
+      "按摩足疗/茶馆/下班后放松/社区服务",
+      "强POI样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "huodong.com/venue/detail/eyGYx",
+    "sourceNote": "主报告；证据[44]"
+  },
+  {
+    "id": "poi-template-42-凯德广场魅力城",
+    "sourceSampleId": "sample-42-凯德广场魅力城",
+    "name": "凯德广场·魅力城",
+    "district": "东客站—保和",
+    "primaryCategory": "凯德/商场餐饮/电影院/超市型消费",
+    "sampleType": "场景样本",
+    "attributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "tags": [
+      "商场",
+      "东站配套",
+      "家庭消费",
+      "社区商业",
+      "凯德/商场餐饮/电影院/超市型消费",
+      "场景样本"
+    ],
+    "confidence": "高",
+    "sourceUrl": "capitaland.com/cn/zh/shop/malls-listing/capitamallmeilicheng.html",
+    "sourceNote": "主报告；证据[45]"
+  },
+  {
+    "id": "poi-template-43-卢米埃影城凯德广场魅力城店",
+    "sourceSampleId": "sample-43-卢米埃影城凯德广场魅力城店",
+    "name": "卢米埃影城（凯德广场魅力城店）",
+    "district": "东客站—保和",
+    "primaryCategory": "凯德/商场餐饮/电影院/超市型消费",
+    "sampleType": "场景样本",
+    "attributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "tags": [
+      "电影院",
+      "东站周边娱乐",
+      "商场配套",
+      "雨天备选",
+      "凯德/商场餐饮/电影院/超市型消费",
+      "场景样本"
+    ],
+    "confidence": "高",
+    "sourceUrl": "amap.com/place/B0FFF36MUI",
+    "sourceNote": "主报告；证据[46]"
+  },
+  {
+    "id": "poi-template-44-成都东站24小时智能寄存柜",
+    "sourceSampleId": "sample-44-成都东站24小时智能寄存柜",
+    "name": "成都东站24小时智能寄存柜",
+    "district": "东客站—保和",
+    "primaryCategory": "寄存/酒店休息/打车点/交通服务",
+    "sampleType": "服务增强样本",
+    "attributes": [
+      "履约",
+      "交通",
+      "休息服务"
+    ],
+    "tags": [
+      "行李寄存",
+      "24小时",
+      "东站刚需",
+      "换乘服务",
+      "寄存/酒店休息/打车点/交通服务",
+      "服务增强样本"
+    ],
+    "confidence": "高",
+    "sourceUrl": "sichuan.scol.com.cn/ggxw/202507/83093344.html",
+    "sourceNote": "主报告；证据[47]"
+  },
+  {
+    "id": "poi-template-45-答案Answer设计师高空观景酒店成都东站凯德广场店",
+    "sourceSampleId": "sample-45-答案Answer设计师高空观景酒店成都东站凯德广场店",
+    "name": "答案｜Answer设计师高空观景酒店（成都东站凯德广场店）",
+    "district": "东客站—保和",
+    "primaryCategory": "寄存/酒店休息/打车点/交通服务",
+    "sampleType": "服务增强样本",
+    "attributes": [
+      "履约",
+      "交通",
+      "休息服务"
+    ],
+    "tags": [
+      "酒店休息",
+      "东站过渡住宿",
+      "高空观景",
+      "商旅",
+      "寄存/酒店休息/打车点/交通服务",
+      "服务增强样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "m.ctrip.com/html5/hotel/hoteldetail/108963429.html",
+    "sourceNote": "主报告；证据[48]"
+  },
+  {
+    "id": "poi-template-46-悠游堂魅力凯德广场店",
+    "sourceSampleId": "sample-46-悠游堂魅力凯德广场店",
+    "name": "悠游堂（魅力凯德广场店）",
+    "district": "东客站—保和",
+    "primaryCategory": "社区餐厅/咖啡/儿童娱乐/健身运动",
+    "sampleType": "场景样本",
+    "attributes": [
+      "片区",
+      "商圈",
+      "路线容器"
+    ],
+    "tags": [
+      "儿童娱乐",
+      "商场亲子",
+      "社区遛娃",
+      "室内乐园",
+      "社区餐厅/咖啡/儿童娱乐/健身运动",
+      "场景样本"
+    ],
+    "confidence": "低",
+    "sourceUrl": "dianping.com/shop/11555069/photos/album",
+    "sourceNote": "主报告；证据[49]"
+  },
+  {
+    "id": "poi-template-47-乡村基凯德广场店",
+    "sourceSampleId": "sample-47-乡村基凯德广场店",
+    "name": "乡村基（凯德广场店）",
+    "district": "东客站—保和",
+    "primaryCategory": "社区餐厅/咖啡/儿童娱乐/健身运动",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "主玩法",
+      "亲子家庭"
+    ],
+    "tags": [
+      "社区餐厅",
+      "快餐",
+      "东站刚需",
+      "亲子餐厅标签",
+      "社区餐厅/咖啡/儿童娱乐/健身运动",
+      "强POI样本"
+    ],
+    "confidence": "中",
+    "sourceUrl": "baike.baidu.hk/item/%E9%84%89%E6%9D%91%E5%9F%BA%EF%BC%88%E5%87%B1%E5%BE%B7%E5%BB%A3%E5%A0%B4%E5%BA%97%EF%BC%89/14257169",
+    "sourceNote": "主报告；证据[50]"
+  },
+  {
+    "id": "poi-template-48-浪美术馆",
+    "sourceSampleId": "sample-48-浪美术馆",
+    "name": "浪美术馆",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "展览/文化艺术/工业风打卡",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "主玩法",
+      "亲子家庭",
+      "补充",
+      "替换候选"
+    ],
+    "tags": [
+      "艺术馆",
+      "室内",
+      "适合情侣",
+      "亲子",
+      "展览/文化艺术/工业风打卡",
+      "强POI样本"
+    ],
+    "confidence": "待二次核验",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "poi-template-49-东郊记忆成都国际时尚产业园",
+    "sourceSampleId": "sample-49-东郊记忆成都国际时尚产业园",
+    "name": "东郊记忆·成都国际时尚产业园",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "展览/文化艺术/工业风打卡",
+    "sampleType": "人工补充样本",
+    "attributes": [
+      "片区",
+      "商圈",
+      "路线容器",
+      "补充",
+      "替换候选"
+    ],
+    "tags": [
+      "工业风",
+      "适合拍照",
+      "潮流",
+      "适合情侣",
+      "餐饮店铺多",
+      "潮流店铺多",
+      "文创店铺多",
+      "室外",
+      "展览/文化艺术/工业风打卡",
+      "人工补充样本"
+    ],
+    "confidence": "待二次核验",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "poi-template-50-东区超现场演艺空间",
+    "sourceSampleId": "sample-50-东区超现场演艺空间",
+    "name": "东区超现场演艺空间",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "展览/文化艺术/工业风打卡",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "主玩法",
+      "社交娱乐",
+      "补充",
+      "替换候选"
+    ],
+    "tags": [
+      "工业风场馆",
+      "音乐演出",
+      "电竞赛事",
+      "室内",
+      "展览/文化艺术/工业风打卡",
+      "强POI样本"
+    ],
+    "confidence": "待二次核验",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "poi-template-51-梦田音乐Livehouse",
+    "sourceSampleId": "sample-51-梦田音乐Livehouse",
+    "name": "梦田音乐Livehouse",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "Livehouse/酒吧/演出赛事",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "主玩法",
+      "社交娱乐",
+      "补充",
+      "替换候选"
+    ],
+    "tags": [
+      "酒吧",
+      "朋友聚会",
+      "室内",
+      "Livehouse/酒吧/演出赛事",
+      "强POI样本"
+    ],
+    "confidence": "待二次核验",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "poi-template-52-董小姐和马丁咖啡馆",
+    "sourceSampleId": "sample-52-董小姐和马丁咖啡馆",
+    "name": "董小姐和马丁咖啡馆",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "咖啡/创意市集/DIY/文创店",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "承接节点",
+      "餐饮休息",
+      "补充",
+      "替换候选"
+    ],
+    "tags": [
+      "咖啡馆",
+      "朋友聚会",
+      "放松",
+      "庭院茶铺",
+      "室外",
+      "适合拍照",
+      "慢节奏",
+      "咖啡/创意市集/DIY/文创店",
+      "强POI样本"
+    ],
+    "confidence": "待二次核验",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "poi-template-53-春日美食集市",
+    "sourceSampleId": "sample-53-春日美食集市",
+    "name": "春日美食集市",
+    "district": "东郊记忆—二仙桥",
+    "primaryCategory": "咖啡/创意市集/DIY/文创店",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "主玩法",
+      "亲子家庭",
+      "补充",
+      "替换候选"
+    ],
+    "tags": [
+      "集市",
+      "闲逛",
+      "户外",
+      "亲子",
+      "休闲",
+      "情侣约会",
+      "宠物友好",
+      "咖啡/创意市集/DIY/文创店",
+      "强POI样本"
+    ],
+    "confidence": "待二次核验",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "poi-template-54-建设路小吃街",
+    "sourceSampleId": "sample-54-建设路小吃街",
+    "name": "建设路小吃街",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "小吃/火锅串串/烧烤/甜品",
+    "sampleType": "场景样本",
+    "attributes": [
+      "片区",
+      "商圈",
+      "路线容器",
+      "补充",
+      "替换候选"
+    ],
+    "tags": [
+      "美食",
+      "户外场所",
+      "烟火气",
+      "小吃/火锅串串/烧烤/甜品",
+      "场景样本"
+    ],
+    "confidence": "待二次核验",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "poi-template-55-蜀大侠火锅",
+    "sourceSampleId": "sample-55-蜀大侠火锅",
+    "name": "蜀大侠火锅",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "小吃/火锅串串/烧烤/甜品",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "承接节点",
+      "餐饮休息",
+      "补充",
+      "替换候选"
+    ],
+    "tags": [
+      "美食",
+      "饮食",
+      "聚餐",
+      "小吃/火锅串串/烧烤/甜品",
+      "强POI样本"
+    ],
+    "confidence": "待二次核验",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "poi-template-56-TF密室逃脱",
+    "sourceSampleId": "sample-56-TF密室逃脱",
+    "name": "TF密室逃脱",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "KTV/密室/桌游/电竞/电玩",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "主玩法",
+      "社交娱乐",
+      "补充",
+      "替换候选"
+    ],
+    "tags": [
+      "室内",
+      "朋友聚会",
+      "娱乐",
+      "沉浸互动剧",
+      "微恐",
+      "KTV/密室/桌游/电竞/电玩",
+      "强POI样本"
+    ],
+    "confidence": "待二次核验",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "poi-template-57-无忧桌游吧",
+    "sourceSampleId": "sample-57-无忧桌游吧",
+    "name": "无忧桌游吧",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "KTV/密室/桌游/电竞/电玩",
+    "sampleType": "强POI样本",
+    "attributes": [
+      "主玩法",
+      "社交娱乐",
+      "补充",
+      "替换候选"
+    ],
+    "tags": [
+      "室内",
+      "娱乐",
+      "朋友聚会",
+      "休闲",
+      "KTV/密室/桌游/电竞/电玩",
+      "强POI样本"
+    ],
+    "confidence": "待二次核验",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "poi-template-58-印象城商场",
+    "sourceSampleId": "sample-58-印象城商场",
+    "name": "印象城（商场）",
+    "district": "猛追湾—建设路",
+    "primaryCategory": "商场/电影院/综合体餐饮",
+    "sampleType": "场景样本",
+    "attributes": [
+      "片区",
+      "商圈",
+      "路线容器",
+      "补充",
+      "替换候选"
+    ],
+    "tags": [
+      "室内",
+      "生活",
+      "购物",
+      "娱乐",
+      "餐饮",
+      "商场/电影院/综合体餐饮",
+      "场景样本"
+    ],
+    "confidence": "待二次核验",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  },
+  {
+    "id": "poi-template-59-万象城商场",
+    "sourceSampleId": "sample-59-万象城商场",
+    "name": "万象城（商场）",
+    "district": "万象城—双庆路",
+    "primaryCategory": "商场餐饮/高品质餐厅/甜品咖啡",
+    "sampleType": "场景样本",
+    "attributes": [
+      "片区",
+      "商圈",
+      "路线容器",
+      "补充",
+      "替换候选"
+    ],
+    "tags": [
+      "生活",
+      "购物",
+      "娱乐",
+      "餐饮",
+      "高端",
+      "亲子",
+      "宠物友好",
+      "商场餐饮/高品质餐厅/甜品咖啡",
+      "场景样本"
+    ],
+    "confidence": "待二次核验",
+    "sourceUrl": "",
+    "sourceNote": "人工补充文档；可用于替换低可信或口碑不足样本"
+  }
+]

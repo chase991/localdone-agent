@@ -1,0 +1,53 @@
+{
+  "cityName": "Asteria City / 星港城",
+  "districtCount": 8,
+  "roadCount": 10,
+  "transitLineCount": 3,
+  "stationCount": 12,
+  "poiCount": 278,
+  "reviewCount": 2775,
+  "guideCount": 40,
+  "syntheticCity": true,
+  "syntheticNames": true,
+  "syntheticTransit": true,
+  "syntheticRoadNetwork": true,
+  "syntheticMap": true,
+  "sourceSamplesUsedAsArchetypes": true,
+  "realSampleNamesExposedInMockPois": false,
+  "realDistrictNamesExposed": false,
+  "mapFilesGenerated": {
+    "svg": true,
+    "png": false
+  },
+  "forbiddenNameHits": [],
+  "generatedAt": "2026-06-07T13:52:56.065Z",
+  "sourceSeeds": {
+    "districts": 8,
+    "poiTemplates": 175,
+    "reviewRules": 59,
+    "trafficRules": 59,
+    "scenarios": 7
+  },
+  "generatedCounts": {
+    "pois": 278,
+    "reviews": 2775,
+    "guides": 40,
+    "availability": 127,
+    "trafficEvents": 56
+  },
+  "districtPoiCounts": {
+    "铸光区": 19,
+    "霓巷区": 49,
+    "环屿商圈": 25,
+    "绿港区": 28,
+    "静北区": 55,
+    "北环区": 51,
+    "创研区": 11,
+    "东门枢纽": 40
+  },
+  "warnings": [
+    "Weighted topology generated with 20 nodes and 22 edges.",
+    "PNG map generation skipped because no lightweight raster renderer is configured; SVG is the canonical map asset."
+  ],
+  "degradedFields": []
+}
